@@ -5,7 +5,9 @@ import { readFile, stat } from 'node:fs/promises';
 import { join, extname, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const mounts = { '/cleaning/': 'cleaning/dist', '/portfolio/': 'portfolio/dist', '/homepage/': 'homepage/dist' };
+import { readdirSync, existsSync } from 'node:fs';
+// Every top-level demo folder with a dist/ is served under /<folder>/.
+const mounts = Object.fromEntries(readdirSync(root).filter((d) => existsSync(join(root, d, 'dist'))).map((d) => [`/${d}/`, `${d}/dist`]));
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain', '.json': 'application/json', '.png': 'image/png' };
 export const received = [];
 export function start(port = 0) {

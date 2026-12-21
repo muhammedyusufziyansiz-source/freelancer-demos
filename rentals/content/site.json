@@ -1,0 +1,1405 @@
+{
+  "brand": {
+    "name": "Quayward Lettings",
+    "short": "Quayward",
+    "tagline": "Homes to rent and property management in East London",
+    "phone": "020 7946 0381",
+    "phoneHref": "+442079460381",
+    "emergencyPhone": "020 7946 0399",
+    "emergencyPhoneHref": "+442079460399",
+    "email": "hello@quayward.example",
+    "hours": "Mon–Fri 9am–6pm, Sat 10am–2pm",
+    "office": "Unit 4, Elder Wharf Yard",
+    "region": "East London",
+    "country": "GB"
+  },
+  "site": {
+    "baseUrl": "https://muhammedyusufziyansiz-source.github.io/freelancer-demos/rentals",
+    "lang": "en-GB",
+    "demoNotice": "Concept demo. Quayward Lettings is a fictional company; every listing, price, area and phone number is sample content.",
+    "mapNote": "Schematic map drawn for this demo. A live site would use a real map provider (for example Mapbox or Google Maps).",
+    "illustrationNote": "Illustration for the demo. Live listings use the property's own photographs."
+  },
+  "nav": [
+    {
+      "label": "Homes to rent",
+      "href": "properties/index.html",
+      "page": "properties"
+    },
+    {
+      "label": "Landlords",
+      "href": "landlords/index.html",
+      "page": "landlords"
+    },
+    {
+      "label": "Tenant support",
+      "href": "tenants/index.html",
+      "page": "tenants"
+    },
+    {
+      "label": "Apply online",
+      "href": "apply/index.html",
+      "page": "apply"
+    }
+  ],
+  "home": {
+    "title": "Rent, let and live well in East London.",
+    "lede": "Browse homes with real floor sizes and clear costs, apply online in about ten minutes, and get repairs sorted by a team that answers the phone.",
+    "audiences": [
+      {
+        "id": "rent",
+        "kicker": "Looking to rent",
+        "title": "Find a home",
+        "text": "Search every available house, flat and studio on one map. Book a viewing or apply online.",
+        "links": [
+          {
+            "label": "Browse homes to rent",
+            "href": "properties/index.html",
+            "primary": true
+          },
+          {
+            "label": "Start an application",
+            "href": "apply/index.html"
+          }
+        ]
+      },
+      {
+        "id": "landlords",
+        "kicker": "Property owners",
+        "title": "Let and manage",
+        "text": "From finding a tenant to running repairs and compliance. Three packages, fixed percentages, no surprises.",
+        "links": [
+          {
+            "label": "See packages",
+            "href": "landlords/index.html#packages",
+            "primary": true
+          },
+          {
+            "label": "Request a valuation",
+            "href": "landlords/index.html#valuation"
+          }
+        ]
+      },
+      {
+        "id": "tenants",
+        "kicker": "Current tenants",
+        "title": "Get support",
+        "text": "Report a repair with photos, check what counts as an emergency, and find answers about rent and deposits.",
+        "links": [
+          {
+            "label": "Report a repair",
+            "href": "tenants/index.html#repair",
+            "primary": true
+          },
+          {
+            "label": "Tenant questions",
+            "href": "tenants/index.html#faq"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Search and shortlist",
+        "text": "Filter by type, bedrooms and budget. Every listing shows the deposit, council tax band and energy rating up front."
+      },
+      {
+        "title": "View it",
+        "text": "Send an enquiry from the listing. We offer evening and Saturday viewings and confirm by email."
+      },
+      {
+        "title": "Apply online",
+        "text": "One form covers your details, income and references. We tell you within two working days if referencing passes."
+      },
+      {
+        "title": "Move in",
+        "text": "Sign the tenancy online, pay the first month and the deposit, and collect keys from the Elder Wharf office."
+      }
+    ],
+    "landlordPitch": "We manage homes across six East London neighbourhoods. Landlords get a named property manager, monthly statements and a repairs log they can read online."
+  },
+  "areas": [
+    {
+      "id": "hollin-green",
+      "name": "Hollin Green",
+      "x": 250,
+      "y": 205
+    },
+    {
+      "id": "bramwell-fields",
+      "name": "Bramwell Fields",
+      "x": 150,
+      "y": 640
+    },
+    {
+      "id": "elder-wharf",
+      "name": "Elder Wharf",
+      "x": 455,
+      "y": 405
+    },
+    {
+      "id": "fenwick-park",
+      "name": "Fenwick Park",
+      "x": 655,
+      "y": 155
+    },
+    {
+      "id": "copper-basin",
+      "name": "Copper Basin",
+      "x": 330,
+      "y": 690
+    },
+    {
+      "id": "ravens-quay",
+      "name": "Ravens Quay",
+      "x": 690,
+      "y": 585
+    }
+  ],
+  "map": {
+    "width": 800,
+    "height": 960,
+    "river": {
+      "name": "River Lume",
+      "path": "M -20 845 C 120 800 230 790 330 830 C 430 870 520 880 610 845 C 700 810 760 790 820 800 L 820 960 L -20 960 Z",
+      "labelX": 520,
+      "labelY": 925
+    },
+    "basin": {
+      "x": 300,
+      "y": 740,
+      "w": 120,
+      "h": 70
+    },
+    "canal": {
+      "name": "Lume Navigation",
+      "path": "M 525 -10 C 520 120 540 240 515 360 C 495 460 505 600 520 700 C 528 760 540 800 560 860",
+      "labelX": 548,
+      "labelY": 250
+    },
+    "parks": [
+      {
+        "name": "Hollin Green Common",
+        "path": "M 140 250 C 175 225 255 232 300 250 C 318 290 300 330 250 342 C 200 350 150 330 132 300 Z",
+        "labelX": 210,
+        "labelY": 292
+      },
+      {
+        "name": "Fenwick Park",
+        "path": "M 600 90 C 650 70 740 80 770 110 C 785 160 770 200 730 212 C 680 222 618 205 596 170 Z",
+        "labelX": 688,
+        "labelY": 152,
+        "hideLabel": true
+      },
+      {
+        "name": "Bramwell Fields",
+        "path": "M 40 560 C 80 540 170 545 205 570 C 220 610 205 650 160 662 C 110 672 55 652 36 618 Z",
+        "labelX": 0,
+        "labelY": 0,
+        "hideLabel": true
+      },
+      {
+        "name": "Elder Marshes",
+        "path": "M 600 270 C 640 255 720 262 760 285 C 772 320 760 352 720 360 C 670 366 618 352 600 320 Z",
+        "labelX": 682,
+        "labelY": 314
+      }
+    ],
+    "roads": [
+      {
+        "name": "High Road",
+        "path": "M 330 -10 C 325 150 345 300 330 450 C 318 560 300 680 310 760",
+        "major": true,
+        "labelX": 300,
+        "labelY": 120,
+        "labelAngle": -88
+      },
+      {
+        "name": "Commercial Way",
+        "path": "M -10 470 C 150 455 300 470 450 480 C 600 490 700 470 810 455",
+        "major": true,
+        "labelX": 170,
+        "labelY": 452,
+        "labelAngle": -2
+      },
+      {
+        "name": "Quay Road",
+        "path": "M 450 480 C 520 560 640 640 810 690",
+        "major": true,
+        "labelX": 700,
+        "labelY": 668,
+        "labelAngle": 18
+      },
+      {
+        "name": "Mill Lane",
+        "path": "M -10 380 C 120 370 220 360 330 350"
+      },
+      {
+        "name": "Fenwick Road",
+        "path": "M 330 210 C 450 200 560 210 810 230"
+      },
+      {
+        "name": "Basin Street",
+        "path": "M 140 700 C 220 690 280 700 330 720"
+      }
+    ],
+    "rail": [
+      {
+        "name": "Rail line",
+        "path": "M -10 432 L 810 310",
+        "stations": [
+          {
+            "name": "Bramwell Road",
+            "x": 110,
+            "y": 414,
+            "labelDx": 0,
+            "labelDy": -18,
+            "anchor": "middle"
+          },
+          {
+            "name": "Hollin Green",
+            "x": 380,
+            "y": 374,
+            "labelDx": -16,
+            "labelDy": -16,
+            "anchor": "end"
+          },
+          {
+            "name": "Fenwick Park",
+            "x": 640,
+            "y": 335,
+            "labelDx": 18,
+            "labelDy": 34,
+            "anchor": "start"
+          }
+        ]
+      },
+      {
+        "name": "Light rail",
+        "path": "M 250 620 C 350 615 460 620 560 640 C 650 660 720 690 810 735",
+        "stations": [
+          {
+            "name": "Elder Wharf",
+            "x": 470,
+            "y": 624,
+            "labelDx": 0,
+            "labelDy": 34,
+            "anchor": "middle"
+          },
+          {
+            "name": "Ravens Quay",
+            "x": 700,
+            "y": 685,
+            "labelDx": 16,
+            "labelDy": -14,
+            "anchor": "start"
+          }
+        ]
+      }
+    ]
+  },
+  "types": [
+    {
+      "id": "house",
+      "label": "Houses",
+      "single": "House"
+    },
+    {
+      "id": "flat",
+      "label": "Flats & apartments",
+      "single": "Flat"
+    },
+    {
+      "id": "studio",
+      "label": "Studios",
+      "single": "Studio"
+    }
+  ],
+  "filters": {
+    "beds": [
+      {
+        "value": "",
+        "label": "Any"
+      },
+      {
+        "value": "1",
+        "label": "1+"
+      },
+      {
+        "value": "2",
+        "label": "2+"
+      },
+      {
+        "value": "3",
+        "label": "3+"
+      },
+      {
+        "value": "4",
+        "label": "4+"
+      }
+    ],
+    "maxPrice": [
+      {
+        "value": "",
+        "label": "No limit"
+      },
+      {
+        "value": "1500",
+        "label": "£1,500 pcm"
+      },
+      {
+        "value": "2000",
+        "label": "£2,000 pcm"
+      },
+      {
+        "value": "2500",
+        "label": "£2,500 pcm"
+      },
+      {
+        "value": "3000",
+        "label": "£3,000 pcm"
+      },
+      {
+        "value": "3500",
+        "label": "£3,500 pcm"
+      }
+    ],
+    "sort": [
+      {
+        "value": "recommended",
+        "label": "Recommended"
+      },
+      {
+        "value": "price-asc",
+        "label": "Price: low to high"
+      },
+      {
+        "value": "price-desc",
+        "label": "Price: high to low"
+      },
+      {
+        "value": "available",
+        "label": "Available soonest"
+      }
+    ]
+  },
+  "properties": [
+    {
+      "slug": "brook-terrace-hollin-green",
+      "title": "Victorian terrace on Brook Terrace",
+      "type": "house",
+      "subtype": "Terraced house",
+      "area": "hollin-green",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1080,
+      "price": 2650,
+      "availableFrom": "2027-01-15",
+      "furnished": "Unfurnished",
+      "councilTax": "D",
+      "epc": "C",
+      "station": "Hollin Green",
+      "walkMins": 6,
+      "x": 300,
+      "y": 300,
+      "featured": true,
+      "summary": "Three bedrooms, a through lounge and a west-facing garden, two streets from the common.",
+      "description": "A bay-fronted Victorian house with original fireplaces, a through lounge, a kitchen extended into the side return and a 40 ft west-facing garden. Two doubles and a single upstairs, with a family bathroom and separate WC. Hollin Green Common is two streets away and the station six minutes on foot.",
+      "features": [
+        "40 ft west-facing garden",
+        "Kitchen with side-return extension",
+        "Original fireplaces",
+        "Separate upstairs WC",
+        "Gas central heating",
+        "Pets considered"
+      ],
+      "look": {
+        "wall": "#C9B48A",
+        "trim": "#F4EFE2",
+        "door": "#2F4A3E",
+        "accent": "#7C9A7E",
+        "floors": 2
+      }
+    },
+    {
+      "slug": "canal-view-elder-wharf",
+      "title": "Canal-view flat at Lockside House",
+      "type": "flat",
+      "subtype": "Apartment",
+      "area": "elder-wharf",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 780,
+      "price": 2100,
+      "availableFrom": "2027-01-04",
+      "furnished": "Furnished",
+      "councilTax": "C",
+      "epc": "B",
+      "station": "Elder Wharf",
+      "walkMins": 4,
+      "x": 540,
+      "y": 560,
+      "featured": true,
+      "summary": "Fourth-floor flat with a balcony over the Lume Navigation and two bathrooms.",
+      "description": "A fourth-floor flat in a 2019 building with a balcony facing the canal. Open-plan kitchen and living space, a main bedroom with en-suite shower room and a second double next to the family bathroom. Lift, bike store and a concierge on weekdays.",
+      "features": [
+        "Balcony facing the canal",
+        "En-suite to main bedroom",
+        "Lift and concierge",
+        "Secure bike store",
+        "Underfloor heating",
+        "Fibre broadband available"
+      ],
+      "look": {
+        "wall": "#D8D2C4",
+        "trim": "#3E4A47",
+        "door": "#3E4A47",
+        "accent": "#C97B4A",
+        "floors": 6
+      }
+    },
+    {
+      "slug": "ravens-quay-studio",
+      "title": "Riverside studio on Ravens Quay",
+      "type": "studio",
+      "subtype": "Studio flat",
+      "area": "ravens-quay",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 410,
+      "price": 1350,
+      "availableFrom": "2026-12-28",
+      "furnished": "Furnished",
+      "councilTax": "B",
+      "epc": "C",
+      "station": "Ravens Quay",
+      "walkMins": 3,
+      "x": 720,
+      "y": 745,
+      "featured": false,
+      "summary": "Compact furnished studio with a full kitchen, three minutes from the light rail.",
+      "description": "A furnished studio in a converted grain store, with a separate kitchen area, a shower room and a sleeping alcove behind a timber screen. Large arched windows face the quay. Bills are not included.",
+      "features": [
+        "Arched windows facing the quay",
+        "Separate kitchen area",
+        "Furnished",
+        "Bills not included",
+        "Communal roof terrace"
+      ],
+      "look": {
+        "wall": "#9A5B45",
+        "trim": "#2B2F2E",
+        "door": "#2B2F2E",
+        "accent": "#D9A441",
+        "floors": 3
+      }
+    },
+    {
+      "slug": "bramwell-fields-family-house",
+      "title": "Four-bed family house by Bramwell Fields",
+      "type": "house",
+      "subtype": "Semi-detached house",
+      "area": "bramwell-fields",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1420,
+      "price": 3400,
+      "availableFrom": "2027-02-01",
+      "furnished": "Unfurnished",
+      "councilTax": "E",
+      "epc": "C",
+      "station": "Bramwell Road",
+      "walkMins": 9,
+      "x": 150,
+      "y": 520,
+      "featured": true,
+      "summary": "Semi-detached house with a driveway, four bedrooms and a garden backing onto the fields.",
+      "description": "An Edwardian semi with off-street parking, a double reception room, a kitchen-diner opening to the garden and a ground-floor shower room. Four bedrooms upstairs including a loft room with eaves storage. The garden gate opens straight onto Bramwell Fields.",
+      "features": [
+        "Driveway for one car",
+        "Garden backing onto Bramwell Fields",
+        "Kitchen-diner",
+        "Loft bedroom",
+        "Two bathrooms",
+        "Close to primary schools"
+      ],
+      "look": {
+        "wall": "#A65A3F",
+        "trim": "#F1ECE0",
+        "door": "#1F3B57",
+        "accent": "#5F7F94",
+        "floors": 2
+      }
+    },
+    {
+      "slug": "copper-basin-one-bed",
+      "title": "One-bed flat on Copper Basin",
+      "type": "flat",
+      "subtype": "Apartment",
+      "area": "copper-basin",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 540,
+      "price": 1725,
+      "availableFrom": "2027-01-10",
+      "furnished": "Part furnished",
+      "councilTax": "B",
+      "epc": "B",
+      "station": "Elder Wharf",
+      "walkMins": 7,
+      "x": 420,
+      "y": 735,
+      "featured": false,
+      "summary": "Bright one-bed overlooking the basin, with a winter garden and a gym in the building.",
+      "description": "A one-bedroom flat with a glazed winter garden overlooking Copper Basin. Kitchen with integrated appliances, a double bedroom with fitted wardrobes and a bathroom with a bath. Residents' gym and parcel room.",
+      "features": [
+        "Winter garden overlooking the basin",
+        "Integrated appliances",
+        "Fitted wardrobes",
+        "Residents' gym",
+        "Parcel room"
+      ],
+      "look": {
+        "wall": "#BFC7C2",
+        "trim": "#27413B",
+        "door": "#27413B",
+        "accent": "#B4452A",
+        "floors": 5
+      }
+    },
+    {
+      "slug": "fenwick-park-maisonette",
+      "title": "Two-bed maisonette near Fenwick Park",
+      "type": "flat",
+      "subtype": "Maisonette",
+      "area": "fenwick-park",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 860,
+      "price": 2250,
+      "availableFrom": "2027-01-20",
+      "furnished": "Unfurnished",
+      "councilTax": "C",
+      "epc": "D",
+      "station": "Fenwick Park",
+      "walkMins": 5,
+      "x": 640,
+      "y": 445,
+      "featured": false,
+      "summary": "Split-level maisonette with its own front door and a roof terrace.",
+      "description": "The top two floors of a converted Victorian house, with its own front door. Living room and kitchen on the first floor, two bedrooms and a bathroom above, and a private roof terrace off the landing.",
+      "features": [
+        "Own front door",
+        "Private roof terrace",
+        "Split level",
+        "Wooden floors",
+        "Gas central heating"
+      ],
+      "look": {
+        "wall": "#E6DDCB",
+        "trim": "#FFFFFF",
+        "door": "#8A3B2E",
+        "accent": "#8A3B2E",
+        "floors": 3
+      }
+    },
+    {
+      "slug": "elder-wharf-warehouse-loft",
+      "title": "Warehouse loft studio at Elder Wharf",
+      "type": "studio",
+      "subtype": "Loft studio",
+      "area": "elder-wharf",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 620,
+      "price": 1550,
+      "availableFrom": "2027-01-06",
+      "furnished": "Unfurnished",
+      "councilTax": "B",
+      "epc": "C",
+      "station": "Elder Wharf",
+      "walkMins": 5,
+      "x": 465,
+      "y": 480,
+      "featured": false,
+      "summary": "High-ceilinged loft studio with exposed brick and a mezzanine sleeping deck.",
+      "description": "A 620 sq ft loft in a converted Victorian warehouse, with 3.6 m ceilings, steel-framed windows and a mezzanine sleeping deck. The kitchen runs along one wall under the mezzanine; the shower room has a walk-in shower.",
+      "features": [
+        "3.6 m ceilings",
+        "Mezzanine sleeping deck",
+        "Exposed brick",
+        "Steel-framed windows",
+        "Walk-in shower"
+      ],
+      "look": {
+        "wall": "#8E5038",
+        "trim": "#1E2221",
+        "door": "#1E2221",
+        "accent": "#4E7A6A",
+        "floors": 4
+      }
+    },
+    {
+      "slug": "hollin-green-garden-flat",
+      "title": "One-bed garden flat in Hollin Green",
+      "type": "flat",
+      "subtype": "Garden flat",
+      "area": "hollin-green",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 590,
+      "price": 1800,
+      "availableFrom": "2027-02-14",
+      "furnished": "Unfurnished",
+      "councilTax": "B",
+      "epc": "D",
+      "station": "Hollin Green",
+      "walkMins": 8,
+      "x": 190,
+      "y": 330,
+      "featured": false,
+      "summary": "Ground-floor flat with sole use of a walled garden, next to the common.",
+      "description": "The ground floor of a Victorian conversion with sole use of a walled rear garden. A large front reception with bay window, a double bedroom at the back opening onto the garden, and a modern kitchen and bathroom.",
+      "features": [
+        "Sole use of walled garden",
+        "Bay-fronted reception",
+        "Bedroom opens onto garden",
+        "Modern kitchen",
+        "Pets considered"
+      ],
+      "look": {
+        "wall": "#D9CBA8",
+        "trim": "#FFFFFF",
+        "door": "#5B3A5A",
+        "accent": "#5B3A5A",
+        "floors": 2
+      }
+    },
+    {
+      "slug": "marsh-row-cottage",
+      "title": "Two-bed cottage on Marsh Row",
+      "type": "house",
+      "subtype": "End-of-terrace cottage",
+      "area": "fenwick-park",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 830,
+      "price": 2300,
+      "availableFrom": "2027-01-27",
+      "furnished": "Unfurnished",
+      "councilTax": "C",
+      "epc": "D",
+      "station": "Fenwick Park",
+      "walkMins": 7,
+      "x": 700,
+      "y": 250,
+      "featured": false,
+      "summary": "Workers' cottage with a courtyard garden, facing Elder Marshes.",
+      "description": "A two-up, two-down workers' cottage at the end of a quiet terrace facing Elder Marshes. Knocked-through living room, a kitchen with space for a table, a paved courtyard garden and a bathroom upstairs.",
+      "features": [
+        "Faces Elder Marshes",
+        "Courtyard garden",
+        "Knocked-through living room",
+        "Quiet terrace",
+        "Bike shed"
+      ],
+      "look": {
+        "wall": "#E4DFD3",
+        "trim": "#3A4B44",
+        "door": "#C2873A",
+        "accent": "#C2873A",
+        "floors": 2
+      }
+    },
+    {
+      "slug": "quayside-penthouse",
+      "title": "Three-bed penthouse at Quayside",
+      "type": "flat",
+      "subtype": "Penthouse",
+      "area": "ravens-quay",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1180,
+      "price": 3050,
+      "availableFrom": "2027-03-01",
+      "furnished": "Furnished",
+      "councilTax": "E",
+      "epc": "B",
+      "station": "Ravens Quay",
+      "walkMins": 5,
+      "x": 590,
+      "y": 660,
+      "featured": true,
+      "summary": "Top-floor flat with a wraparound terrace and views down the river.",
+      "description": "A three-bedroom penthouse on the ninth floor with a wraparound terrace looking down the River Lume. Open-plan living space, a kitchen with island, a main bedroom with dressing area and en-suite, and two further doubles.",
+      "features": [
+        "Wraparound terrace",
+        "River views",
+        "Kitchen island",
+        "En-suite and dressing area",
+        "Underground parking space",
+        "Concierge"
+      ],
+      "look": {
+        "wall": "#CFC8BA",
+        "trim": "#1F2A28",
+        "door": "#1F2A28",
+        "accent": "#2F6F73",
+        "floors": 6
+      }
+    }
+  ],
+  "forms": {
+    "enquiry": {
+      "endpoint": "",
+      "submitLabel": "Send enquiry",
+      "fields": [
+        {
+          "name": "enquiryType",
+          "label": "What would you like to do?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "Book a viewing",
+            "Ask a question"
+          ],
+          "default": "Book a viewing",
+          "empty": "Choose a viewing or a question."
+        },
+        {
+          "name": "name",
+          "label": "Full name",
+          "type": "text",
+          "required": true,
+          "autocomplete": "name"
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true,
+          "autocomplete": "email",
+          "half": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "required": true,
+          "autocomplete": "tel",
+          "half": true
+        },
+        {
+          "name": "viewingTime",
+          "label": "Best time for a viewing",
+          "type": "select",
+          "options": [
+            "Weekday daytime",
+            "Weekday evening (after 5pm)",
+            "Saturday morning",
+            "Any time"
+          ],
+          "placeholder": "Choose a time"
+        },
+        {
+          "name": "message",
+          "label": "Message",
+          "type": "textarea",
+          "maxLength": 600,
+          "hint": "Optional. For example your move-in date or who will live there."
+        }
+      ]
+    },
+    "valuation": {
+      "endpoint": "",
+      "submitLabel": "Request valuation",
+      "fields": [
+        {
+          "name": "address",
+          "label": "Property address",
+          "type": "text",
+          "required": true,
+          "autocomplete": "street-address",
+          "hint": "First line is enough.",
+          "empty": "Enter the property address."
+        },
+        {
+          "name": "postcode",
+          "label": "Postcode",
+          "type": "postcode",
+          "required": true,
+          "autocomplete": "postal-code",
+          "half": true
+        },
+        {
+          "name": "propertyType",
+          "label": "Property type",
+          "type": "select",
+          "required": true,
+          "options": [
+            "House",
+            "Flat or apartment",
+            "Studio",
+            "Maisonette",
+            "HMO"
+          ],
+          "placeholder": "Choose a type",
+          "half": true
+        },
+        {
+          "name": "bedrooms",
+          "label": "Bedrooms",
+          "type": "number",
+          "required": true,
+          "min": 0,
+          "max": 10,
+          "half": true,
+          "hint": "0 for a studio"
+        },
+        {
+          "name": "status",
+          "label": "Current status",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Empty now",
+            "Tenanted, managed by me",
+            "Tenanted, managed by another agent",
+            "Not yet bought"
+          ],
+          "placeholder": "Choose one",
+          "half": true
+        },
+        {
+          "name": "service",
+          "label": "Service you're interested in",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "Let only",
+            "Let and rent collection",
+            "Fully managed",
+            "Not sure yet"
+          ],
+          "empty": "Choose a service, or \"Not sure yet\"."
+        },
+        {
+          "name": "name",
+          "label": "Full name",
+          "type": "text",
+          "required": true,
+          "autocomplete": "name"
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true,
+          "autocomplete": "email",
+          "half": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "required": true,
+          "autocomplete": "tel",
+          "half": true
+        }
+      ]
+    },
+    "maintenance": {
+      "endpoint": "",
+      "submitLabel": "Send repair request",
+      "maxPhotos": 4,
+      "maxPhotoMB": 8,
+      "fields": [
+        {
+          "name": "address",
+          "label": "Your address",
+          "type": "text",
+          "required": true,
+          "autocomplete": "street-address",
+          "hint": "The property you rent from us.",
+          "empty": "Enter your address."
+        },
+        {
+          "name": "postcode",
+          "label": "Postcode",
+          "type": "postcode",
+          "required": true,
+          "autocomplete": "postal-code",
+          "half": true
+        },
+        {
+          "name": "category",
+          "label": "What needs fixing?",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Plumbing or leak",
+            "Heating or hot water",
+            "Electrics",
+            "Appliance",
+            "Damp or mould",
+            "Doors, windows or locks",
+            "Pests",
+            "Something else"
+          ],
+          "placeholder": "Choose a category",
+          "half": true,
+          "empty": "Choose what needs fixing."
+        },
+        {
+          "name": "urgency",
+          "label": "How urgent is it?",
+          "type": "radio",
+          "required": true,
+          "options": [
+            {
+              "value": "emergency",
+              "label": "Emergency",
+              "hint": "Risk to safety or serious damage: no heating in winter, major leak, no power, can't lock the door."
+            },
+            {
+              "value": "urgent",
+              "label": "Urgent",
+              "hint": "Affects daily life: no hot water, broken fridge, toilet not working (one of two)."
+            },
+            {
+              "value": "routine",
+              "label": "Routine",
+              "hint": "Can wait a few days: dripping tap, sticking door, broken blind."
+            }
+          ],
+          "empty": "Choose how urgent the repair is."
+        },
+        {
+          "name": "description",
+          "label": "Describe the problem",
+          "type": "textarea",
+          "required": true,
+          "minLength": 15,
+          "maxLength": 800,
+          "hint": "Where it is, when it started and anything you've tried.",
+          "empty": "Describe the problem."
+        },
+        {
+          "name": "photos",
+          "label": "Photos",
+          "type": "file",
+          "hint": "Up to 4 photos (JPG, PNG, WEBP or HEIC, 8 MB each). Photos help the contractor bring the right parts."
+        },
+        {
+          "name": "access",
+          "label": "Access",
+          "type": "radio",
+          "required": true,
+          "options": [
+            "The contractor can use the office keys if I'm out",
+            "Please arrange a time with me first"
+          ],
+          "empty": "Tell us how the contractor can get in."
+        },
+        {
+          "name": "name",
+          "label": "Full name",
+          "type": "text",
+          "required": true,
+          "autocomplete": "name"
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true,
+          "autocomplete": "email",
+          "half": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "required": true,
+          "autocomplete": "tel",
+          "half": true
+        }
+      ]
+    },
+    "apply": {
+      "endpoint": "",
+      "incomeMultiple": 30,
+      "steps": [
+        {
+          "id": "home",
+          "title": "The home",
+          "fields": [
+            {
+              "name": "property",
+              "label": "Property you're applying for",
+              "type": "property",
+              "required": true,
+              "empty": "Choose the property you're applying for."
+            },
+            {
+              "name": "moveIn",
+              "label": "Preferred move-in date",
+              "type": "date",
+              "required": true,
+              "minOffsetDays": 1,
+              "half": true
+            },
+            {
+              "name": "plannedStay",
+              "label": "How long do you plan to stay?",
+              "type": "select",
+              "required": true,
+              "options": [
+                "Under a year",
+                "1–2 years",
+                "2 years or more",
+                "Not sure yet"
+              ],
+              "placeholder": "Choose one",
+              "half": true,
+              "hint": "Doesn't bind you. Tenancies are periodic.",
+              "empty": "Choose how long you plan to stay."
+            },
+            {
+              "name": "adults",
+              "label": "Adults who will live there",
+              "type": "number",
+              "required": true,
+              "min": 1,
+              "max": 8,
+              "half": true,
+              "hint": "Including you"
+            },
+            {
+              "name": "children",
+              "label": "Children",
+              "type": "number",
+              "required": true,
+              "min": 0,
+              "max": 8,
+              "half": true,
+              "default": "0"
+            },
+            {
+              "name": "pets",
+              "label": "Pets",
+              "type": "radio",
+              "required": true,
+              "options": [
+                "No pets",
+                "Yes, I have pets"
+              ],
+              "default": "No pets"
+            }
+          ]
+        },
+        {
+          "id": "you",
+          "title": "About you",
+          "fields": [
+            {
+              "name": "firstName",
+              "label": "First name",
+              "type": "text",
+              "required": true,
+              "autocomplete": "given-name",
+              "half": true
+            },
+            {
+              "name": "lastName",
+              "label": "Last name",
+              "type": "text",
+              "required": true,
+              "autocomplete": "family-name",
+              "half": true
+            },
+            {
+              "name": "email",
+              "label": "Email",
+              "type": "email",
+              "required": true,
+              "autocomplete": "email",
+              "half": true
+            },
+            {
+              "name": "phone",
+              "label": "Phone",
+              "type": "tel",
+              "required": true,
+              "autocomplete": "tel",
+              "half": true
+            },
+            {
+              "name": "currentAddress",
+              "label": "Current address",
+              "type": "text",
+              "required": true,
+              "autocomplete": "street-address",
+              "empty": "Enter your current address."
+            },
+            {
+              "name": "currentPostcode",
+              "label": "Postcode",
+              "type": "postcode",
+              "required": true,
+              "autocomplete": "postal-code",
+              "half": true
+            },
+            {
+              "name": "timeAtAddress",
+              "label": "Time at this address",
+              "type": "select",
+              "required": true,
+              "options": [
+                "Less than 1 year",
+                "1–3 years",
+                "More than 3 years"
+              ],
+              "placeholder": "Choose one",
+              "half": true,
+              "empty": "Choose how long you have lived there."
+            }
+          ]
+        },
+        {
+          "id": "income",
+          "title": "Work and income",
+          "fields": [
+            {
+              "name": "employment",
+              "label": "Employment status",
+              "type": "select",
+              "required": true,
+              "options": [
+                "Employed full time",
+                "Employed part time",
+                "Self-employed",
+                "Student",
+                "Retired",
+                "Not working"
+              ],
+              "placeholder": "Choose one",
+              "empty": "Choose your employment status."
+            },
+            {
+              "name": "employer",
+              "label": "Employer or business name",
+              "type": "text",
+              "half": true,
+              "hint": "Leave blank if not working"
+            },
+            {
+              "name": "jobTitle",
+              "label": "Job title",
+              "type": "text",
+              "half": true
+            },
+            {
+              "name": "income",
+              "label": "Annual income before tax (£)",
+              "type": "money",
+              "required": true,
+              "min": 0,
+              "max": 5000000,
+              "hint": "Your own income. Enter 0 if none.",
+              "empty": "Enter your annual income, or 0."
+            },
+            {
+              "name": "guarantor",
+              "label": "Guarantor",
+              "type": "radio",
+              "required": true,
+              "options": [
+                "I don't need a guarantor",
+                "I have a UK guarantor",
+                "I'd like to discuss options"
+              ],
+              "default": "I don't need a guarantor"
+            }
+          ]
+        },
+        {
+          "id": "references",
+          "title": "References",
+          "fields": [
+            {
+              "name": "landlordName",
+              "label": "Current or last landlord or agent",
+              "type": "text",
+              "half": true,
+              "hint": "Leave blank if you haven't rented before"
+            },
+            {
+              "name": "landlordEmail",
+              "label": "Their email",
+              "type": "email-optional",
+              "half": true
+            },
+            {
+              "name": "refereeName",
+              "label": "Employer or character referee",
+              "type": "text",
+              "required": true,
+              "half": true,
+              "empty": "Enter a referee's name."
+            },
+            {
+              "name": "refereeEmail",
+              "label": "Referee's email",
+              "type": "email",
+              "required": true,
+              "half": true,
+              "empty": "Enter your referee's email address."
+            }
+          ]
+        },
+        {
+          "id": "declare",
+          "title": "Declarations",
+          "fields": [
+            {
+              "name": "rightToRent",
+              "label": "I declare that I have the right to rent in the UK, and I will show my original documents for a right-to-rent check before the tenancy starts. This is my own declaration.",
+              "type": "checkbox",
+              "required": true,
+              "error": "Tick this to confirm your own right-to-rent declaration."
+            },
+            {
+              "name": "referencing",
+              "label": "I agree that Quayward Lettings and its referencing partner may check the information I've given, including credit and references.",
+              "type": "checkbox",
+              "required": true,
+              "error": "Tick this so we can carry out referencing."
+            },
+            {
+              "name": "accurate",
+              "label": "The information in this application is true and complete to the best of my knowledge.",
+              "type": "checkbox",
+              "required": true,
+              "error": "Tick this to confirm your details are accurate."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "landlords": {
+    "lede": "A named property manager, rent paid out within three working days and a repairs log you can read any time. We look after about 240 homes in six neighbourhoods.",
+    "packages": [
+      {
+        "id": "let-only",
+        "name": "Let only",
+        "fee": "8%",
+        "feeNote": "of the first year's rent, + VAT",
+        "for": "You'll manage the tenancy yourself.",
+        "includes": [
+          "Valuation and marketing advice",
+          "Listing with photos and floor plan",
+          "Accompanied viewings",
+          "Referencing and right-to-rent checks",
+          "Tenancy agreement and deposit registration"
+        ]
+      },
+      {
+        "id": "rent-collection",
+        "name": "Let and rent collection",
+        "fee": "10%",
+        "feeNote": "of monthly rent, + VAT",
+        "for": "We collect rent and chase arrears; you handle repairs.",
+        "includes": [
+          "Everything in Let only",
+          "Monthly rent collection",
+          "Arrears chasing and notices",
+          "Monthly statements",
+          "Annual rent review"
+        ]
+      },
+      {
+        "id": "fully-managed",
+        "name": "Fully managed",
+        "fee": "14%",
+        "feeNote": "of monthly rent, + VAT",
+        "for": "We run the property day to day.",
+        "featured": true,
+        "includes": [
+          "Everything in Rent collection",
+          "Repairs with vetted contractors",
+          "24-hour emergency line for tenants",
+          "Gas, electrical and alarm compliance",
+          "Two inspections a year with photo reports",
+          "Check-in, check-out and deposit returns"
+        ]
+      }
+    ],
+    "compliance": [
+      {
+        "title": "Safety certificates",
+        "text": "Gas safety every year, electrical inspection every five years, smoke and CO alarms checked at each new tenancy."
+      },
+      {
+        "title": "Deposits",
+        "text": "Every deposit registered with a government-approved scheme within 30 days, with the prescribed information sent to the tenant."
+      },
+      {
+        "title": "Right to rent",
+        "text": "Checks carried out and recorded for every adult before the tenancy starts."
+      },
+      {
+        "title": "Licensing",
+        "text": "We check whether your street needs a selective or additional licence and handle the application."
+      }
+    ]
+  },
+  "tenants": {
+    "lede": "Report a repair, find out what happens next, and get answers about rent, deposits and moving out.",
+    "emergencyText": "Smell gas? Leave the property, don't use switches, and call the National Gas Emergency Service on 0800 111 999, then call us. For any other emergency out of hours, call our emergency line.",
+    "responseTimes": [
+      {
+        "label": "Emergency",
+        "time": "Attended within 24 hours",
+        "note": "Made safe first, fixed after."
+      },
+      {
+        "label": "Urgent",
+        "time": "Within 3 working days",
+        "note": "We confirm the visit by text."
+      },
+      {
+        "label": "Routine",
+        "time": "Within 14 days",
+        "note": "Booked at a time that suits you."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I pay my rent?",
+        "a": "By standing order to the account in your tenancy agreement, on the date shown there. Use your tenancy reference as the payment reference so we can match it on the day."
+      },
+      {
+        "q": "Where is my deposit held?",
+        "a": "In a government-approved tenancy deposit scheme. We sent you the scheme's certificate and prescribed information within 30 days of your tenancy starting. Ask us if you need another copy."
+      },
+      {
+        "q": "Who pays for repairs?",
+        "a": "Your landlord pays for repairs to the structure, heating, hot water, plumbing, electrics and supplied appliances. You pay for damage caused by you or your guests beyond normal wear and tear, and for small jobs like replacing light bulbs."
+      },
+      {
+        "q": "What should I do about condensation or mould?",
+        "a": "Report it with photos as soon as you see it. We send someone to find the cause. In the meantime, keep rooms ventilated, use extractor fans when cooking and showering, and dry clothes outside or by an open window where you can."
+      },
+      {
+        "q": "How much notice do I give to move out?",
+        "a": "Tenancies in England are now periodic (rolling), so you can end yours with at least two months' notice in writing. Send it to the email in your agreement and we'll confirm receipt within two working days."
+      },
+      {
+        "q": "When do I get my deposit back?",
+        "a": "After the check-out inspection we send a proposal within ten working days. Once you and the landlord agree, the scheme releases the money, usually within five working days."
+      }
+    ]
+  }
+}

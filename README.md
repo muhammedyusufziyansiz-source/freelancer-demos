@@ -1,6 +1,6 @@
 # Freelancer.com concept demos
 
-Three working concept sites built for three Freelancer.com listings (Dec 2026). Every brand, person,
+Six working concept sites built for Freelancer.com listings (Dec 2026). Every brand, person,
 price and phone number in them is fictional sample content, and each page says so.
 
 | Folder | Listing | What it shows |
@@ -8,6 +8,9 @@ price and phone number in them is fictional sample content, and each page says s
 | `cleaning/` | Local Cleaning Website With Quotes | "Fennick Cleaning": home, 4 service pages, 4 town pages (local SEO), quote form with photo upload |
 | `portfolio/` | Client-Ready Portfolio Website | "Mira Kade": work index with filter and live preview, 6 case-study pages, dark theme, contact form |
 | `homepage/` | Refresh Homepage User Experience | "Jobwell": redesigned SaaS homepage with a working schedule demo and a "Show UX notes" layer explaining each decision |
+| `mortgage/` | High-End 3D Mortgage Website Redesign | "Larkmoor Home Loans": WebGL 3D hero with SVG fallback, payment estimator, 5-step quote form, 4 loan pages |
+| `rentals/` | Interactive Property Management Website | "Quayward Lettings": searchable listings with a linked SVG map, 10 detail pages, 6-step application, landlord and tenant pages |
+| `retouch/` | Photo Editing Website and Marketing | "Rangrez Retouch": before/after sliders, upload + package + GST checkout (demo payment), order tracking with ZIP download, social media kit |
 
 The homepage demo is an *after* only. A real before/after needs the client's current site.
 
@@ -22,6 +25,9 @@ The homepage demo is an *after* only. A real before/after needs the client's cur
 node cleaning/build.mjs
 node portfolio/build.mjs
 node homepage/build.mjs
+node mortgage/build.mjs
+node rentals/build.mjs
+node retouch/build.mjs
 ```
 
 ## Forms
@@ -47,6 +53,9 @@ trial form success and failure.
 cd test
 npm install
 npm test        # last run: 165/165 checks passed (see last-run.json)
+node run-mortgage.mjs   # 95/95  (last-run-mortgage.json)
+node run-rentals.mjs    # 221/221 (last-run-rentals.json)
+node run-retouch.mjs    # 135/135 (last-run-retouch.json)
 ```
 
 ## Publishing

@@ -1,0 +1,569 @@
+{
+  "brand": {
+    "name": "Rangrez Retouch Studio",
+    "short": "Rangrez",
+    "tagline": "Portrait, product and property photo editing, ordered online",
+    "city": "Pune",
+    "email": "orders@rangrez.example",
+    "whatsapp": "+91 98765 01234",
+    "whatsappHref": "+919876501234",
+    "hours": "Mon–Sat, 9am–8pm IST",
+    "handle": "rangrez.retouch"
+  },
+  "site": {
+    "baseUrl": "https://muhammedyusufziyansiz-source.github.io/freelancer-demos/retouch",
+    "lang": "en-IN",
+    "locale": "en-IN",
+    "currency": "INR",
+    "demoNotice": "Concept demo. Rangrez Retouch Studio is a fictional business; prices, orders and images are sample content. Nothing is uploaded or charged.",
+    "gstRate": 0.18,
+    "gstLabel": "GST 18%",
+    "priceNote": "Prices are per image and exclude GST. Sample prices for this concept."
+  },
+  "nav": [
+    {
+      "label": "Services",
+      "href": "#services"
+    },
+    {
+      "label": "How it works",
+      "href": "#how"
+    },
+    {
+      "label": "Pricing",
+      "href": "#pricing"
+    },
+    {
+      "label": "FAQ",
+      "href": "#faq"
+    },
+    {
+      "label": "Social kit",
+      "href": "social/index.html"
+    }
+  ],
+  "hero": {
+    "title": "Edited photos, ordered like anything else online.",
+    "lede": "Upload your photos, pick a package, pay, and download the finished files. Portrait and beauty retouching, product photos for online stores, and real estate images. Each order is checked by a second editor before delivery.",
+    "points": [
+      "From ₹49 per image",
+      "24 to 72 hour turnaround",
+      "Revisions included",
+      "Track every order online"
+    ]
+  },
+  "services": [
+    {
+      "id": "portrait",
+      "slug": "portrait-beauty-retouching",
+      "name": "Portrait & beauty retouching",
+      "nav": "Portraits",
+      "short": "Clean, natural skin, brighter eyes and tidy hair, without the plastic look.",
+      "intro": "For headshots, wedding and pre-wedding portraits, model portfolios and beauty campaigns. We remove what is temporary, like blemishes, stray hairs and shine, and keep what makes a face recognisable: pores, freckles, laugh lines.",
+      "art": "portrait",
+      "beforeAlt": "Before: illustrated portrait with blemishes, uneven red patches, dark under-eyes, shiny forehead and flyaway hair on a dull grey background.",
+      "afterAlt": "After: the same portrait with even skin tone, blemishes removed, softened under-eyes, tidy hair and catchlights in the eyes on a warm studio background.",
+      "includes": [
+        "Blemish, spot and temporary mark removal",
+        "Even skin tone that keeps natural texture",
+        "Under-eye softening, eye and teeth brightening",
+        "Flyaway hair and stray strand cleanup",
+        "Exposure, white balance and colour correction",
+        "Delivered as full-resolution JPG, plus TIFF or PSD on request"
+      ],
+      "goodFor": [
+        "Corporate headshots and LinkedIn photos",
+        "Wedding and pre-wedding albums",
+        "Model and actor portfolios",
+        "Beauty and skincare campaigns"
+      ],
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic",
+          "price": 149,
+          "turnaroundHours": 72,
+          "revisions": 1,
+          "features": [
+            "Blemish removal",
+            "Colour and exposure correction"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard",
+          "price": 299,
+          "turnaroundHours": 48,
+          "revisions": 2,
+          "features": [
+            "Everything in Basic",
+            "Skin tone evening with texture kept",
+            "Eyes, teeth and hair cleanup"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium",
+          "price": 549,
+          "turnaroundHours": 24,
+          "revisions": 3,
+          "features": [
+            "Everything in Standard",
+            "Dodge and burn, background cleanup",
+            "Colour grade to your reference"
+          ]
+        }
+      ],
+      "seoTitle": "Portrait and beauty retouching online",
+      "seoDescription": "Natural portrait and beauty retouching from ₹149 per image. Upload, pay and download online, with 24 to 72 hour turnaround and revisions included."
+    },
+    {
+      "id": "product",
+      "slug": "product-photo-editing",
+      "name": "Product & online store photo editing",
+      "nav": "Product photos",
+      "short": "White or styled backgrounds, true colour and clean edges, sized for every marketplace.",
+      "intro": "For sellers on Amazon, Flipkart, Meesho, Shopify and Instagram shops. Send phone or studio shots taken anywhere; we cut out the product, fix the colour so it matches the real item, add a natural shadow and export at the size each marketplace asks for.",
+      "art": "product",
+      "beforeAlt": "Before: a serum bottle and box photographed slightly tilted on a cluttered grey table with a cable, crumpled paper and a yellow colour cast.",
+      "afterAlt": "After: the same bottle and box upright on a pure white background with a soft natural shadow and true colours.",
+      "includes": [
+        "Background removal to pure white or a colour you choose",
+        "Natural drop or reflection shadow",
+        "Colour matched to the real product",
+        "Dust, scratch and fingerprint cleanup",
+        "Straightening, cropping and centring",
+        "Exports sized for Amazon, Flipkart and Shopify"
+      ],
+      "goodFor": [
+        "New listings and catalogue launches",
+        "Seasonal collections",
+        "Phone photos that need to look professional",
+        "Consistent look across a whole store"
+      ],
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic",
+          "price": 49,
+          "turnaroundHours": 72,
+          "revisions": 1,
+          "features": [
+            "White background",
+            "Crop and centre to marketplace size"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard",
+          "price": 99,
+          "turnaroundHours": 48,
+          "revisions": 2,
+          "features": [
+            "Everything in Basic",
+            "Natural shadow",
+            "Colour match, dust and scratch cleanup"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium",
+          "price": 199,
+          "turnaroundHours": 24,
+          "revisions": 3,
+          "features": [
+            "Everything in Standard",
+            "Ghost mannequin or composite",
+            "Label and reflection retouch"
+          ]
+        }
+      ],
+      "seoTitle": "Product photo editing for online stores",
+      "seoDescription": "White background, colour correction and marketplace-ready product photos from ₹49 per image. Order online and download in 24 to 72 hours."
+    },
+    {
+      "id": "property",
+      "slug": "real-estate-photo-editing",
+      "name": "Real estate & property photo editing",
+      "nav": "Property photos",
+      "short": "Bright, straight, true-to-life rooms that make a listing worth opening.",
+      "intro": "For brokers, builders, homestays and interior designers. We fix the problems every interior photo has: dark corners, leaning walls, blown-out windows and mixed lighting, and keep the room looking like the room a visitor will walk into.",
+      "art": "property",
+      "beforeAlt": "Before: a living room photographed dark and tilted, with a strong orange cast and a blown-out white window.",
+      "afterAlt": "After: the same living room bright and level, with neutral colour, straight walls and a clear view through the window.",
+      "includes": [
+        "Exposure and white balance for mixed lighting",
+        "Vertical and lens correction so walls stand straight",
+        "Window pull so the outside view shows",
+        "Sky replacement for exteriors",
+        "Object and clutter removal (Premium)",
+        "HDR blend from bracketed shots (Premium)"
+      ],
+      "goodFor": [
+        "Property listings on portals",
+        "Homestay and rental listings",
+        "Builder brochures",
+        "Interior design portfolios"
+      ],
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic",
+          "price": 79,
+          "turnaroundHours": 72,
+          "revisions": 1,
+          "features": [
+            "Exposure and white balance",
+            "Vertical correction"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard",
+          "price": 149,
+          "turnaroundHours": 48,
+          "revisions": 2,
+          "features": [
+            "Everything in Basic",
+            "Window pull and sky replacement",
+            "Lens correction"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium",
+          "price": 349,
+          "turnaroundHours": 24,
+          "revisions": 3,
+          "features": [
+            "Everything in Standard",
+            "HDR blend from brackets",
+            "Object removal, twilight conversion"
+          ]
+        }
+      ],
+      "seoTitle": "Real estate and property photo editing",
+      "seoDescription": "Bright, straight, natural property photos from ₹79 per image: exposure, vertical correction, window pull, sky replacement. Order and download online."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Upload",
+      "text": "Choose a service and package, then drop in your photos. JPG, PNG, WEBP, HEIC or TIFF, up to 25 MB each."
+    },
+    {
+      "title": "Pay",
+      "text": "See the full price with GST before you pay. Payment runs on the payment gateway's own secure page."
+    },
+    {
+      "title": "Track",
+      "text": "Follow your order from received to ready with your order ID. We message you on WhatsApp at each step."
+    },
+    {
+      "title": "Download",
+      "text": "Download the finished photos in one ZIP. Ask for changes within 7 days and they are included."
+    }
+  ],
+  "turnaround": {
+    "title": "Turnaround starts when payment clears",
+    "items": [
+      {
+        "value": "72 h",
+        "label": "Basic"
+      },
+      {
+        "value": "48 h",
+        "label": "Standard"
+      },
+      {
+        "value": "24 h",
+        "label": "Premium"
+      }
+    ],
+    "note": "Orders over 100 images get a delivery date at checkout. Hours count Monday to Saturday."
+  },
+  "faq": [
+    {
+      "q": "Which file types can I upload?",
+      "a": "JPG, PNG, WEBP, HEIC and TIFF, up to 25 MB per file and 50 files per order. For RAW files, upload JPG previews and mention RAW in your instructions; we send you a private upload link."
+    },
+    {
+      "q": "How do I pay?",
+      "a": "On the review step you see the itemised price with GST. Paying opens the payment gateway's secure page, where you can use UPI, a card or netbanking. Card details never touch this website."
+    },
+    {
+      "q": "What if I don't like the result?",
+      "a": "Every package includes revisions. Reply to your delivery message or use the order page within 7 days and describe what to change. If we can't get it right, we refund that image."
+    },
+    {
+      "q": "Do you keep my photos?",
+      "a": "Uploads and finished files are deleted 30 days after delivery. We never use client photos in our own marketing without written permission."
+    },
+    {
+      "q": "Can I get a GST invoice?",
+      "a": "Yes. Add your GSTIN in the order instructions and the tax invoice is issued in your business name."
+    },
+    {
+      "q": "Do you edit bodies or change how people look?",
+      "a": "We remove temporary things like blemishes and stray hair and correct colour. We don't reshape faces or bodies, and we decline requests to change someone's skin colour."
+    }
+  ],
+  "order": {
+    "endpoint": "",
+    "maxFiles": 50,
+    "maxFileMB": 25,
+    "acceptMime": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "image/heic",
+      "image/heif",
+      "image/tiff"
+    ],
+    "acceptExt": [
+      "jpg",
+      "jpeg",
+      "png",
+      "webp",
+      "heic",
+      "heif",
+      "tif",
+      "tiff"
+    ],
+    "instructionsMax": 1000,
+    "idPrefix": "RZ-",
+    "gatewayNote": "In the live site this button opens Razorpay Checkout, the payment gateway's own secure page, where the customer pays by UPI, card or netbanking. This website never sees or stores card details.",
+    "demoPayNote": "Demo: nothing is charged and no payment page opens."
+  },
+  "tracking": {
+    "timeScale": 1,
+    "stages": [
+      {
+        "id": "received",
+        "label": "Received",
+        "text": "Payment confirmed and photos checked.",
+        "atMinutes": 0
+      },
+      {
+        "id": "editing",
+        "label": "In editing",
+        "text": "An editor is working on your photos.",
+        "atMinutes": 0.5
+      },
+      {
+        "id": "qc",
+        "label": "Quality check",
+        "text": "A second editor reviews every image against your instructions.",
+        "atMinutes": 2
+      },
+      {
+        "id": "ready",
+        "label": "Ready",
+        "text": "Finished photos are ready to download.",
+        "atMinutes": 4
+      }
+    ],
+    "demoNote": "In this demo a new order moves through all four stages in about 4 minutes. Real orders take 24 to 72 hours depending on the package.",
+    "sample": {
+      "id": "RZ-48213",
+      "email": "asha.k@example.com",
+      "name": "Asha K.",
+      "service": "product",
+      "package": "standard",
+      "files": [
+        "kurta-front.jpg",
+        "kurta-back.jpg",
+        "dupatta-flat.jpg",
+        "jhumka-pair.jpg"
+      ],
+      "stageHoursAgo": [
+        30,
+        28,
+        6,
+        2
+      ]
+    }
+  },
+  "social": {
+    "title": "Social media launch kit",
+    "lede": "The marketing half of the project: profiles set up, a 4-week content calendar and post templates that all point to the order page. Shown here as a concept for review.",
+    "setup": [
+      {
+        "title": "Profiles",
+        "text": "Instagram and Facebook business profiles with the same name, bio, category and order link."
+      },
+      {
+        "title": "WhatsApp Business",
+        "text": "Catalogue with each package and price, quick replies for common questions and order updates."
+      },
+      {
+        "title": "Tracked links",
+        "text": "Every bio link and post link carries UTM tags, so orders can be traced back to the post that brought them."
+      },
+      {
+        "title": "Highlights",
+        "text": "Story highlight covers for Portraits, Products, Property, Pricing and Reviews."
+      }
+    ],
+    "pillars": [
+      {
+        "id": "proof",
+        "label": "Before / after"
+      },
+      {
+        "id": "how",
+        "label": "How to order"
+      },
+      {
+        "id": "tips",
+        "label": "Shooting tips"
+      },
+      {
+        "id": "offer",
+        "label": "Offer"
+      }
+    ],
+    "weeks": [
+      {
+        "theme": "Launch: meet the studio",
+        "posts": [
+          {
+            "day": "Mon",
+            "format": "Reel",
+            "pillar": "proof",
+            "title": "Three edits in 15 seconds"
+          },
+          {
+            "day": "Wed",
+            "format": "Carousel",
+            "pillar": "how",
+            "title": "Order in four steps"
+          },
+          {
+            "day": "Fri",
+            "format": "Post",
+            "pillar": "proof",
+            "title": "Product photo: phone shot to listing"
+          },
+          {
+            "day": "Sun",
+            "format": "Story",
+            "pillar": "how",
+            "title": "Q&A: your editing questions"
+          }
+        ]
+      },
+      {
+        "theme": "For online sellers",
+        "posts": [
+          {
+            "day": "Mon",
+            "format": "Carousel",
+            "pillar": "tips",
+            "title": "Shoot products with one window"
+          },
+          {
+            "day": "Wed",
+            "format": "Reel",
+            "pillar": "proof",
+            "title": "Kurta on white in 24 hours"
+          },
+          {
+            "day": "Fri",
+            "format": "Post",
+            "pillar": "offer",
+            "title": "First 10 images at Basic price"
+          },
+          {
+            "day": "Sat",
+            "format": "Story",
+            "pillar": "proof",
+            "title": "Before / after poll"
+          }
+        ]
+      },
+      {
+        "theme": "Portraits and beauty",
+        "posts": [
+          {
+            "day": "Mon",
+            "format": "Reel",
+            "pillar": "proof",
+            "title": "Natural skin, texture kept"
+          },
+          {
+            "day": "Wed",
+            "format": "Carousel",
+            "pillar": "tips",
+            "title": "Headshot checklist"
+          },
+          {
+            "day": "Thu",
+            "format": "Story",
+            "pillar": "how",
+            "title": "Track your order live"
+          },
+          {
+            "day": "Sat",
+            "format": "Post",
+            "pillar": "proof",
+            "title": "Wedding album sneak peek"
+          }
+        ]
+      },
+      {
+        "theme": "Real estate and recap",
+        "posts": [
+          {
+            "day": "Mon",
+            "format": "Post",
+            "pillar": "proof",
+            "title": "Dark room to bright listing"
+          },
+          {
+            "day": "Wed",
+            "format": "Reel",
+            "pillar": "tips",
+            "title": "Phone tips for property shoots"
+          },
+          {
+            "day": "Fri",
+            "format": "Carousel",
+            "pillar": "offer",
+            "title": "Broker bundle pricing"
+          },
+          {
+            "day": "Sun",
+            "format": "Story",
+            "pillar": "how",
+            "title": "Month one in numbers"
+          }
+        ]
+      }
+    ],
+    "mockups": [
+      {
+        "kind": "split",
+        "art": "product",
+        "caption": "Phone photo on the left, listing photo on the right. White background, true colour, natural shadow, back in 48 hours from ₹99.",
+        "tags": "#productphotography #ecommerce #flipkartseller #amazonseller",
+        "likes": "Sample post"
+      },
+      {
+        "kind": "type",
+        "headline": "From ₹49 per image",
+        "sub": "Upload · Pay · Track · Download",
+        "caption": "No email back and forth. Choose a package, upload your photos and follow your order online until it's ready.",
+        "tags": "#photoediting #smallbusinessindia #retouching",
+        "likes": "Sample post"
+      },
+      {
+        "kind": "split",
+        "art": "property",
+        "caption": "Same room, same camera. Exposure, straight walls and a window you can see through. Property edits from ₹79.",
+        "tags": "#realestatephotography #propertylisting #interiors",
+        "likes": "Sample post"
+      }
+    ]
+  }
+}

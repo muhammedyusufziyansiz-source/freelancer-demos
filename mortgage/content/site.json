@@ -1,0 +1,145 @@
+{
+  "brand": {
+    "name": "Larkmoor Home Loans",
+    "short": "Larkmoor",
+    "tagline": "Mortgage quotes, priced plainly",
+    "phone": "(415) 555-0142",
+    "phoneHref": "+14155550142",
+    "email": "quotes@larkmoor.example",
+    "hours": "Mon–Fri 8am–7pm, Sat 9am–2pm PT",
+    "nmls": "NMLS #000000 (sample)",
+    "country": "US"
+  },
+  "site": {
+    "baseUrl": "https://muhammedyusufziyansiz-source.github.io/freelancer-demos/mortgage",
+    "lang": "en-US",
+    "demoNotice": "Concept demo. Larkmoor Home Loans is a fictional lender. Rates, figures, licence numbers and testimonials are illustrative sample content, not offers.",
+    "rateNote": "Illustrative sample rates, not current market rates and not an offer of credit."
+  },
+  "nav": [
+    { "label": "How it works", "href": "#how" },
+    { "label": "Loan options", "href": "#loans" },
+    { "label": "Estimate a payment", "href": "#estimate" },
+    { "label": "FAQ", "href": "#faq" }
+  ],
+  "hero": {
+    "eyebrow": "Purchase and refinance loans",
+    "title": "Know your mortgage before you commit to one.",
+    "lede": "Answer a few questions in about four minutes. A licensed loan officer reviews them and sends written quotes within one business day. Starting a request never pulls your credit.",
+    "facts": [
+      { "value": "4 min", "label": "to request a quote" },
+      { "value": "1 day", "label": "for written quotes" },
+      { "value": "No hard pull", "label": "until you pick a loan" }
+    ],
+    "rateCard": { "loan": "30-year fixed", "rate": "6.500%", "apr": "6.62% APR" }
+  },
+  "steps": [
+    { "title": "Tell us about the home", "text": "Buying or refinancing, the price or value, and roughly what you can put down. Four short screens, saved as you go." },
+    { "title": "A loan officer prices it", "text": "One named officer compares programs and lenders for your situation and checks anything that would change the numbers." },
+    { "title": "Compare written quotes", "text": "You get the rate, APR, fees and monthly payment side by side, with what each option asks of you. Then you decide." }
+  ],
+  "loans": [
+    {
+      "id": "fixed-30",
+      "slug": "30-year-fixed",
+      "name": "30-year fixed",
+      "short": "The lowest steady monthly payment, locked for the life of the loan.",
+      "termYears": 30,
+      "sampleRate": 6.5,
+      "sampleApr": "6.62%",
+      "minDown": "3%",
+      "intro": "The same principal and interest payment every month for 30 years. Most buyers start here because it keeps the monthly number low and predictable, even if rates rise later.",
+      "suits": ["First-time buyers who want a predictable budget", "Anyone planning to stay in the home for many years", "Buyers who want room in the monthly budget for other goals"],
+      "considerations": ["You pay more interest over the life of the loan than with a 15-year term", "Below 20% down, private mortgage insurance is usually added to the payment"],
+      "seoTitle": "30-year fixed mortgage",
+      "seoDescription": "How a 30-year fixed mortgage works, who it suits, and a sample payment. Request a written quote from a licensed loan officer."
+    },
+    {
+      "id": "fixed-15",
+      "slug": "15-year-fixed",
+      "name": "15-year fixed",
+      "short": "A higher payment that clears the loan in half the time and saves on interest.",
+      "termYears": 15,
+      "sampleRate": 5.75,
+      "sampleApr": "5.92%",
+      "minDown": "3%",
+      "intro": "A fixed rate over 15 years. Rates on shorter terms are usually lower, and you build equity much faster, in exchange for a noticeably higher monthly payment.",
+      "suits": ["Buyers with steady income who can carry a higher payment", "Refinancers who want to be mortgage-free sooner", "Anyone focused on total interest paid"],
+      "considerations": ["The monthly payment is typically 40–50% higher than a 30-year loan of the same size", "A higher payment can make it harder to qualify for the same price"],
+      "seoTitle": "15-year fixed mortgage",
+      "seoDescription": "A 15-year fixed mortgage explained: lower sample rate, faster equity, higher payment. Request a written quote."
+    },
+    {
+      "id": "fha",
+      "slug": "fha",
+      "name": "FHA loan",
+      "short": "Government-insured, with low down payments and more flexible credit guidelines.",
+      "termYears": 30,
+      "sampleRate": 6.125,
+      "sampleApr": "6.98%",
+      "minDown": "3.5%",
+      "intro": "FHA loans are insured by the Federal Housing Administration, which lets lenders accept smaller down payments and a wider range of credit histories. The trade-off is mortgage insurance for most borrowers.",
+      "suits": ["Buyers with a smaller down payment saved", "Credit scores that are still being rebuilt", "Primary residences only, including 2–4 unit homes you live in"],
+      "considerations": ["An upfront and an annual mortgage insurance premium apply, which is why the sample APR is higher", "Loan limits vary by county"],
+      "seoTitle": "FHA home loan",
+      "seoDescription": "FHA loans explained: 3.5% minimum down, flexible credit guidelines and mortgage insurance. Request a written quote."
+    },
+    {
+      "id": "refinance",
+      "slug": "refinance",
+      "name": "Refinance",
+      "short": "Replace your current loan to lower the payment, shorten the term or take cash out.",
+      "termYears": 30,
+      "sampleRate": 6.625,
+      "sampleApr": "6.74%",
+      "minDown": "20% equity",
+      "intro": "A refinance pays off your existing mortgage with a new one. It can make sense when rates or your credit have improved, when you want a shorter term, or when you need to borrow against your equity.",
+      "suits": ["Homeowners whose rate is well above today's quotes", "Switching from an adjustable rate to a fixed rate", "Consolidating higher-interest debt with a cash-out refinance"],
+      "considerations": ["Closing costs mean it takes time to break even; your quote shows how long", "Restarting a 30-year term can raise total interest even if the payment falls"],
+      "seoTitle": "Mortgage refinance",
+      "seoDescription": "When a mortgage refinance makes sense, what it costs, and a sample payment. Request a written refinance quote."
+    }
+  ],
+  "examples": { "loanAmount": 400000 },
+  "estimator": {
+    "price": { "min": 100000, "max": 2000000, "step": 5000, "value": 500000 },
+    "downPct": { "min": 3, "max": 50, "step": 1, "value": 20 },
+    "rate": { "min": 3, "max": 9, "step": 0.125, "value": 6.5 },
+    "terms": [15, 20, 30],
+    "term": 30
+  },
+  "trust": [
+    { "title": "One loan officer, start to finish", "text": "Your request goes to one licensed officer whose name and direct line are on every quote. It isn't sold to a list of lenders." },
+    { "title": "Soft check only, until you choose", "text": "We ask for a credit band, not your Social Security number. A full credit check happens only once you pick a loan and say go." },
+    { "title": "Every fee written down", "text": "Quotes list the rate, APR, points, lender fees and estimated closing costs, so two options can be compared line by line." }
+  ],
+  "testimonials": [
+    { "quote": "I expected sales calls. I got one email with three options and a plain explanation of why the cheapest rate wasn't the cheapest loan.", "who": "Dana R., first-time buyer" },
+    { "quote": "The refinance quote showed exactly how many months until the closing costs paid for themselves. That made the decision easy.", "who": "Marcus and Lee T., refinance" }
+  ],
+  "faq": [
+    { "q": "Does requesting a quote affect my credit score?", "a": "No. The request asks for a credit band you choose yourself. A credit check happens only after you pick a loan and authorize it." },
+    { "q": "How fast will I hear back?", "a": "A loan officer reviews every request on business days and sends written quotes within one business day. If something needs clarifying, they call or email first." },
+    { "q": "What does the payment estimate include?", "a": "Principal and interest only, using the standard amortization formula and the sample rate you set. Your quote adds property tax, homeowners insurance and any mortgage insurance for your situation." },
+    { "q": "How much do I need for a down payment?", "a": "Some conventional loans start at 3% down and FHA loans at 3.5%. Below 20% down, mortgage insurance is usually required. Your quote shows the options side by side." },
+    { "q": "Can I refinance with the same request form?", "a": "Yes. Choose Refinance on the first step and enter your home's estimated value and current balance instead of a purchase price." },
+    { "q": "Are the rates on this site real?", "a": "No. This is a concept demo for a fictional lender, and every rate is illustrative sample data. A real site would show dated rates with their assumptions." }
+  ],
+  "quoteForm": {
+    "endpoint": "",
+    "goals": [
+      { "value": "purchase", "label": "Buy a home", "text": "You've found a home or you're getting ready to make offers." },
+      { "value": "refinance", "label": "Refinance", "text": "Lower your payment, change the term or take cash out." }
+    ],
+    "loanPrefs": ["Not sure yet", "30-year fixed", "15-year fixed", "FHA loan"],
+    "propertyTypes": ["Single-family home", "Townhouse", "Condominium", "2–4 unit property"],
+    "uses": ["Primary residence", "Second home", "Investment property"],
+    "creditBands": ["760 or higher", "700–759", "640–699", "580–639", "Below 580 or not sure"],
+    "employment": ["Salaried employee", "Self-employed", "Retired", "Other"],
+    "timelines": {
+      "purchase": ["Signed purchase contract", "Within 3 months", "3–6 months", "Just researching"],
+      "refinance": ["As soon as possible", "Within 3 months", "Just comparing"]
+    },
+    "contactTimes": ["Any time", "Morning (8am–12pm)", "Afternoon (12–5pm)", "Evening (5–7pm)"]
+  }
+}
