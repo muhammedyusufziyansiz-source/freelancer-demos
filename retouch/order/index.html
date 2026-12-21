@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start a photo editing order | Rangrez Retouch Studio</title>
+<meta name="description" content="Choose a service and package, upload your photos, and pay online. See the full price with GST before you pay.">
+<link rel="canonical" href="https://muhammedyusufziyansiz-source.github.io/freelancer-demos/retouch/order/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Start a photo editing order | Rangrez Retouch Studio">
+<meta property="og:description" content="Choose a service and package, upload your photos, and pay online. See the full price with GST before you pay.">
+<meta property="og:url" content="https://muhammedyusufziyansiz-source.github.io/freelancer-demos/retouch/order/">
+<meta property="og:locale" content="en_IN">
+<meta name="theme-color" content="#F3F1EC">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/schibsted-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Rangrez Retouch Studio","url":"https://muhammedyusufziyansiz-source.github.io/freelancer-demos/retouch/","email":"orders@rangrez.example","telephone":"+919876501234","priceRange":"₹49–₹549 per image","address":{"@type":"PostalAddress","addressLocality":"Pune","addressCountry":"IN"},"areaServed":"IN"}</script>
+</head>
+<body data-page="order">
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar" role="note">Concept demo. Rangrez Retouch Studio is a fictional business; prices, orders and images are sample content. Nothing is uploaded or charged.</div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="../index.html" aria-label="Rangrez Retouch Studio home"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="logo-word">Rangrez</span><span class="logo-sub">Retouch</span></a>
+    <nav class="main-nav" aria-label="Main"><a href="../index.html#services">Services</a><a href="../index.html#how">How it works</a><a href="../index.html#pricing">Pricing</a><a href="../index.html#faq">FAQ</a><a href="../social/index.html">Social kit</a></nav>
+    <div class="header-actions">
+      <a class="link-track" href="../track/index.html">Track order</a>
+      <a class="btn btn-accent btn-sm" href="../order/index.html" aria-label="Start an order"><span class="btn-long">Start an order</span><span class="btn-short">Order</span></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Start an order</span></nav>
+    <h1>Start an order</h1>
+    <p class="lede">Four steps. You see the full price with GST before you pay.</p>
+  </div>
+</section>
+<section class="band band-tight">
+  <div class="wrap order-layout" id="order-layout">
+    <div class="order-main">
+      <ol class="stepper" id="stepper" aria-label="Order steps"><li><button type="button" data-goto="1" aria-current="step"><span class="stepper-n">1</span><span class="stepper-label">Service</span></button></li><li><button type="button" data-goto="2" disabled><span class="stepper-n">2</span><span class="stepper-label">Photos</span></button></li><li><button type="button" data-goto="3" disabled><span class="stepper-n">3</span><span class="stepper-label">Details</span></button></li><li><button type="button" data-goto="4" disabled><span class="stepper-n">4</span><span class="stepper-label">Review and pay</span></button></li></ol>
+      <noscript><p class="notice">The order form needs JavaScript. You can also order on WhatsApp at +91 98765 01234.</p></noscript>
+      <form id="order-form" class="order-form" novalidate data-endpoint="">
+        <div class="form-errors" id="form-errors" tabindex="-1" hidden>
+          <p class="form-errors-title">Check these before continuing</p>
+          <ul></ul>
+        </div>
+
+        <section class="step" data-step="1" aria-labelledby="s1-h">
+          <h2 id="s1-h" tabindex="-1"><span class="step-of">Step 1 of 4</span>Choose a service and package</h2>
+          <fieldset class="group">
+            <legend>Service</legend>
+            <div class="picks" data-field="service"><label class="pick"><input type="radio" name="service" value="portrait"><span><strong>Portrait &amp; beauty retouching</strong><small>From ₹149 per image</small></span></label><label class="pick"><input type="radio" name="service" value="product"><span><strong>Product &amp; online store photo editing</strong><small>From ₹49 per image</small></span></label><label class="pick"><input type="radio" name="service" value="property"><span><strong>Real estate &amp; property photo editing</strong><small>From ₹79 per image</small></span></label></div>
+            <p class="field-error" data-error-for="service"></p>
+          </fieldset>
+          <fieldset class="group">
+            <legend>Package</legend>
+            <div class="picks picks-3" id="package-options" data-field="package"><p class="muted">Choose a service to see its packages.</p></div>
+            <p class="field-error" data-error-for="package"></p>
+          </fieldset>
+        </section>
+
+        <section class="step" data-step="2" aria-labelledby="s2-h" hidden>
+          <h2 id="s2-h" tabindex="-1"><span class="step-of">Step 2 of 4</span>Upload your photos</h2>
+          <div class="field">
+            <span class="label" id="photos-label">Photos <span class="hint">up to 50 files, 25 MB each: JPG, PNG, WEBP, HEIC or TIFF</span></span>
+            <div class="drop" id="drop">
+              <input id="photos" name="photos" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif,image/tiff,.jpg,.jpeg,.png,.webp,.heic,.heif,.tif,.tiff" multiple aria-labelledby="photos-label" aria-describedby="photos-help">
+              <div class="drop-label" aria-hidden="true"><svg class="icon icon-lg" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 22V6" /><path d="M9 13l7-7 7 7" /><path d="M5 22v4h22v-4" /></svg><strong>Drop photos here</strong><span>or click to choose files</span></div>
+              <p class="sr-only" id="photos-help">Choose one or more image files. Drag and drop also works.</p>
+            </div>
+            <p class="field-error" data-error-for="photos" role="alert"></p>
+            <ul class="thumbs" id="thumbs" aria-label="Added photos"></ul>
+            <p class="price-line" id="price-line" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="instructions">Instructions for the editor <span class="hint">optional, applies to the whole order</span></label>
+            <textarea id="instructions" name="instructions" rows="4" maxlength="1000" placeholder="Background colour, crop size, a reference look, anything to keep or remove"></textarea>
+            <p class="counter" id="instructions-count" aria-live="polite">0 / 1000</p>
+          </div>
+        </section>
+
+        <section class="step" data-step="3" aria-labelledby="s3-h" hidden>
+          <h2 id="s3-h" tabindex="-1"><span class="step-of">Step 3 of 4</span>Your details</h2>
+          <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name"><p class="field-error" data-error-for="name"></p></div>
+          <div class="field-row">
+            <div class="field"><label for="email">Email <span class="hint">for the receipt and delivery link</span></label><input id="email" name="email" type="email" autocomplete="email" inputmode="email"><p class="field-error" data-error-for="email"></p></div>
+            <div class="field"><label for="phone">WhatsApp or mobile number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="98765 43210"><p class="field-error" data-error-for="phone"></p></div>
+          </div>
+          <label class="check"><input type="checkbox" name="whatsappUpdates" id="whatsappUpdates" checked><span>Send order updates on WhatsApp as well as email</span></label>
+        </section>
+
+        <section class="step" data-step="4" aria-labelledby="s4-h" hidden>
+          <h2 id="s4-h" tabindex="-1"><span class="step-of">Step 4 of 4</span>Review and pay</h2>
+          <dl class="review" id="review"></dl>
+          <table class="invoice" id="invoice">
+            <caption class="sr-only">Price breakdown</caption>
+            <thead><tr><th scope="col">Item</th><th scope="col" class="num">Amount</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <label class="check"><input type="checkbox" name="rights" id="rights"><span>I own these photos or have permission to have them edited.</span></label>
+          <p class="field-error" data-error-for="rights"></p>
+          <div class="paybox">
+            <p class="paybox-title"><svg class="icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="4" y="8" width="24" height="17" rx="2" /><path d="M4 13h24" /><path d="M9 20h5" /></svg>Payment</p>
+            <p>In the live site this button opens Razorpay Checkout, the payment gateway&#39;s own secure page, where the customer pays by UPI, card or netbanking. This website never sees or stores card details.</p>
+            <button class="btn btn-accent btn-lg btn-block" type="submit" id="pay-btn"><span class="btn-label">Pay</span></button>
+            <p class="paybox-note">Demo: nothing is charged and no payment page opens.</p>
+          </div>
+        </section>
+
+        <div class="step-nav" id="step-nav">
+          <button class="btn btn-ghost" type="button" id="back-btn" hidden>Back</button>
+          <button class="btn btn-ink" type="button" id="next-btn">Continue</button>
+        </div>
+        <div class="send-error" id="send-error" role="alert" tabindex="-1" hidden>
+          <p><strong>Your order didn't go through, and nothing was charged.</strong> Check your connection and try again. Everything you entered is still here.</p>
+          <p>You can also order on WhatsApp at <a href="https://wa.me/919876501234">+91 98765 01234</a>.</p>
+        </div>
+      </form>
+    </div>
+
+    <aside class="summary" aria-labelledby="sum-h">
+      <p class="summary-title" id="sum-h">Your order</p>
+      <dl>
+        <div><dt>Service</dt><dd data-sum="service">Not chosen yet</dd></div>
+        <div><dt>Package</dt><dd data-sum="package">Not chosen yet</dd></div>
+        <div><dt>Photos</dt><dd data-sum="count">None added</dd></div>
+        <div><dt>Subtotal</dt><dd data-sum="subtotal">₹0.00</dd></div>
+        <div><dt>GST 18%</dt><dd data-sum="gst">₹0.00</dd></div>
+        <div class="is-total"><dt>Total</dt><dd data-sum="total">₹0.00</dd></div>
+      </dl>
+      <p class="summary-help">Questions first? WhatsApp <a href="https://wa.me/919876501234">+91 98765 01234</a>, Mon–Sat, 9am–8pm IST.</p>
+    </aside>
+
+    <div class="success" id="success" tabindex="-1" hidden>
+      <div class="success-mark"><svg class="icon icon-xl" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M6 16l6 6 14-14" /></svg></div>
+      <h2>Order confirmed</h2>
+      <p class="success-id">Order <strong id="order-id"></strong></p>
+      <p>Total <strong id="order-total"></strong>. Updates go to <strong id="sent-email"></strong>.</p>
+      <p class="demo-flag" id="demo-flag" hidden>Demo mode: no photos were uploaded and nothing was charged. This order is saved only in this browser so you can try tracking it.</p>
+      <p class="demo-flag" id="pay-flag" hidden>Your order details were sent. No payment was taken: the payment gateway isn't connected in this concept.</p>
+      <div class="row-actions center"><a class="btn btn-accent" id="track-link" href="../track/index.html">Track this order</a><button class="btn btn-ghost" type="button" id="another">Start another order</button></div>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="rz-config">{"locale":"en-IN","currency":"INR","gstRate":0.18,"gstLabel":"GST 18%","order":{"maxFiles":50,"maxFileMB":25,"acceptMime":["image/jpeg","image/png","image/webp","image/heic","image/heif","image/tiff"],"acceptExt":["jpg","jpeg","png","webp","heic","heif","tif","tiff"],"idPrefix":"RZ-"},"services":[{"id":"portrait","name":"Portrait & beauty retouching","packages":[{"id":"basic","name":"Basic","price":149,"turnaroundHours":72,"revisions":1,"features":["Blemish removal","Colour and exposure correction"]},{"id":"standard","name":"Standard","price":299,"turnaroundHours":48,"revisions":2,"features":["Everything in Basic","Skin tone evening with texture kept","Eyes, teeth and hair cleanup"]},{"id":"premium","name":"Premium","price":549,"turnaroundHours":24,"revisions":3,"features":["Everything in Standard","Dodge and burn, background cleanup","Colour grade to your reference"]}]},{"id":"product","name":"Product & online store photo editing","packages":[{"id":"basic","name":"Basic","price":49,"turnaroundHours":72,"revisions":1,"features":["White background","Crop and centre to marketplace size"]},{"id":"standard","name":"Standard","price":99,"turnaroundHours":48,"revisions":2,"features":["Everything in Basic","Natural shadow","Colour match, dust and scratch cleanup"]},{"id":"premium","name":"Premium","price":199,"turnaroundHours":24,"revisions":3,"features":["Everything in Standard","Ghost mannequin or composite","Label and reflection retouch"]}]},{"id":"property","name":"Real estate & property photo editing","packages":[{"id":"basic","name":"Basic","price":79,"turnaroundHours":72,"revisions":1,"features":["Exposure and white balance","Vertical correction"]},{"id":"standard","name":"Standard","price":149,"turnaroundHours":48,"revisions":2,"features":["Everything in Basic","Window pull and sky replacement","Lens correction"]},{"id":"premium","name":"Premium","price":349,"turnaroundHours":24,"revisions":3,"features":["Everything in Standard","HDR blend from brackets","Object removal, twilight conversion"]}]}]}</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Rangrez Retouch Studio</p>
+      <p>Portrait, product and property photo editing, ordered online. Based in Pune, working with clients across India.</p>
+      <p><a href="mailto:orders@rangrez.example">orders@rangrez.example</a><br>WhatsApp <a href="https://wa.me/919876501234">+91 98765 01234</a><br>Mon–Sat, 9am–8pm IST</p>
+    </div>
+    <nav aria-label="Services"><p class="footer-head">Services</p><ul><li><a href="../services/portrait-beauty-retouching/index.html">Portrait &amp; beauty retouching</a></li><li><a href="../services/product-photo-editing/index.html">Product &amp; online store photo editing</a></li><li><a href="../services/real-estate-photo-editing/index.html">Real estate &amp; property photo editing</a></li></ul></nav>
+    <nav aria-label="Orders"><p class="footer-head">Orders</p><ul>
+      <li><a href="../order/index.html">Start an order</a></li>
+      <li><a href="../track/index.html">Track an order</a></li>
+      <li><a href="../index.html#pricing">Pricing</a></li>
+      <li><a href="../social/index.html">Social media kit</a></li>
+    </ul></nav>
+  </div>
+  <div class="wrap footer-note">Concept demo. Rangrez Retouch Studio is a fictional business; prices, orders and images are sample content. Nothing is uploaded or charged.</div>
+</footer>
+<script src="../assets/common.js" defer></script>
+<script src="../assets/order.js" defer></script>
+</body>
+</html>

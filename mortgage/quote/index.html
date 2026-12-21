@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a mortgage quote | Larkmoor Home Loans</title>
+<meta name="description" content="Request purchase or refinance quotes from Larkmoor Home Loans in five short steps. No credit check to start; written quotes within one business day.">
+<link rel="canonical" href="https://muhammedyusufziyansiz-source.github.io/freelancer-demos/mortgage/quote/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Request a mortgage quote | Larkmoor Home Loans">
+<meta property="og:description" content="Request purchase or refinance quotes from Larkmoor Home Loans in five short steps. No credit check to start; written quotes within one business day.">
+<meta property="og:url" content="https://muhammedyusufziyansiz-source.github.io/freelancer-demos/mortgage/quote/">
+<meta name="theme-color" content="#14231E">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FinancialService","name":"Larkmoor Home Loans","url":"https://muhammedyusufziyansiz-source.github.io/freelancer-demos/mortgage/","telephone":"+14155550142","email":"quotes@larkmoor.example","description":"Mortgage quotes, priced plainly. Concept demo for a fictional lender.","areaServed":{"@type":"Country","name":"United States"}}</script>
+</head>
+<body data-page="quote">
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar" role="note">Concept demo. Larkmoor Home Loans is a fictional lender. Rates, figures, licence numbers and testimonials are illustrative sample content, not offers.</div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="../index.html" aria-label="Larkmoor Home Loans home"><svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 15 16 6l11 9" /><path d="M9 13v13h14V13" /><rect x="14" y="18" width="4" height="8" /></svg><span class="logo-word">Larkmoor</span><span class="logo-sub">Home Loans</span></a>
+    <nav class="main-nav" aria-label="Main"><a href="../index.html#how">How it works</a><a href="../index.html#loans">Loan options</a><a href="../index.html#estimate">Estimate a payment</a><a href="../index.html#faq">FAQ</a></nav>
+    <div class="header-actions">
+      <a class="tel" href="tel:+14155550142">(415) 555-0142</a>
+      
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="quote-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Get my quote</span></nav>
+    <h1>Request your mortgage quote</h1>
+    <p class="lede">Five short steps, about four minutes. No credit check and no Social Security number.</p>
+  </div>
+</section>
+<section class="band quote-band">
+  <div class="wrap quote-layout">
+    <div class="wizard" id="wizard">
+      <div class="progress" aria-label="Progress">
+        <p class="progress-count" id="progress-count" aria-live="polite">Step 1 of 5: Goal</p>
+        <div class="progress-bar" aria-hidden="true"><span id="progress-fill"></span></div>
+        <ol class="progress-steps"><li data-step-tab="1" aria-current="step"><button type="button" data-goto="1"><span class="ps-n">1</span><span class="ps-l">Goal</span></button></li><li data-step-tab="2"><button type="button" data-goto="2" disabled><span class="ps-n">2</span><span class="ps-l">Property</span></button></li><li data-step-tab="3"><button type="button" data-goto="3" disabled><span class="ps-n">3</span><span class="ps-l">Finances</span></button></li><li data-step-tab="4"><button type="button" data-goto="4" disabled><span class="ps-n">4</span><span class="ps-l">Contact</span></button></li><li data-step-tab="5"><button type="button" data-goto="5" disabled><span class="ps-n">5</span><span class="ps-l">Review</span></button></li></ol>
+      </div>
+
+      <form id="quote-form" class="quote-form" novalidate data-endpoint="">
+        <div class="form-errors" id="form-errors" tabindex="-1" hidden>
+          <p class="form-errors-title">Check these before you continue</p>
+          <ul></ul>
+        </div>
+
+        <section class="step" data-step="1" aria-labelledby="s1-h">
+          <h2 id="s1-h" tabindex="-1">What would you like to do?</h2>
+          <fieldset class="cards" aria-labelledby="s1-h" data-field="goal">
+            <label class="card-opt"><input type="radio" name="goal" id="goal-purchase" value="purchase"><span class="card-opt-body"><strong>Buy a home</strong><span>You&#39;ve found a home or you&#39;re getting ready to make offers.</span></span></label><label class="card-opt"><input type="radio" name="goal" id="goal-refinance" value="refinance"><span class="card-opt-body"><strong>Refinance</strong><span>Lower your payment, change the term or take cash out.</span></span></label>
+          </fieldset>
+          <p class="field-error" data-error-for="goal"></p>
+          <div class="field"><label for="loanPref">Loan type you're considering</label><select id="loanPref" name="loanPref"><option>Not sure yet</option><option>30-year fixed</option><option>15-year fixed</option><option>FHA loan</option></select></div>
+        </section>
+
+        <section class="step" data-step="2" aria-labelledby="s2-h" hidden>
+          <h2 id="s2-h" tabindex="-1">About the property</h2>
+          <div class="field-row">
+            <div class="field"><label for="propertyType">Property type</label><select id="propertyType" name="propertyType"><option value="">Select a type</option><option>Single-family home</option><option>Townhouse</option><option>Condominium</option><option>2–4 unit property</option></select><p class="field-error" data-error-for="propertyType"></p></div>
+            <div class="field"><label for="propertyUse">How you'll use it</label><select id="propertyUse" name="propertyUse"><option value="">Select a use</option><option>Primary residence</option><option>Second home</option><option>Investment property</option></select><p class="field-error" data-error-for="propertyUse"></p></div>
+          </div>
+          <div class="field field-short"><label for="zip">Property ZIP code <span class="hint">or the area you're buying in</span></label><input id="zip" name="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code"><p class="field-error" data-error-for="zip"></p></div>
+          <div data-when="purchase"><div class="field"><label for="price">Purchase price <span class="hint">an estimate is fine</span></label><div class="money"><span aria-hidden="true">$</span><input id="price" name="price" inputmode="numeric" autocomplete="off" data-money></div><p class="field-error" data-error-for="price"></p></div></div>
+          <div data-when="refinance" hidden>
+            <div class="field-row"><div class="field"><label for="homeValue">Estimated home value</label><div class="money"><span aria-hidden="true">$</span><input id="homeValue" name="homeValue" inputmode="numeric" autocomplete="off" data-money></div><p class="field-error" data-error-for="homeValue"></p></div><div class="field"><label for="balance">Current loan balance</label><div class="money"><span aria-hidden="true">$</span><input id="balance" name="balance" inputmode="numeric" autocomplete="off" data-money></div><p class="field-error" data-error-for="balance"></p></div></div>
+          </div>
+        </section>
+
+        <section class="step" data-step="3" aria-labelledby="s3-h" hidden>
+          <h2 id="s3-h" tabindex="-1">Your finances</h2>
+          <div data-when="purchase"><div class="field"><label for="downPayment">Down payment</label><div class="money"><span aria-hidden="true">$</span><input id="downPayment" name="downPayment" inputmode="numeric" autocomplete="off" data-money></div><p class="field-error" data-error-for="downPayment"></p></div><p class="calc-hint" id="down-hint" aria-live="polite"></p></div>
+          <fieldset class="bands" data-field="creditBand">
+            <legend>Credit score band <span class="hint">your best guess</span></legend>
+            <div class="band-opts"><label class="pill"><input type="radio" name="creditBand" id="credit-1" value="760 or higher"><span>760 or higher</span></label><label class="pill"><input type="radio" name="creditBand" id="credit-2" value="700–759"><span>700–759</span></label><label class="pill"><input type="radio" name="creditBand" id="credit-3" value="640–699"><span>640–699</span></label><label class="pill"><input type="radio" name="creditBand" id="credit-4" value="580–639"><span>580–639</span></label><label class="pill"><input type="radio" name="creditBand" id="credit-5" value="Below 580 or not sure"><span>Below 580 or not sure</span></label></div>
+          </fieldset>
+          <p class="field-error" data-error-for="creditBand"></p>
+          <div class="field-row">
+            <div class="field"><label for="income">Annual household income <span class="hint">before tax</span></label><div class="money"><span aria-hidden="true">$</span><input id="income" name="income" inputmode="numeric" autocomplete="off" data-money></div><p class="field-error" data-error-for="income"></p></div>
+            <div class="field"><label for="employment">Employment</label><select id="employment" name="employment"><option value="">Select one</option><option>Salaried employee</option><option>Self-employed</option><option>Retired</option><option>Other</option></select><p class="field-error" data-error-for="employment"></p></div>
+          </div>
+          <div class="field"><label for="timeline">Timeline</label><select id="timeline" name="timeline"></select><p class="field-error" data-error-for="timeline"></p></div>
+          <div data-when="purchase"><label class="check"><input type="checkbox" id="firstTime" name="firstTime" value="yes"><span>I'm a first-time home buyer</span></label></div>
+        </section>
+
+        <section class="step" data-step="4" aria-labelledby="s4-h" hidden>
+          <h2 id="s4-h" tabindex="-1">Where should we send your quotes?</h2>
+          <div class="field-row">
+            <div class="field"><label for="firstName">First name</label><input id="firstName" name="firstName" autocomplete="given-name"><p class="field-error" data-error-for="firstName"></p></div>
+            <div class="field"><label for="lastName">Last name</label><input id="lastName" name="lastName" autocomplete="family-name"><p class="field-error" data-error-for="lastName"></p></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><p class="field-error" data-error-for="email"></p></div>
+            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(415) 555-0199"><p class="field-error" data-error-for="phone"></p></div>
+          </div>
+          <div class="field field-short"><label for="contactTime">Best time to call</label><select id="contactTime" name="contactTime"><option>Any time</option><option>Morning (8am–12pm)</option><option>Afternoon (12–5pm)</option><option>Evening (5–7pm)</option></select></div>
+          <label class="check"><input type="checkbox" id="consent" name="consent" value="yes"><span>Larkmoor may contact me about this quote by phone, text or email. Consent isn't a condition of any loan.</span></label>
+          <p class="field-error" data-error-for="consent"></p>
+        </section>
+
+        <section class="step" data-step="5" aria-labelledby="s5-h" hidden>
+          <h2 id="s5-h" tabindex="-1">Check your request</h2>
+          <dl class="review" id="review">
+            <div><dt>Goal</dt><dd data-sum="goal"></dd><button type="button" class="edit" data-goto="1">Edit<span class="vh"> goal</span></button></div>
+            <div><dt>Property</dt><dd data-sum="property"></dd><button type="button" class="edit" data-goto="2">Edit<span class="vh"> property</span></button></div>
+            <div><dt>Amounts</dt><dd data-sum="amounts"></dd><button type="button" class="edit" data-goto="2">Edit<span class="vh"> amounts</span></button></div>
+            <div><dt>Finances</dt><dd data-sum="finances"></dd><button type="button" class="edit" data-goto="3">Edit<span class="vh"> finances</span></button></div>
+            <div><dt>Contact</dt><dd data-sum="contact"></dd><button type="button" class="edit" data-goto="4">Edit<span class="vh"> contact details</span></button></div>
+          </dl>
+          <p class="review-note">Sending this doesn't commit you to anything or check your credit.</p>
+          <div class="send-error" id="send-error" role="alert" tabindex="-1" hidden>
+            <p><strong>Your request didn't send.</strong> Check your connection and try again. Everything you entered is still here.</p>
+            <p>You can also call <a href="tel:+14155550142">(415) 555-0142</a>.</p>
+          </div>
+        </section>
+
+        <div class="wizard-nav">
+          <button type="button" class="btn btn-ghost" id="back-btn" hidden>Back</button>
+          <button type="button" class="btn btn-ink" id="next-btn">Continue <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5" /></svg></button>
+          <button type="submit" class="btn btn-primary" id="submit-btn" hidden><span class="btn-label">Send my quote request</span></button>
+        </div>
+      </form>
+
+      <div class="success" id="success" tabindex="-1" hidden>
+        <p class="success-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></p>
+        <h2>Request received</h2>
+        <p>Your reference is <strong id="ref"></strong>. A loan officer will email written quotes to <strong id="sent-email"></strong> within one business day.</p>
+        <p class="demo-flag" id="demo-flag" hidden>Demo mode: nothing was sent. On a live site this request goes to the lender's quote inbox.</p>
+        <div class="success-actions"><a class="btn btn-ink" href="../index.html">Back to home</a><button class="btn btn-ghost" type="button" id="another">Start a new request</button></div>
+      </div>
+    </div>
+
+    <aside class="side" aria-label="About your request">
+      <div class="side-card" id="side-estimate" hidden>
+        <p class="side-head">Illustrative payment <span class="sample-tag">Sample</span></p>
+        <p class="side-figure"><span id="side-monthly"></span><span class="per">/mo</span></p>
+        <p class="side-note" id="side-basis"></p>
+      </div>
+      <div class="side-card">
+        <p class="side-head">What happens next</p>
+        <ol class="side-steps"><li>A licensed loan officer reviews your answers.</li><li>You get written quotes by email within one business day.</li><li>Nothing goes further unless you choose a loan.</li></ol>
+        <p class="side-note">Questions first? Call <a href="tel:+14155550142">(415) 555-0142</a>, Mon–Fri 8am–7pm, Sat 9am–2pm PT.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+<script type="application/json" id="quote-config">{"timelines":{"purchase":["Signed purchase contract","Within 3 months","3–6 months","Just researching"],"refinance":["As soon as possible","Within 3 months","Just comparing"]},"goals":[{"value":"purchase","label":"Buy a home"},{"value":"refinance","label":"Refinance"}],"loans":[{"slug":"30-year-fixed","name":"30-year fixed","rate":6.5,"years":30},{"slug":"15-year-fixed","name":"15-year fixed","rate":5.75,"years":15},{"slug":"fha","name":"FHA loan","rate":6.125,"years":30},{"slug":"refinance","name":"Refinance","rate":6.625,"years":30}]}</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 15 16 6l11 9" /><path d="M9 13v13h14V13" /><rect x="14" y="18" width="4" height="8" /></svg>Larkmoor Home Loans</p>
+      <p>Mortgage quotes, priced plainly.</p>
+      <p><a href="tel:+14155550142">(415) 555-0142</a><br><a href="mailto:quotes@larkmoor.example">quotes@larkmoor.example</a><br>Mon–Fri 8am–7pm, Sat 9am–2pm PT</p>
+    </div>
+    <nav aria-label="Loan options"><p class="footer-head">Loan options</p><ul><li><a href="../loans/30-year-fixed/index.html">30-year fixed</a></li><li><a href="../loans/15-year-fixed/index.html">15-year fixed</a></li><li><a href="../loans/fha/index.html">FHA loan</a></li><li><a href="../loans/refinance/index.html">Refinance</a></li></ul></nav>
+    <nav aria-label="Get started"><p class="footer-head">Get started</p><ul>
+      <li><a href="../quote/index.html">Request a quote</a></li>
+      <li><a href="../quote/index.html?goal=refinance">Refinance quote</a></li>
+      <li><a href="../index.html#estimate">Payment estimator</a></li>
+      <li><a href="../index.html#faq">Questions</a></li>
+    </ul></nav>
+  </div>
+  <div class="wrap footer-legal">
+    <p>Larkmoor Home Loans · NMLS #000000 (sample) · Equal Housing Opportunity (sample disclosure). Illustrative sample rates, not current market rates and not an offer of credit. Payment estimates show principal and interest only.</p>
+    <p class="footer-demo">Concept demo. Larkmoor Home Loans is a fictional lender. Rates, figures, licence numbers and testimonials are illustrative sample content, not offers.</p>
+  </div>
+</footer>
+<script src="../assets/estimator.js" defer></script>
+<script src="../assets/quote.js" defer></script>
+</body>
+</html>
