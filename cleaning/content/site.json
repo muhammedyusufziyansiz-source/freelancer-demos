@@ -1,0 +1,169 @@
+{
+  "brand": {
+    "name": "Fennick Cleaning",
+    "short": "Fennick",
+    "tagline": "Home, office and street cleaning across Melbourne's south-east",
+    "phone": "03 5550 0142",
+    "phoneHref": "+61355500142",
+    "email": "quotes@fennick.example",
+    "hours": "Mon–Sat, 7am–6pm",
+    "region": "Melbourne's south-east",
+    "state": "VIC",
+    "country": "AU"
+  },
+  "site": {
+    "baseUrl": "https://muhammedyusufziyansiz-source.github.io/freelancer-demos/cleaning",
+    "lang": "en-AU",
+    "demoNotice": "Concept demo. Fennick Cleaning is a fictional business; names, numbers and areas are sample content."
+  },
+  "nav": [
+    { "label": "Services", "href": "#services", "page": "home" },
+    { "label": "Areas", "href": "#areas", "page": "home" },
+    { "label": "How quotes work", "href": "#process", "page": "home" },
+    { "label": "FAQ", "href": "#faq", "page": "home" }
+  ],
+  "trust": [
+    "Fully insured, $20M public liability",
+    "Police-checked cleaners",
+    "Your own products used on request",
+    "Written quote within one business day"
+  ],
+  "services": [
+    {
+      "id": "home",
+      "slug": "home-cleaning",
+      "name": "Home cleaning",
+      "short": "Regular or one-off cleans for houses, units and townhouses.",
+      "icon": "house",
+      "intro": "A consistent team on a schedule that suits you, or a single clean before guests arrive. We follow a room-by-room checklist so nothing depends on memory.",
+      "includes": [
+        "Kitchen benches, splashback, stovetop and appliance fronts",
+        "Bathrooms: shower screens, toilets, basins, mirrors",
+        "Vacuum and mop all hard floors, vacuum carpets",
+        "Dust reachable surfaces, skirting boards and light switches",
+        "Beds made and linen changed when fresh linen is left out",
+        "Bins emptied and relined"
+      ],
+      "goodFor": ["Weekly or fortnightly upkeep", "Before guests or an inspection", "Busy households who want one less job"],
+      "sizeField": "rooms",
+      "seoTitle": "Home cleaning",
+      "seoDescription": "Regular and one-off house cleaning by police-checked, insured cleaners. Request a written quote with photos in two minutes."
+    },
+    {
+      "id": "office",
+      "slug": "office-cleaning",
+      "name": "Office & commercial cleaning",
+      "short": "After-hours cleaning for offices, studios, clinics and shops.",
+      "icon": "building",
+      "intro": "We clean outside your trading hours, keep a site-specific checklist and report anything that needs your attention, like a leaking tap or a broken light.",
+      "includes": [
+        "Desks, meeting rooms and reception wiped down",
+        "Kitchens and break rooms, including dishwasher loading",
+        "Washrooms cleaned and consumables restocked",
+        "Floors vacuumed and mopped, entry mats cleaned",
+        "Bins and recycling taken to your collection point",
+        "Touch points disinfected: handles, lift buttons, keypads"
+      ],
+      "goodFor": ["Offices up to 2,000 m²", "Medical and allied health rooms", "Retail and showrooms"],
+      "sizeField": "area",
+      "seoTitle": "Office & commercial cleaning",
+      "seoDescription": "After-hours office and commercial cleaning with site checklists and issue reporting. Get a written quote for your premises."
+    },
+    {
+      "id": "deep",
+      "slug": "move-and-deep-cleaning",
+      "name": "Move-in, move-out & deep cleaning",
+      "short": "Bond cleans and top-to-bottom resets for empty or lived-in homes.",
+      "icon": "box",
+      "intro": "Built around the checklists agents use at final inspection. If the agent flags something we cleaned, tell us within 72 hours and we come back to fix it at no charge.",
+      "includes": [
+        "Inside oven, rangehood filters, cupboards and drawers",
+        "Walls spot-cleaned, doors and frames wiped",
+        "Window tracks, sills and inside glass",
+        "Grout and tile scrub in wet areas",
+        "Light fittings, vents and fans dusted",
+        "Garage and outdoor areas on request"
+      ],
+      "goodFor": ["End-of-lease and bond cleans", "Before moving into a new home", "Spring cleans and post-renovation dust"],
+      "sizeField": "rooms",
+      "seoTitle": "Move-in, move-out & deep cleaning",
+      "seoDescription": "End-of-lease, move-in and deep cleaning to inspection checklists, with a 72-hour re-clean promise. Request a quote with photos."
+    },
+    {
+      "id": "street",
+      "slug": "street-cleaning",
+      "name": "Street & outdoor cleaning",
+      "short": "Footpaths, shopfronts, car parks and shared outdoor areas.",
+      "icon": "street",
+      "intro": "For councils, strata managers and shopping strips. We sweep, collect litter, pressure-wash stains and remove graffiti from paint-safe surfaces.",
+      "includes": [
+        "Litter pick-up and sweeping of footpaths and gutters",
+        "Pressure washing of pavers, concrete and entries",
+        "Gum and stain removal",
+        "Graffiti removal from suitable surfaces",
+        "Shopfront glass and awning cleaning",
+        "Bin area wash-downs"
+      ],
+      "goodFor": ["Shopping strips and traders' groups", "Strata and body corporate common areas", "Car parks and loading docks"],
+      "sizeField": "length",
+      "seoTitle": "Street & outdoor cleaning",
+      "seoDescription": "Footpath, shopfront, car park and common-area cleaning, including pressure washing and graffiti removal. Get a site quote."
+    }
+  ],
+  "areas": [
+    {
+      "slug": "dandenong",
+      "name": "Dandenong",
+      "postcode": "3175",
+      "note": "From the Dandenong Market precinct to the industrial estates around Princes Highway.",
+      "nearby": ["Dandenong North", "Noble Park", "Keysborough", "Doveton"]
+    },
+    {
+      "slug": "frankston",
+      "name": "Frankston",
+      "postcode": "3199",
+      "note": "Homes along the bay, Frankston's retail centre and the business parks near Peninsula Link.",
+      "nearby": ["Seaford", "Karingal", "Langwarrin", "Frankston South"]
+    },
+    {
+      "slug": "berwick",
+      "name": "Berwick",
+      "postcode": "3806",
+      "note": "Family homes, new estates and the shops around High Street Berwick.",
+      "nearby": ["Beaconsfield", "Narre Warren", "Harkaway", "Officer"]
+    },
+    {
+      "slug": "cranbourne",
+      "name": "Cranbourne",
+      "postcode": "3977",
+      "note": "New estates in Cranbourne East and West, plus the town centre and its traders.",
+      "nearby": ["Cranbourne East", "Cranbourne West", "Clyde", "Lynbrook"]
+    }
+  ],
+  "process": [
+    { "title": "Tell us about the job", "text": "Pick a service, add the size, a date and a few photos. It takes about two minutes." },
+    { "title": "Get a written quote", "text": "A person reviews your photos and sends a fixed price within one business day. No call needed unless you want one." },
+    { "title": "Confirm and relax", "text": "Accept the quote by email. Your cleaner arrives in the window you chose, with their own equipment." }
+  ],
+  "faq": [
+    { "q": "Why do you ask for photos?", "a": "Photos let us price accurately without a site visit. Two or three wide shots of the main rooms or area are enough. They are only used to prepare your quote." },
+    { "q": "Do I need to be home?", "a": "No. Many clients leave a key or a lockbox code. We confirm access details when you accept the quote." },
+    { "q": "What if I'm not happy with the clean?", "a": "Tell us within 72 hours and we return to re-clean the areas you point out, at no charge." },
+    { "q": "Do you bring equipment and products?", "a": "Yes. We bring everything, including vacuums and mops. If you prefer your own products, leave them out and we'll use those." },
+    { "q": "Is there a minimum booking?", "a": "Home cleans start at two hours. Commercial and street work is quoted per site." }
+  ],
+  "quoteForm": {
+    "endpoint": "",
+    "maxPhotos": 5,
+    "maxPhotoMB": 8,
+    "propertyTypes": {
+      "home": ["House", "Apartment or unit", "Townhouse"],
+      "office": ["Office", "Clinic or studio", "Retail shop", "Warehouse or factory"],
+      "deep": ["House", "Apartment or unit", "Townhouse"],
+      "street": ["Footpath or shopping strip", "Car park", "Strata common area", "Other outdoor area"]
+    },
+    "durations": ["Not sure, please advise", "Up to 3 hours", "Half day", "Full day", "More than one day"],
+    "frequencies": ["One-off", "Weekly", "Fortnightly", "Monthly"],
+    "timeWindows": ["Morning (7am–12pm)", "Afternoon (12pm–5pm)", "Evening, commercial only (after 6pm)", "Any time"]
+  }
+}

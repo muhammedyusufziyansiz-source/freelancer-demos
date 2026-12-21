@@ -1,0 +1,7 @@
+{
+  "name": "freelancer-demos-tests",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node run-tests.mjs", "shots": "node screenshots.mjs" },
+  "devDependencies": { "@sparticuz/chromium": "^143.0.0", "puppeteer-core": "^24.0.0" }
+}

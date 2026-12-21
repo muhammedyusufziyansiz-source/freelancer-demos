@@ -1,0 +1,70 @@
+{
+  "brand": { "name": "Jobwell", "tagline": "Scheduling and billing for small service teams" },
+  "site": {
+    "baseUrl": "https://muhammedyusufziyansiz-source.github.io/freelancer-demos/homepage",
+    "lang": "en-IN",
+    "demoNotice": "Concept demo of a homepage redesign. Jobwell is a fictional product; all names, prices and copy are sample content."
+  },
+  "nav": [
+    { "label": "How it works", "href": "#how" },
+    { "label": "Features", "href": "#features" },
+    { "label": "Pricing", "href": "#pricing" },
+    { "label": "FAQ", "href": "#faq" }
+  ],
+  "hero": {
+    "title": "Every job booked, assigned and paid from one screen.",
+    "text": "Jobwell replaces the WhatsApp groups, paper diaries and spreadsheets that AC, plumbing and repair teams run on. Customers book, technicians get their day on their phone, and invoices go out when the job is done.",
+    "primary": { "label": "Start free 14-day trial", "href": "#start" },
+    "secondary": { "label": "See how it works", "href": "#how" },
+    "note": "No card needed. Set up in under 20 minutes."
+  },
+  "board": {
+    "date": "Today",
+    "technicians": [
+      { "id": "ravi", "name": "Ravi", "jobs": [{ "time": "09:00", "title": "AC service", "place": "Andheri West" }] },
+      { "id": "salma", "name": "Salma", "jobs": [{ "time": "10:30", "title": "Gas refill", "place": "Bandra" }, { "time": "15:00", "title": "Installation", "place": "Khar" }] },
+      { "id": "imran", "name": "Imran", "jobs": [] }
+    ],
+    "unassigned": { "time": "12:00", "title": "Split AC not cooling", "place": "Juhu", "customer": "Mrs. D'Souza" }
+  },
+  "outcomes": [
+    { "title": "No more double bookings", "text": "One shared calendar for the whole team, so the office and the technicians see the same day." },
+    { "title": "Customers know when you're coming", "text": "Automatic SMS confirmations and an on-the-way message with the technician's name." },
+    { "title": "Get paid on the spot", "text": "The technician closes the job and the customer receives a GST invoice with a UPI payment link." }
+  ],
+  "steps": [
+    { "title": "Add your team and services", "text": "Import technicians from your phone contacts and set your service list with prices." },
+    { "title": "Take bookings", "text": "Customers book from a link you share on WhatsApp or your website. Phone bookings take three taps." },
+    { "title": "Run the day", "text": "Drag jobs onto technicians. They see the address, notes and photos in the app and mark the job done." }
+  ],
+  "features": [
+    { "icon": "calendar", "title": "Team calendar", "text": "Day and week views by technician, with travel gaps shown." },
+    { "icon": "link", "title": "Booking link", "text": "A simple page customers open from WhatsApp, in English or Hindi." },
+    { "icon": "phone", "title": "Technician app", "text": "Android app with offline job details and photo upload." },
+    { "icon": "receipt", "title": "GST invoices", "text": "Invoices generated from the job, with UPI and card payment links." },
+    { "icon": "bell", "title": "Reminders", "text": "Service-due reminders bring customers back every season." },
+    { "icon": "chart", "title": "Daily summary", "text": "Jobs done, money collected and pending payments, each evening." }
+  ],
+  "plans": [
+    { "name": "Starter", "price": "₹499", "unit": "per technician / month", "text": "For teams up to 5 technicians.", "items": ["Team calendar and booking link", "Technician app", "SMS confirmations"], "cta": "Start free trial", "featured": false },
+    { "name": "Growth", "price": "₹799", "unit": "per technician / month", "text": "For teams that also bill through Jobwell.", "items": ["Everything in Starter", "GST invoices and payment links", "Service-due reminders", "Daily summary"], "cta": "Start free trial", "featured": true }
+  ],
+  "faq": [
+    { "q": "Do my technicians need smartphones?", "a": "They need an Android phone with WhatsApp-level storage. The app works offline and syncs when there's signal." },
+    { "q": "Can I import my existing customers?", "a": "Yes. Upload a spreadsheet or your phone contacts during setup. We keep names, numbers and addresses." },
+    { "q": "What happens after the 14-day trial?", "a": "You choose a plan. If you don't, your account pauses and your data stays available for 60 days." },
+    { "q": "Is my data stored in India?", "a": "Yes. All customer data is stored on servers in Mumbai." }
+  ],
+  "signup": {
+    "endpoint": "",
+    "teamSizes": ["Just me", "2–5 technicians", "6–15 technicians", "More than 15"]
+  },
+  "uxNotes": [
+    { "target": "hero", "title": "One message, one main action", "text": "The headline says what the product does in plain words. One primary button; the secondary link is visually quieter so the choice is obvious." },
+    { "target": "board", "title": "Show the product, not a stock photo", "text": "A small working schedule replaces decorative imagery. Visitors can assign a job and see the result, which explains the product faster than text." },
+    { "target": "outcomes", "title": "Outcomes before features", "text": "The first section after the hero answers 'what changes for me?'. Features come later for visitors who want detail." },
+    { "target": "how", "title": "Effort made visible", "text": "Three steps show setup is small. This lowers the perceived cost of starting a trial." },
+    { "target": "pricing", "title": "Price on the homepage", "text": "Small-business buyers leave when pricing is hidden. Two plans, one recommended, no 'contact us' wall." },
+    { "target": "start", "title": "The form is the last section", "text": "Every CTA leads here. Three fields only; anything else is collected after sign-up." }
+  ]
+}

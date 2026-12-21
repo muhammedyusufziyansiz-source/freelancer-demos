@@ -1,0 +1,314 @@
+{
+  "person": {
+    "name": "Mira Kade",
+    "role": "Product designer and front-end developer",
+    "location": "Based in Pune, India, working remotely",
+    "email": "hello@mirakade.example",
+    "availability": {
+      "open": true,
+      "text": "Taking new projects from February 2027"
+    },
+    "statement": "I design and build websites and product screens that people understand on the first visit.",
+    "intro": "Ten years of turning unclear briefs into clear interfaces for startups, studios and small businesses. I handle the whole path, from first sketch to the code that ships, so nothing gets lost between design and development."
+  },
+  "site": {
+    "baseUrl": "https://muhammedyusufziyansiz-source.github.io/freelancer-demos/portfolio",
+    "lang": "en",
+    "demoNotice": "Concept demo. Mira Kade is a fictional designer; projects and clients are sample content."
+  },
+  "nav": [
+    {
+      "label": "Work",
+      "href": "#work"
+    },
+    {
+      "label": "Services",
+      "href": "#services"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "categories": [
+    {
+      "id": "web",
+      "label": "Websites"
+    },
+    {
+      "id": "product",
+      "label": "Product design"
+    },
+    {
+      "id": "brand",
+      "label": "Brand identity"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "harbourline-ferries",
+      "title": "Harbourline Ferries",
+      "year": 2026,
+      "category": "web",
+      "kind": "Booking website",
+      "summary": "A ticket site that works one-handed on a moving pier.",
+      "cover": {
+        "bg": "#123F5A",
+        "fg": "#F2C14E",
+        "pattern": "waves"
+      },
+      "role": "Design, front-end build",
+      "duration": "10 weeks",
+      "team": "With one back-end developer",
+      "problem": "Most tickets were bought on phones at the pier, minutes before departure. The old site asked for an account before showing times, and people gave up and queued at the kiosk instead.",
+      "approach": [
+        "Put the next three departures on the first screen, before any sign-in.",
+        "Rebuilt checkout as three short steps with large touch targets and saved payment as an option, not a requirement.",
+        "Designed a ticket screen with a high-contrast code that scans in direct sun."
+      ],
+      "outcome": "Guest checkout became the default path, and the kiosk queue was no longer the main way to buy a ticket.",
+      "tools": [
+        "Figma",
+        "Astro",
+        "TypeScript",
+        "Stripe Checkout"
+      ]
+    },
+    {
+      "slug": "quill-and-quarry",
+      "title": "Quill & Quarry",
+      "year": 2026,
+      "category": "brand",
+      "kind": "Identity for a stationery studio",
+      "summary": "A mark and type system for paper goods, printed and on screen.",
+      "cover": {
+        "bg": "#E9E1D3",
+        "fg": "#2B2A27",
+        "pattern": "letter"
+      },
+      "role": "Brand identity, packaging templates",
+      "duration": "6 weeks",
+      "team": "Solo",
+      "problem": "The studio's products were good, but each range looked like a different company. Retail buyers didn't connect the notebooks to the cards.",
+      "approach": [
+        "Drew a monogram that survives blind embossing at 12 mm.",
+        "Set a two-colour rule per range so shelves read as one family.",
+        "Built packaging templates the founder can update without a designer."
+      ],
+      "outcome": "Every new range since has shipped from the templates, with no outside design help.",
+      "tools": [
+        "Illustrator",
+        "InDesign",
+        "Figma"
+      ]
+    },
+    {
+      "slug": "ledgerleaf",
+      "title": "Ledgerleaf",
+      "year": 2025,
+      "category": "product",
+      "kind": "Invoicing app for freelancers",
+      "summary": "An invoice screen that answers one question: who owes me money?",
+      "cover": {
+        "bg": "#1F3B2D",
+        "fg": "#9ED8A5",
+        "pattern": "bars"
+      },
+      "role": "Product design, design system",
+      "duration": "4 months",
+      "team": "With a PM and three engineers",
+      "problem": "Users opened the app to chase late payments, but the dashboard led with charts. Overdue invoices sat on page two.",
+      "approach": [
+        "Replaced the chart dashboard with a list sorted by days overdue.",
+        "Added one-tap reminders with editable, polite default wording.",
+        "Wrote a small component library so the web and mobile apps matched."
+      ],
+      "outcome": "Reminders became the most used action in the app within a month of release.",
+      "tools": [
+        "Figma",
+        "React",
+        "Storybook"
+      ]
+    },
+    {
+      "slug": "monsoon-table",
+      "title": "Monsoon Table",
+      "year": 2025,
+      "category": "web",
+      "kind": "Restaurant website",
+      "summary": "Menu, bookings and events for a 40-seat restaurant.",
+      "cover": {
+        "bg": "#7A2E1F",
+        "fg": "#F4D9B8",
+        "pattern": "circles"
+      },
+      "role": "Design and build",
+      "duration": "3 weeks",
+      "team": "Solo",
+      "problem": "The menu was a PDF, bookings came through three different apps, and the owner couldn't update anything without calling a developer.",
+      "approach": [
+        "Made the menu real text, editable from a simple spreadsheet.",
+        "Sent every booking channel to one form and one inbox.",
+        "Kept pages under 200 KB so they load on weak mobile signal."
+      ],
+      "outcome": "The owner updates the menu weekly without help, and phone calls asking for opening hours mostly stopped.",
+      "tools": [
+        "Eleventy",
+        "Google Sheets",
+        "Netlify Forms"
+      ]
+    },
+    {
+      "slug": "fieldkit",
+      "title": "Fieldkit",
+      "year": 2024,
+      "category": "product",
+      "kind": "Inspection app for site engineers",
+      "summary": "Offline checklists for engineers working without signal.",
+      "cover": {
+        "bg": "#2F2F36",
+        "fg": "#FF8A3D",
+        "pattern": "grid"
+      },
+      "role": "UX research, product design",
+      "duration": "5 months",
+      "team": "With two engineers",
+      "problem": "Inspections were done on paper and typed up at night. The first app attempt failed on site because it needed a connection.",
+      "approach": [
+        "Spent two days on site with engineers before drawing anything.",
+        "Designed every screen to work offline and sync later, with a visible sync state.",
+        "Used large controls that work with gloves."
+      ],
+      "outcome": "Reports are now finished on site, and evening typing was dropped from the process.",
+      "tools": [
+        "Figma",
+        "Maze",
+        "React Native"
+      ]
+    },
+    {
+      "slug": "saltpan-studio",
+      "title": "Saltpan Studio",
+      "year": 2024,
+      "category": "brand",
+      "kind": "Identity and website for an architecture practice",
+      "summary": "A quiet identity that lets the buildings do the talking.",
+      "cover": {
+        "bg": "#D7DDE2",
+        "fg": "#26323B",
+        "pattern": "lines"
+      },
+      "role": "Identity, website design and build",
+      "duration": "8 weeks",
+      "team": "With a photographer",
+      "problem": "The practice's site buried its projects behind a long text introduction, and the logo didn't scale down to a favicon.",
+      "approach": [
+        "Built the identity on one typeface and a grid taken from their drawing sheets.",
+        "Opened the site straight onto projects, with text only where it adds context.",
+        "Wrote a photo brief so new projects match the existing ones."
+      ],
+      "outcome": "Prospective clients now arrive having already browsed the projects, which shortens first meetings.",
+      "tools": [
+        "Figma",
+        "Webflow"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "Websites",
+      "text": "Marketing sites and portfolios that are fast, easy to update and clear on any screen.",
+      "items": [
+        "Site structure and copy guidance",
+        "Responsive design",
+        "Build in plain HTML, Astro or Webflow",
+        "Basic SEO and analytics setup"
+      ]
+    },
+    {
+      "title": "Product design",
+      "text": "Screens and flows for apps and dashboards, tested with real users before they're built.",
+      "items": [
+        "User interviews and usability tests",
+        "Wireframes and prototypes",
+        "Design systems",
+        "Hand-off that developers can use"
+      ]
+    },
+    {
+      "title": "Brand identity",
+      "text": "Logos and visual systems that hold together from a favicon to a shop sign.",
+      "items": [
+        "Logo and monogram",
+        "Colour and type rules",
+        "Templates for social and print",
+        "Short brand guide"
+      ]
+    }
+  ],
+  "process": [
+    {
+      "title": "Brief call",
+      "text": "30 minutes to understand the goal, the audience and the deadline. You get a written scope the same week."
+    },
+    {
+      "title": "Direction",
+      "text": "Two or three rough directions in a shared file. You pick one, or combine them."
+    },
+    {
+      "title": "Design and build",
+      "text": "Weekly check-ins with a live preview link, so feedback happens on the real thing."
+    },
+    {
+      "title": "Launch and hand-over",
+      "text": "I launch, then walk you through updating content yourself. Two weeks of fixes are included."
+    }
+  ],
+  "experience": [
+    {
+      "years": "2022 – now",
+      "title": "Independent designer and developer",
+      "place": "Remote"
+    },
+    {
+      "years": "2019 – 2022",
+      "title": "Senior product designer",
+      "place": "A payments startup"
+    },
+    {
+      "years": "2016 – 2019",
+      "title": "Web designer",
+      "place": "A digital agency"
+    }
+  ],
+  "tools": [
+    "Figma",
+    "HTML & CSS",
+    "JavaScript",
+    "React",
+    "Astro",
+    "Webflow",
+    "Illustrator",
+    "Maze"
+  ],
+  "contact": {
+    "endpoint": "",
+    "projectTypes": [
+      "Website",
+      "Product design",
+      "Brand identity",
+      "Something else"
+    ],
+    "budgets": [
+      "Under ₹25,000",
+      "₹25,000 – ₹75,000",
+      "₹75,000 – ₹2,00,000",
+      "Over ₹2,00,000",
+      "Not sure yet"
+    ]
+  }
+}
