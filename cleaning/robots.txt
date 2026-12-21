@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://muhammedyusufziyansiz-source.github.io/freelancer-demos/cleaning/sitemap.xml

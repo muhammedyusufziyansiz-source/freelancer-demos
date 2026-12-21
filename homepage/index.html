@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jobwell: Scheduling and billing for small service teams</title>
+<meta name="description" content="Jobwell replaces the WhatsApp groups, paper diaries and spreadsheets that AC, plumbing and repair teams run on. Customers book, technicians get their day on their phone, and invoices go out when the job is done.">
+<link rel="canonical" href="https://muhammedyusufziyansiz-source.github.io/freelancer-demos/homepage/">
+<meta property="og:title" content="Jobwell: Scheduling and billing for small service teams">
+<meta property="og:description" content="Every job booked, assigned and paid from one screen.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/onest-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar" role="note"><span>Concept demo of a homepage redesign. Jobwell is a fictional product; all names, prices and copy are sample content.</span><button type="button" class="ux-toggle" id="ux-toggle" aria-pressed="false" aria-controls="ux-panel">Show UX notes</button></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#main"><span class="logo-mark" aria-hidden="true"></span>Jobwell</a>
+    <nav class="nav" aria-label="Main"><a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+    <a class="btn btn-primary btn-sm header-cta" href="#start">Start free trial</a>
+  </div>
+</header>
+<main id="main">
+<section class="hero" data-ux="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <button type="button" class="ux-pin" data-note="0" aria-label="UX note 1: One message, one main action">1</button>
+      <h1>Every job booked, assigned and paid from one screen.</h1>
+      <p class="lede">Jobwell replaces the WhatsApp groups, paper diaries and spreadsheets that AC, plumbing and repair teams run on. Customers book, technicians get their day on their phone, and invoices go out when the job is done.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#start">Start free 14-day trial</a>
+        <a class="btn btn-quiet" href="#how">See how it works</a>
+      </div>
+      <p class="hero-note"><svg class="ico ico-sm" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path d="M6 14l5 5 11-11"/></svg>No card needed. Set up in under 20 minutes.</p>
+    </div>
+    <div class="board" id="board" data-ux="board">
+  <button type="button" class="ux-pin" data-note="1" aria-label="UX note 2: Show the product, not a stock photo">2</button>
+  <div class="board-head"><span class="board-date">Today</span><span class="board-count" id="board-count" aria-live="polite">1 job waiting</span></div>
+  <div class="unassigned" id="unassigned">
+    <p class="unassigned-label">New booking</p>
+    <div class="job job-new" id="new-job">
+      <span class="job-time">12:00</span><span class="job-title">Split AC not cooling</span><span class="job-place">Juhu, Mrs. D&#39;Souza</span>
+    </div>
+    <div class="assign" role="group" aria-label="Assign this job">
+      <button type="button" class="assign-btn" data-tech="ravi">Assign to Ravi</button><button type="button" class="assign-btn" data-tech="salma">Assign to Salma</button><button type="button" class="assign-btn" data-tech="imran">Assign to Imran</button>
+    </div>
+  </div>
+  <div class="lanes"><div class="lane" data-lane="ravi"><p class="lane-name"><span class="avatar" aria-hidden="true">R</span>Ravi</p><ul class="lane-jobs"><li class="job"><span class="job-time">09:00</span><span class="job-title">AC service</span><span class="job-place">Andheri West</span></li></ul></div><div class="lane" data-lane="salma"><p class="lane-name"><span class="avatar" aria-hidden="true">S</span>Salma</p><ul class="lane-jobs"><li class="job"><span class="job-time">10:30</span><span class="job-title">Gas refill</span><span class="job-place">Bandra</span></li><li class="job"><span class="job-time">15:00</span><span class="job-title">Installation</span><span class="job-place">Khar</span></li></ul></div><div class="lane" data-lane="imran"><p class="lane-name"><span class="avatar" aria-hidden="true">I</span>Imran</p><ul class="lane-jobs"><li class="lane-free">Free all day</li></ul></div></div>
+  <p class="board-toast" id="board-toast" role="status" aria-live="polite"></p>
+  <button type="button" class="board-reset" id="board-reset" hidden>Reset demo</button>
+</div>
+  </div>
+</section>
+
+<section class="section" id="outcomes" data-ux="outcomes" aria-labelledby="outcomes-h">
+  <div class="wrap">
+    <button type="button" class="ux-pin" data-note="2" aria-label="UX note 3: Outcomes before features">3</button>
+    <h2 id="outcomes-h">What changes for your team</h2>
+    <div class="outcomes"><div class="outcome"><h3>No more double bookings</h3><p>One shared calendar for the whole team, so the office and the technicians see the same day.</p></div><div class="outcome"><h3>Customers know when you&#39;re coming</h3><p>Automatic SMS confirmations and an on-the-way message with the technician&#39;s name.</p></div><div class="outcome"><h3>Get paid on the spot</h3><p>The technician closes the job and the customer receives a GST invoice with a UPI payment link.</p></div></div>
+  </div>
+</section>
+
+<section class="section section-tint" id="how" data-ux="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <button type="button" class="ux-pin" data-note="3" aria-label="UX note 4: Effort made visible">4</button>
+    <h2 id="how-h">Up and running in an afternoon</h2>
+    <ol class="steps"><li><h3>Add your team and services</h3><p>Import technicians from your phone contacts and set your service list with prices.</p></li><li><h3>Take bookings</h3><p>Customers book from a link you share on WhatsApp or your website. Phone bookings take three taps.</p></li><li><h3>Run the day</h3><p>Drag jobs onto technicians. They see the address, notes and photos in the app and mark the job done.</p></li></ol>
+  </div>
+</section>
+
+<section class="section" id="features" aria-labelledby="features-h">
+  <div class="wrap">
+    <h2 id="features-h">Everything a service team needs, nothing it doesn't</h2>
+    <ul class="features"><li><svg class="ico" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect x="4" y="6" width="20" height="18" rx="3"/><path d="M4 11h20M10 3v5M18 3v5"/></svg><div><h3>Team calendar</h3><p>Day and week views by technician, with travel gaps shown.</p></div></li><li><svg class="ico" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path d="M12 16l4-4"/><path d="M10 12l-2 2a3.5 3.5 0 0 0 5 5l2-2"/><path d="M18 16l2-2a3.5 3.5 0 0 0-5-5l-2 2"/></svg><div><h3>Booking link</h3><p>A simple page customers open from WhatsApp, in English or Hindi.</p></div></li><li><svg class="ico" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect x="8" y="3" width="12" height="22" rx="3"/><path d="M13 21h2"/></svg><div><h3>Technician app</h3><p>Android app with offline job details and photo upload.</p></div></li><li><svg class="ico" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path d="M7 3h14v22l-3.5-2-3.5 2-3.5-2L7 25z"/><path d="M11 9h6M11 13h6M11 17h3"/></svg><div><h3>GST invoices</h3><p>Invoices generated from the job, with UPI and card payment links.</p></div></li><li><svg class="ico" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path d="M8 19V13a6 6 0 0 1 12 0v6l2 2H6z"/><path d="M12 24h4"/></svg><div><h3>Reminders</h3><p>Service-due reminders bring customers back every season.</p></div></li><li><svg class="ico" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path d="M5 24h18"/><path d="M8 20v-6M14 20V8M20 20v-9"/></svg><div><h3>Daily summary</h3><p>Jobs done, money collected and pending payments, each evening.</p></div></li></ul>
+  </div>
+</section>
+
+<section class="section section-tint" id="pricing" data-ux="pricing" aria-labelledby="pricing-h">
+  <div class="wrap">
+    <button type="button" class="ux-pin" data-note="4" aria-label="UX note 5: Price on the homepage">5</button>
+    <h2 id="pricing-h">Simple pricing, per technician</h2>
+    <p class="section-lede">Prices exclude GST. Both plans start with the same free 14-day trial.</p>
+    <div class="plans"><div class="plan">
+        
+        <h3>Starter</h3>
+        <p class="plan-price"><span>₹499</span> per technician / month</p>
+        <p class="plan-text">For teams up to 5 technicians.</p>
+        <ul><li><svg class="ico ico-sm" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path d="M6 14l5 5 11-11"/></svg>Team calendar and booking link</li><li><svg class="ico ico-sm" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path d="M6 14l5 5 11-11"/></svg>Technician app</li><li><svg class="ico ico-sm" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path d="M6 14l5 5 11-11"/></svg>SMS confirmations</li></ul>
+        <a class="btn btn-outline btn-block" href="#start" data-plan="Starter">Start free trial</a>
+      </div><div class="plan plan-featured">
+        <p class="plan-flag">Recommended</p>
+        <h3>Growth</h3>
+        <p class="plan-price"><span>₹799</span> per technician / month</p>
+        <p class="plan-text">For teams that also bill through Jobwell.</p>
+        <ul><li><svg class="ico ico-sm" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path d="M6 14l5 5 11-11"/></svg>Everything in Starter</li><li><svg class="ico ico-sm" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path d="M6 14l5 5 11-11"/></svg>GST invoices and payment links</li><li><svg class="ico ico-sm" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path d="M6 14l5 5 11-11"/></svg>Service-due reminders</li><li><svg class="ico ico-sm" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path d="M6 14l5 5 11-11"/></svg>Daily summary</li></ul>
+        <a class="btn btn-primary btn-block" href="#start" data-plan="Growth">Start free trial</a>
+      </div></div>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faq-h">
+  <div class="wrap narrow">
+    <h2 id="faq-h">Common questions</h2>
+    <details class="faq"><summary>Do my technicians need smartphones?</summary><p>They need an Android phone with WhatsApp-level storage. The app works offline and syncs when there&#39;s signal.</p></details><details class="faq"><summary>Can I import my existing customers?</summary><p>Yes. Upload a spreadsheet or your phone contacts during setup. We keep names, numbers and addresses.</p></details><details class="faq"><summary>What happens after the 14-day trial?</summary><p>You choose a plan. If you don&#39;t, your account pauses and your data stays available for 60 days.</p></details><details class="faq"><summary>Is my data stored in India?</summary><p>Yes. All customer data is stored on servers in Mumbai.</p></details>
+  </div>
+</section>
+
+<section class="section section-start" id="start" data-ux="start" aria-labelledby="start-h">
+  <div class="wrap start-grid">
+    <div>
+      <button type="button" class="ux-pin" data-note="5" aria-label="UX note 6: The form is the last section">6</button>
+      <h2 id="start-h">Start your free trial</h2>
+      <p>14 days, every feature, no card. We'll call once to help you set up, only if you want us to.</p>
+    </div>
+    <form id="signup" class="signup" novalidate data-endpoint="">
+      <input type="hidden" name="plan" id="plan" value="Growth">
+      <div class="field"><label for="s-business">Business name</label><input id="s-business" name="business" autocomplete="organization" required><p class="err" data-err="business"></p></div>
+      <div class="field"><label for="s-contact">Mobile number or email</label><input id="s-contact" name="contact" autocomplete="email" required placeholder="98xxx xxxxx or you@business.in"><p class="err" data-err="contact"></p></div>
+      <div class="field"><label for="s-size">Team size</label><select id="s-size" name="teamSize" required><option value="">Choose one</option><option>Just me</option><option>2–5 technicians</option><option>6–15 technicians</option><option>More than 15</option></select><p class="err" data-err="teamSize"></p></div>
+      <p class="plan-chosen" id="plan-chosen">Plan: Growth, change any time during the trial.</p>
+      <button class="btn btn-primary btn-block" type="submit" id="s-submit">Start free trial</button>
+      <p class="form-msg" id="s-msg" role="status" aria-live="polite" tabindex="-1"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner"><p><strong>Jobwell</strong>. Scheduling and billing for small service teams.</p><p>Concept demo of a homepage redesign. Jobwell is a fictional product; all names, prices and copy are sample content.</p></div></footer>
+
+<aside class="ux-panel" id="ux-panel" aria-label="UX notes" hidden>
+  <div class="ux-panel-head"><p class="ux-panel-title">Why this layout</p><button type="button" class="ux-close" id="ux-close" aria-label="Hide UX notes">Close</button></div>
+  <ol class="ux-list"><li id="ux-note-0"><h3>One message, one main action</h3><p>The headline says what the product does in plain words. One primary button; the secondary link is visually quieter so the choice is obvious.</p><a href="#main" data-jump="hero">Show on page</a></li><li id="ux-note-1"><h3>Show the product, not a stock photo</h3><p>A small working schedule replaces decorative imagery. Visitors can assign a job and see the result, which explains the product faster than text.</p><a href="#board" data-jump="board">Show on page</a></li><li id="ux-note-2"><h3>Outcomes before features</h3><p>The first section after the hero answers &#39;what changes for me?&#39;. Features come later for visitors who want detail.</p><a href="#outcomes" data-jump="outcomes">Show on page</a></li><li id="ux-note-3"><h3>Effort made visible</h3><p>Three steps show setup is small. This lowers the perceived cost of starting a trial.</p><a href="#how" data-jump="how">Show on page</a></li><li id="ux-note-4"><h3>Price on the homepage</h3><p>Small-business buyers leave when pricing is hidden. Two plans, one recommended, no &#39;contact us&#39; wall.</p><a href="#pricing" data-jump="pricing">Show on page</a></li><li id="ux-note-5"><h3>The form is the last section</h3><p>Every CTA leads here. Three fields only; anything else is collected after sign-up.</p><a href="#start" data-jump="start">Show on page</a></li></ol>
+</aside>
+<script type="application/json" id="board-data">{"date":"Today","technicians":[{"id":"ravi","name":"Ravi","jobs":[{"time":"09:00","title":"AC service","place":"Andheri West"}]},{"id":"salma","name":"Salma","jobs":[{"time":"10:30","title":"Gas refill","place":"Bandra"},{"time":"15:00","title":"Installation","place":"Khar"}]},{"id":"imran","name":"Imran","jobs":[]}],"unassigned":{"time":"12:00","title":"Split AC not cooling","place":"Juhu","customer":"Mrs. D'Souza"}}</script>
+<script src="assets/home.js" defer></script>
+</body>
+</html>
