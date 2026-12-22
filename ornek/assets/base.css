@@ -28,6 +28,8 @@ p{margin:0 0 1em}
 .top.hide{transform:translateY(-100%)}
 .top-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
 .brand{font-family:var(--display);font-weight:600;font-size:1.25rem;text-decoration:none;display:flex;flex-direction:column;line-height:1.05}
+.brand-text{display:flex;flex-direction:column}
+.brand-mark{display:block;flex:none}
 .brand small{font-family:var(--font);font-weight:450;font-size:.72rem;color:var(--muted);letter-spacing:.02em}
 .top nav{display:flex;align-items:center;gap:26px}
 .top nav a{text-decoration:none;font-size:.95rem}
@@ -40,7 +42,7 @@ p{margin:0 0 1em}
 .btn:active{transform:translateY(0)}
 .btn.ghost{background:transparent;color:inherit;border-color:currentColor}
 .btn.ghost:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.btn.small{min-height:42px;padding:0 18px;font-size:.9rem}
+.btn.small{min-height:42px;padding:0 18px;font-size:.9rem;white-space:nowrap}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin:1.6em 0}
 .link{font-weight:650;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:2px}
 

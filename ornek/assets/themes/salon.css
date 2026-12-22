@@ -1,30 +1,40 @@
-/* Salon Cevdet Eroğlu — cream, burgundy and sign-red, Bodoni Moda, quilted pattern from the salon's own price board. */
-.d-salon h1,.d-salon h2{font-weight:500;letter-spacing:-.02em}
-.d-salon .brand{font-weight:600}
+/* Salon Cevdet Eroğlu: the salon's current identity. Cream and black from its round scissors logo
+   and its 2026 facade lettering; thin, wide-tracked capitals like the logo's wordmark (Onest). */
+.d-salon h1,.d-salon h2{font-weight:300;letter-spacing:.01em}
+.d-salon .brand.has-logo{flex-direction:row;align-items:center;gap:12px}
+.d-salon .brand-mark .mark{width:46px;height:46px;display:block;border-radius:50%;box-shadow:0 0 0 1px var(--line)}
+.d-salon .brand-text{font-weight:500;letter-spacing:.16em;text-transform:uppercase;font-size:.92rem}
+.d-salon .brand small{letter-spacing:.2em}
+.d-salon .brand{font-weight:500}
 .d-salon .kicker,.d-salon .eyebrow{letter-spacing:.24em}
 
 .d-salon .hero{position:relative;min-height:min(88vh,820px);display:grid;align-items:end;color:#fff;overflow:hidden;isolation:isolate}
 .d-salon .hero-bg{position:absolute;inset:0;z-index:-1;overflow:hidden}
-.d-salon .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:70% 40%}
-.d-salon .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#3a0f1b33 0%,#3a0f1b88 45%,#2a0912f2 100%)}
+.d-salon .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:70% 40%;filter:grayscale(1) contrast(1.08) brightness(.92)}
+.d-salon .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000002e 0%,#00000080 45%,#0b0b0bf0 100%)}
 .js:not(.rm) .d-salon .hero-bg img{animation:kenburns 18s ease-out both}
 @keyframes kenburns{from{scale:1.12}to{scale:1}}
 .d-salon .hero-in{padding:120px 0 clamp(48px,7vw,88px)}
-.d-salon .hero .eyebrow{color:#ffd6d9}
-.d-salon .hero h1{font-size:clamp(3.2rem,9vw,8.2rem);line-height:.92;margin-bottom:.3em}
+.d-salon .hero .eyebrow{color:#efe7da}
+.d-salon .hero-mark{width:clamp(96px,12vw,150px);margin-bottom:22px;filter:drop-shadow(0 18px 40px #0008)}
+.d-salon .hero-mark .mark{width:100%;height:auto;display:block}
+.js:not(.rm) .d-salon .hero-mark{opacity:0;animation:markin 1.2s .1s cubic-bezier(.2,.75,.15,1) forwards}
+@keyframes markin{from{opacity:0;transform:scale(.85) rotate(-25deg)}to{opacity:1;transform:none}}
+.d-salon .hero h1{font-size:clamp(2.6rem,7.4vw,6.6rem);line-height:.98;margin-bottom:.35em;text-transform:uppercase;letter-spacing:.06em;font-weight:200}
 .d-salon .hero h1 .line:first-child>span{font-size:.42em;letter-spacing:.3em;text-transform:uppercase;font-family:var(--font);font-weight:500}
-.d-salon .lead{font-size:clamp(1.08rem,1.7vw,1.3rem);max-width:46ch;color:#f6e9ec}
+.d-salon .lead{font-size:clamp(1.08rem,1.7vw,1.3rem);max-width:46ch;color:#efe7da}
 .d-salon .hero .btn.ghost{color:#fff}
 .d-salon .hero .btn.ghost:hover{background:#fff;color:var(--deep);border-color:#fff}
-.d-salon .hero .rating{color:#f6e9ec}
+.d-salon .hero .rating{color:#efe7da}
+.d-salon .hero .btn:not(.ghost){background:#f6f2ea;border-color:#f6f2ea;color:#111}
 
 .d-salon .quilt{background:
-  radial-gradient(circle at 50% 50%,var(--accent) 0 2.2px,transparent 2.6px) 0 0/44px 44px,
-  repeating-linear-gradient(45deg,transparent 0 30px,#ffffff16 30px 31px),
-  repeating-linear-gradient(-45deg,transparent 0 30px,#ffffff16 30px 31px),var(--deep);color:#f7e7e9}
-.d-salon .marquee{padding:20px 0;font-family:var(--display);font-size:clamp(1.5rem,3.4vw,2.5rem)}
+  radial-gradient(circle at 50% 50%,#f6f2ea55 0 1.6px,transparent 2px) 0 0/44px 44px,
+  repeating-linear-gradient(45deg,transparent 0 30px,#ffffff12 30px 31px),
+  repeating-linear-gradient(-45deg,transparent 0 30px,#ffffff12 30px 31px),var(--deep);color:#f6f2ea}
+.d-salon .marquee{padding:20px 0;font-family:var(--display);font-size:clamp(1.2rem,2.8vw,2rem);font-weight:300;text-transform:uppercase;letter-spacing:.14em}
 .d-salon .marquee span{padding:0 .7em}
-.d-salon .marquee span::after{content:"◆";font-size:.35em;vertical-align:middle;margin-left:1.4em;color:var(--accent)}
+.d-salon .marquee span::after{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#f6f2ea;vertical-align:middle;margin-left:1.6em}
 
 .d-salon .feature-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,7vw,110px);align-items:center}
 .d-salon .feature.flip .feature-media{order:2}
@@ -35,27 +45,32 @@
 .d-salon .feature + .feature{padding-top:0}
 
 .d-salon .list-block{background:var(--raise)}
-.d-salon .list-block .groups{background:var(--surface);padding:clamp(24px,4vw,48px);border-radius:6px;box-shadow:0 30px 60px -40px #3a0f1b66;position:relative;margin-top:44px}
-.d-salon .list-block .groups::before{content:"BAYAN FİYAT LİSTESİ";position:absolute;top:-19px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-family:var(--display);font-weight:600;letter-spacing:.12em;padding:8px 22px;font-size:.95rem;white-space:nowrap}
-.d-salon .group h3{font-family:var(--display);font-size:1.45rem;color:var(--deep);border-bottom:2px solid var(--accent);padding-bottom:8px;display:inline-block}
-.d-salon .item-price{color:var(--accent)}
+.d-salon .list-block .groups{background:var(--surface);padding:clamp(24px,4vw,48px);border-radius:6px;box-shadow:0 30px 60px -40px #0006;position:relative;margin-top:44px}
+.d-salon .list-block .groups::before{content:"BAYAN FİYAT LİSTESİ";position:absolute;top:-19px;left:50%;transform:translateX(-50%);background:var(--deep);color:#f6f2ea;font-family:var(--display);font-weight:400;letter-spacing:.22em;padding:8px 22px;font-size:.95rem;white-space:nowrap}
+.d-salon .group h3{font-family:var(--display);font-size:1.15rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--deep);border-bottom:1px solid var(--deep);padding-bottom:8px;display:inline-block}
+.d-salon .item-price{color:var(--deep);font-weight:600}
 .d-salon .cats{background:var(--raise)}
 .d-salon .cat[aria-pressed="true"],.d-salon .chip input:checked+span{background:var(--deep);border-color:var(--deep);color:#fff}
 .d-salon .source{font-weight:600;color:var(--deep)}
 
-.d-salon .contact{background:var(--deep);color:#f7e7e9}
-.d-salon .contact .small-note{color:#e0c4ca}
+.d-salon .contact{background:var(--deep);color:#f6f2ea}
+.d-salon .contact .small-note{color:#cfc8bb}
+.d-salon .contact .btn:not(.ghost){background:#f6f2ea;border-color:#f6f2ea;color:#111}
 .d-salon .contact .btn.ghost:hover{background:#fff;color:var(--deep);border-color:#fff}
 .d-salon .bars li{background:color-mix(in srgb,var(--deep) 25%,transparent)}
-.d-salon .bars li.peak{background:var(--accent)}
+.d-salon .bars li.peak{background:var(--deep)}
 .d-salon .form-block{background:var(--surface)}
-.d-salon .foot{background:var(--deep);color:#f7e7e9;border:0}
-.d-salon .foot .small-note{color:#d9bcc3}
+.d-salon .foot{background:var(--deep);color:#f6f2ea;border:0}
+.d-salon .foot .small-note{color:#bdb6aa}
 
 @media (max-width:760px){
   .d-salon .hero{min-height:86vh}
   .d-salon .feature-in{grid-template-columns:1fr}
   .d-salon .feature.flip .feature-media{order:0}
   .d-salon .feature-media,.d-salon .feature.flip .feature-media{box-shadow:12px 12px 0 -2px var(--raise),12px 12px 0 0 var(--accent);margin-right:12px}
-  .d-salon .list-block .groups::before{font-size:.8rem}
+  .d-salon .list-block .groups::before{font-size:.74rem;letter-spacing:.16em}
+  .d-salon .brand-mark .mark{width:38px;height:38px}
+  .d-salon .brand-text{font-size:.7rem;letter-spacing:.08em;white-space:nowrap}
+  .d-salon .brand small{display:none}
+  .d-salon .top nav .btn{white-space:nowrap}
 }
