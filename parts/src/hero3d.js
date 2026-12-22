@@ -269,7 +269,7 @@ function init(host) {
   // ---------- loop (only while on screen) ----------
   const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
   let introT = reduce ? 1 : 0, last = performance.now(), raf = 0, visible = true, time = 0;
-  function render() { controls.update(); renderer.render(scene, camera); placeMarkers(); }
+  function render(dt) { controls.update(dt); renderer.render(scene, camera); placeMarkers(); }
   function frame(now) {
     raf = 0;
     const dt = Math.min((now - last) / 1000, 0.05);
@@ -293,14 +293,19 @@ function init(host) {
     swing.rotation.z = 0.2 * Math.cos(time * 0.9) * s;
     bootGroup.rotation.x = swing.rotation.x * 0.45;
     bootGroup.rotation.z = swing.rotation.z * 0.45;
-    render();
-    if (visible && !reduce) raf = requestAnimationFrame(frame);
+    render(dt);
+    if (visible && !reduce && !manual) raf = requestAnimationFrame(frame);
   }
   new IntersectionObserver((entries) => {
     visible = entries[0].isIntersecting;
-    if (visible && !raf && !reduce) { last = performance.now(); raf = requestAnimationFrame(frame); }
+    if (visible && !raf && !reduce && !manual) { last = performance.now(); raf = requestAnimationFrame(frame); }
   }).observe(host);
-  if (reduce) {
+  // ?frames=1 hands the clock to a recorder: it calls step(dt) per frame, so a slow software
+  // renderer still makes a smooth video. Not used by visitors.
+  const manual = new URLSearchParams(location.search).has('frames');
+  if (manual) {
+    window.__rotil3dStep = (dt) => { last = performance.now() - dt * 1000; frame(performance.now()); };
+  } else if (reduce) {
     host.dataset.intro = 'done';
     controls.addEventListener('change', () => { renderer.render(scene, camera); placeMarkers(); });
     render();
