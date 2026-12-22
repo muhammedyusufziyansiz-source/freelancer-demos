@@ -1,0 +1,91 @@
+/* Doğa Restaurant: cream paper, the logo's deep green and the red of Alev Hanım's hair.
+   Fraunces for a homely serif, Onest for text. Motion: drifting leaves, rising steam, spinning seal. */
+.d-doga body{background:var(--bg)}
+.d-doga h1,.d-doga h2{font-weight:600;letter-spacing:-.02em;color:var(--accent)}
+.d-doga .brand{color:var(--accent);font-weight:650}
+.d-doga .kicker,.d-doga .eyebrow{color:var(--red)}
+.d-doga .btn{border-radius:14px}
+.d-doga .btn.ghost{color:var(--accent);border-color:var(--accent)}
+.d-doga .btn.ghost:hover{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+
+.d-doga .hero{position:relative;overflow:hidden;padding:clamp(40px,6vw,84px) 0 clamp(56px,7vw,100px);background:radial-gradient(900px 520px at 90% 0%,#e5dcc4 0%,transparent 70%)}
+.d-doga .hero-in{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:center}
+.d-doga .hero h1{font-size:clamp(3.4rem,8.4vw,7.4rem);line-height:.92;margin-bottom:.32em}
+.d-doga .hero h1 .line:nth-child(3)>span{color:var(--red);font-weight:500}
+.d-doga .lead{font-size:clamp(1.06rem,1.6vw,1.24rem);color:var(--muted);max-width:44ch}
+.d-doga .hero-media{position:relative;padding:0 0 30px 30px}
+.d-doga .frame{border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 70px -34px #1c2a2199;border:10px solid var(--raise);outline:1px solid var(--line)}
+.d-doga .frame img,.d-doga .story-media img,.d-doga .ph img{width:100%;height:100%;object-fit:cover}
+.d-doga .seal{position:absolute;left:-14px;bottom:0;width:clamp(120px,13vw,170px);aspect-ratio:1;filter:drop-shadow(0 18px 26px #1c2a2155)}
+.d-doga .seal .mark{width:100%;height:100%;display:block}
+.d-doga .seal .ring{transform-origin:110px 110px;animation:spin 30s linear infinite}
+.d-doga .stamp{position:absolute;right:-8px;top:24px;margin:0;width:96px;height:96px;border-radius:50%;background:var(--red);color:#fff7ec;display:grid;place-content:center;text-align:center;line-height:1;transform:rotate(10deg);box-shadow:0 12px 26px -10px #7a1f16;animation:sway 6s ease-in-out infinite}
+.d-doga .stamp b{font-family:var(--display);font-size:2.4rem;font-weight:700}
+.d-doga .stamp span{font-size:.8rem;font-weight:650;letter-spacing:.12em;text-transform:uppercase}
+@keyframes spin{to{transform:rotate(1turn)}}
+@keyframes sway{50%{transform:rotate(-6deg) translateY(-6px)}}
+.d-doga .leaves{position:absolute;inset:0;pointer-events:none;color:var(--accent)}
+.d-doga .leaf{position:absolute;left:var(--x);top:var(--y);width:calc(30px * var(--s));opacity:.16;transform:rotate(var(--r));animation:drift var(--d) ease-in-out infinite alternate}
+.d-doga .leaf:nth-child(2n){color:var(--red);opacity:.13}
+.d-doga .leaf svg{width:100%;display:block}
+@keyframes drift{to{transform:rotate(calc(var(--r) + 40deg)) translate(18px,26px)}}
+.rm .d-doga .seal .ring,.d-doga.rm .seal .ring,.d-doga.rm .stamp,.d-doga.rm .leaf,.d-doga.rm .steam path{animation:none}
+
+.d-doga .doga-band{background:var(--accent);color:var(--bg);padding:18px 0;font-family:var(--display);font-size:clamp(1.5rem,3.4vw,2.5rem);font-weight:500}
+.d-doga .doga-band span{padding:0 .55em}
+.d-doga .doga-band span::after{content:"❦";margin-left:1.1em;color:#e9b3a6;font-size:.7em;vertical-align:middle}
+
+.d-doga .story-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.d-doga .story-media{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5}
+.d-doga .steam{position:absolute;left:50%;top:8%;width:30%;transform:translateX(-50%);color:#fffdf8;opacity:.9;filter:blur(.4px)}
+.d-doga .steam path{stroke-dasharray:60 200;animation:steam 3.6s ease-in-out infinite;opacity:0}
+.d-doga .steam path:nth-child(2){animation-delay:1.2s}.d-doga .steam path:nth-child(3){animation-delay:2.4s}
+@keyframes steam{0%{stroke-dashoffset:60;opacity:0}30%{opacity:.85}100%{stroke-dashoffset:-140;opacity:0}}
+.d-doga .story-text>p:not(.kicker):not(.small-note){color:var(--muted);font-size:1.12rem;max-width:46ch}
+.d-doga .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0 18px}
+.d-doga .facts div{background:var(--raise);border:1px solid var(--line);border-radius:18px;padding:18px}
+.d-doga .facts dt{font-family:var(--display);font-size:1.9rem;font-weight:650;color:var(--accent);line-height:1}
+.d-doga .facts dd{margin:8px 0 0;font-size:.88rem;color:var(--muted);line-height:1.35}
+
+.d-doga .list-block{background:var(--surface);border-radius:44px 44px 0 0;position:relative}
+.d-doga .list-block::before{content:"";position:absolute;left:0;right:0;top:0;height:12px;border-radius:44px 44px 0 0;background:repeating-linear-gradient(90deg,var(--accent) 0 18px,transparent 18px 26px,var(--red) 26px 34px,transparent 34px 42px);opacity:.55}
+.d-doga .cats{background:var(--surface)}
+.d-doga .search input{background:var(--raise)}
+.d-doga .source{color:var(--red);font-weight:600}
+.d-doga .group{background:var(--raise);border-radius:22px;padding:22px 26px;border:1px solid var(--line)}
+.d-doga .group h3{color:var(--accent);font-weight:650;font-size:1.7rem}
+.d-doga .group li:last-child{border-bottom:0}
+.d-doga .item-price{color:var(--red);font-size:1.05rem}
+.d-doga .cat[aria-pressed="true"],.d-doga .chip input:checked+span{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+
+.d-doga .moments{background:linear-gradient(var(--surface) 0 35%,var(--bg) 35%);padding-top:0}
+.d-doga .moments-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,4vw,56px);max-width:960px}
+.d-doga .moments figure{margin:0;background:var(--raise);padding:12px 12px 18px;border-radius:8px;box-shadow:0 26px 50px -26px #1c2a2177}
+.d-doga .moments figure:nth-child(1){transform:rotate(-2.5deg)}
+.d-doga .moments figure:nth-child(2){transform:rotate(2deg);margin-top:clamp(40px,7vw,100px)}
+.d-doga .ph{overflow:hidden;border-radius:4px;aspect-ratio:1/1}
+.d-doga .moments figcaption{font-family:var(--display);font-size:1.45rem;color:var(--accent);margin-top:12px;text-align:center}
+
+.d-doga .contact{background:var(--accent);color:var(--bg)}
+.d-doga .contact .small-note{color:#cfe0d4}
+.d-doga .contact .btn{background:var(--bg);color:var(--accent);border-color:var(--bg)}
+.d-doga .contact .btn.ghost{background:transparent;color:var(--bg);border-color:var(--bg)}
+.d-doga .contact .btn.ghost:hover{background:var(--bg);color:var(--accent)}
+.d-doga .form-block{background:var(--surface)}
+.d-doga .dock{background:var(--accent)}
+
+@media (max-width:760px){
+  .d-doga .hero-in,.d-doga .story-in{grid-template-columns:1fr}
+  .d-doga .hero-media{order:-1;width:84%;max-width:400px;margin-inline:auto;padding:0 0 22px 22px}
+  .d-doga .frame{aspect-ratio:1/1;border-width:7px}
+  .d-doga .seal{width:104px;left:-6px}
+  .d-doga .stamp{width:78px;height:78px;right:-10px;top:10px}
+  .d-doga .stamp b{font-size:1.9rem}
+  .d-doga .facts{grid-template-columns:1fr 1fr}
+  .d-doga .facts div:last-child{grid-column:1/-1}
+  .d-doga .moments-in{grid-template-columns:1fr 1fr;gap:14px}
+  .d-doga .moments figcaption{font-size:1.1rem}
+  .d-doga .list-block{border-radius:28px 28px 0 0}
+}
+.d-doga .brand.has-logo{flex-direction:row;align-items:center;gap:12px}.d-doga .brand-mark .mark{width:44px;height:44px;display:block}@media (max-width:760px){.d-doga .brand-mark .mark{width:38px;height:38px}}
+@media (max-width:760px){.d-doga .brand small{display:none}.d-doga .brand-text{font-size:1.05rem;white-space:nowrap}}

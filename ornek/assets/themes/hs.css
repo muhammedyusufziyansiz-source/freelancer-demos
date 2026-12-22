@@ -1,0 +1,74 @@
+/* Hamza Sarı Hair Studio: black and silver like the HS logo, red from the salon's grid ceiling.
+   Bodoni Moda Didone, Onest for text. Motion: the HS ring draws itself, red ceiling lines sweep in. */
+.d-hs h1,.d-hs h2{font-weight:500;letter-spacing:-.02em}
+.d-hs .brand{font-weight:600;letter-spacing:.04em;font-size:1.15rem}
+.d-hs .kicker,.d-hs .eyebrow{color:var(--silver)}
+.d-hs .btn{border-radius:0;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
+.d-hs .btn.small{font-size:.74rem}
+.d-hs .btn.ghost:hover{background:var(--ink);color:var(--bg)}
+
+.d-hs .hero{padding:clamp(36px,6vw,80px) 0 clamp(56px,7vw,100px);background:radial-gradient(800px 500px at 0% 0%,#2a0b10 0%,transparent 65%)}
+.d-hs .hero-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.d-hs .mono{width:clamp(120px,13vw,170px);margin-bottom:14px}
+.d-hs .mono .mark{width:100%;display:block}
+.d-hs .mono .ring{stroke-dasharray:100;stroke-dashoffset:100;animation:draw 2.4s .2s cubic-bezier(.6,.1,.2,1) forwards}
+.d-hs .mono .hs{animation:fadein 1.4s .5s both}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadein{from{opacity:0;letter-spacing:10px}}
+.d-hs .hero h1{font-size:clamp(3.6rem,9vw,8rem);line-height:.9;margin-bottom:.3em}
+.d-hs .hero h1 .line:nth-child(2)>span{font-style:italic;color:var(--silver)}
+.d-hs .hero h1 .line:nth-child(3)>span{color:var(--accent)}
+.d-hs .lead{font-size:clamp(1.05rem,1.5vw,1.2rem);color:var(--muted);max-width:42ch}
+.d-hs .hero-media{position:relative}
+.d-hs .frame{aspect-ratio:1/1;overflow:hidden;position:relative;z-index:1}
+.d-hs .frame img{width:100%;height:100%;object-fit:cover}
+.d-hs .grid-lines{position:absolute;inset:-22px -22px auto auto;width:70%;height:70%;z-index:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr)}
+.d-hs .grid-lines i{border:2px solid var(--accent);border-left-width:0;border-bottom-width:0;transform-origin:0 0;animation:grid 1.2s cubic-bezier(.2,.75,.15,1) both}
+.d-hs .grid-lines i:nth-child(n){animation-delay:calc(.5s + var(--k,0) * .1s)}
+.d-hs .grid-lines i:nth-child(2){--k:1}.d-hs .grid-lines i:nth-child(3){--k:2}.d-hs .grid-lines i:nth-child(4){--k:3}.d-hs .grid-lines i:nth-child(5){--k:4}.d-hs .grid-lines i:nth-child(6){--k:5}
+@keyframes grid{from{transform:scale(0);opacity:0}}
+.d-hs.rm .mono .ring{animation:none;stroke-dashoffset:0}
+.d-hs.rm .mono .hs,.d-hs.rm .grid-lines i{animation:none}
+
+.d-hs .hs-band{border-block:1px solid var(--line);padding:22px 0;font-family:var(--display);font-size:clamp(1.8rem,4vw,3.2rem);font-style:italic}
+.d-hs .hs-band span{padding:0 .5em;color:var(--silver)}
+.d-hs .hs-band span:nth-child(2n){color:var(--ink);font-style:normal;text-transform:uppercase;font-size:.7em;letter-spacing:.2em;vertical-align:middle}
+.d-hs .hs-band span::after{content:"";display:inline-block;width:.32em;height:.32em;background:var(--accent);margin-left:1em;vertical-align:middle;transform:rotate(45deg)}
+
+.d-hs .groups{columns:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:0 26px}
+.d-hs .groups.single{display:block}
+.d-hs .group{border-top:2px solid var(--accent);padding-top:18px}
+.d-hs .group h3{font-family:var(--display);font-size:1.9rem;font-weight:500}
+.d-hs .item-name{font-weight:500;font-size:1.06rem}
+.d-hs .item-row::before{content:"—";color:var(--accent);margin-right:2px}
+.d-hs .cat{border-radius:0}
+.d-hs .cat[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+.d-hs .studio{background:var(--surface)}
+.d-hs .studio-in{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(28px,5vw,80px);align-items:center}
+.d-hs .studio-media{position:relative;padding-bottom:70px}
+.d-hs .studio-media .big{overflow:hidden;aspect-ratio:3/2}
+.d-hs .studio-media .small{position:absolute;right:-20px;bottom:0;width:48%;overflow:hidden;border:6px solid var(--surface);aspect-ratio:2/1}
+.d-hs .studio-media img{width:100%;height:100%;object-fit:cover}
+.d-hs .studio-text p:not(.kicker){color:var(--muted);font-size:1.1rem}
+.d-hs .link{border-color:var(--accent)}
+
+.d-hs .contact{background:var(--raise);border-radius:0;border-left:3px solid var(--accent)}
+.d-hs .contact .btn.ghost:hover{background:var(--ink);color:var(--bg)}
+.d-hs .chip span{border-radius:0}
+.d-hs .chip input:checked+span{background:var(--accent);color:#fff;border-color:var(--accent)}
+.d-hs .field input,.d-hs .field textarea{border-radius:0;color-scheme:dark}
+.d-hs .bars li{border-radius:0}
+.d-hs .dock{background:var(--accent);border-radius:0}
+.d-hs .dock a{color:#fff}
+
+@media (max-width:900px){.d-hs .groups{grid-template-columns:1fr 1fr;gap:10px 22px}}
+@media (max-width:760px){
+  .d-hs .hero-in,.d-hs .studio-in{grid-template-columns:1fr}
+  .d-hs .hero-media{order:-1;width:86%;margin:0 auto 0 0}
+  .d-hs .grid-lines{inset:-14px -14px auto auto}
+  .d-hs .mono{width:110px}
+  .d-hs .studio-media .small{right:0}
+}
+.d-hs .brand.has-logo{flex-direction:row;align-items:center;gap:12px}.d-hs .brand-mark .mark{width:44px;height:44px;display:block}@media (max-width:760px){.d-hs .brand-mark .mark{width:38px;height:38px}}
+@media (max-width:760px){.d-hs .brand small{display:none}.d-hs .brand-text{font-size:.98rem;letter-spacing:0;line-height:1.15}}
