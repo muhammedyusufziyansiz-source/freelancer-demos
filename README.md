@@ -11,6 +11,7 @@ price and phone number in them is fictional sample content, and each page says s
 | `mortgage/` | High-End 3D Mortgage Website Redesign | "Larkmoor Home Loans": WebGL 3D hero with SVG fallback, payment estimator, 5-step quote form, 4 loan pages |
 | `rentals/` | Interactive Property Management Website | "Quayward Lettings": searchable listings with a linked SVG map, 10 detail pages, 6-step application, landlord and tenant pages |
 | `retouch/` | Photo Editing Website and Marketing | "Rangrez Retouch": before/after sliders, upload + package + GST checkout (demo payment), order tracking with ZIP download, social media kit |
+| `parts/` | Bionluk: spare-parts e-commerce developer | "Rotil Yedek Parça" (Turkish): garage/fitment flags, OEM search with suggestions, category filters, cart with free-shipping bar and VIN check, bulk CSV upload with row-level report, bulk price preview, Product schema |
 | `driving/` | Digital Growth for Driving School Website | "Halvern Driving School": animated permit-to-license road scene, teen/adult packages, 5-step registration with parent details under 18, six local area pages, EN/ES switch, FAQ + LocalBusiness schema, llms.txt |
 
 The homepage demo is an *after* only. A real before/after needs the client's current site.
@@ -30,6 +31,7 @@ node mortgage/build.mjs
 node rentals/build.mjs
 node retouch/build.mjs
 node driving/build.mjs
+node parts/build.mjs
 ```
 
 ## Forms
@@ -59,6 +61,7 @@ node run-mortgage.mjs   # 95/95  (last-run-mortgage.json)
 node run-rentals.mjs    # 221/221 (last-run-rentals.json)
 node run-retouch.mjs    # 135/135 (last-run-retouch.json)
 node run-driving.mjs    # 214/214 (last-run-driving.json)
+node run-parts.mjs      # 147/147 (last-run-parts.json)
 ```
 
 ## Publishing

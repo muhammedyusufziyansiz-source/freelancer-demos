@@ -1,0 +1,742 @@
+{
+  "at": "2026-12-22T22:39:18.787Z",
+  "passed": 147,
+  "total": 147,
+  "results": [
+    {
+      "name": "build: 28 pages plus 404",
+      "pass": true,
+      "detail": "28"
+    },
+    {
+      "name": "ara/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Arama | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "ara/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ara/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Arama | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "ara/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Arama | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Rotil Yedek Parça | Oto yedek parça, aynı gün kargo\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Rotil Yedek Parça | Oto yedek parça, aynı gün kargo\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Rotil Yedek Parça | Oto yedek parça, aynı gün kargo\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/ates/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Ateşleme | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/ates/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "kategori/ates/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Ateşleme | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/ates/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Ateşleme | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/aydinlatma/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Aydınlatma | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/aydinlatma/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "kategori/aydinlatma/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Aydınlatma | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/aydinlatma/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Aydınlatma | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/filtre/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Filtreler | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/filtre/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "kategori/filtre/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Filtreler | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/filtre/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Filtreler | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/fren/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Fren sistemi | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/fren/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "kategori/fren/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Fren sistemi | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/fren/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Fren sistemi | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/suspansiyon/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Süspansiyon | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/suspansiyon/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "kategori/suspansiyon/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Süspansiyon | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/suspansiyon/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Süspansiyon | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/triger/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Triger ve kayış | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/triger/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "kategori/triger/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Triger ve kayış | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "kategori/triger/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Triger ve kayış | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "panel/urun-yukle/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Ürün yükle | Rotil Yedek Parça panel\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "panel/urun-yukle/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "panel/urun-yukle/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Ürün yükle | Rotil Yedek Parça panel\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "panel/urun-yukle/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Ürün yükle | Rotil Yedek Parça panel\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "sepet/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Sepet | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "sepet/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sepet/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Sepet | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "sepet/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Sepet | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-10421/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"TRW Ön fren balatası takımı 77 11 130 033 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-10421/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-10421/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"TRW Ön fren balatası takımı 77 11 130 033 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-10421/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"TRW Ön fren balatası takımı 77 11 130 033 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-10433/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Brembo Ön fren diski (çift) 40 20 600 30R | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-10433/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-10433/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Brembo Ön fren diski (çift) 40 20 600 30R | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-10433/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Brembo Ön fren diski (çift) 40 20 600 30R | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-10458/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Bosch Arka fren pabucu takımı 7708 8104 00 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-10458/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-10458/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Bosch Arka fren pabucu takımı 7708 8104 00 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-10458/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Bosch Arka fren pabucu takımı 7708 8104 00 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-10461/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Ferodo Ön fren balatası takımı 7736 5589 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-10461/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-10461/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Ferodo Ön fren balatası takımı 7736 5589 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-10461/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Ferodo Ön fren balatası takımı 7736 5589 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20110/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Mann-Filter Yağ filtresi 03N 115 562 B | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20110/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-20110/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Mann-Filter Yağ filtresi 03N 115 562 B | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20110/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Mann-Filter Yağ filtresi 03N 115 562 B | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20118/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Mann-Filter Hava filtresi 16546 3803 R | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20118/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-20118/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Mann-Filter Hava filtresi 16546 3803 R | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20118/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Mann-Filter Hava filtresi 16546 3803 R | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20125/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Bosch Polen filtresi (aktif karbonlu) 77 095 878 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20125/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-20125/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Bosch Polen filtresi (aktif karbonlu) 77 095 878 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20125/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Bosch Polen filtresi (aktif karbonlu) 77 095 878 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20131/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Bosch Yakıt filtresi 1906 E1 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20131/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-20131/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Bosch Yakıt filtresi 1906 E1 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20131/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Bosch Yakıt filtresi 1906 E1 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20144/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Mann-Filter Yağ filtresi 04152 YZZA6 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20144/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-20144/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Mann-Filter Yağ filtresi 04152 YZZA6 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-20144/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Mann-Filter Yağ filtresi 04152 YZZA6 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-30210/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Sachs Ön amortisör (sol/sağ) 51723 C8000 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-30210/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-30210/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Sachs Ön amortisör (sol/sağ) 51723 C8000 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-30210/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Sachs Ön amortisör (sol/sağ) 51723 C8000 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-30224/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Febi Salıncak rotili 51991 2840 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-30224/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-30224/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Febi Salıncak rotili 51991 2840 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-30224/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Febi Salıncak rotili 51991 2840 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-30231/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Lemförder Ön salıncak (sol) 54501 4EA0A | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-30231/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-30231/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Lemförder Ön salıncak (sol) 54501 4EA0A | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-30231/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Lemförder Ön salıncak (sol) 54501 4EA0A | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-40110/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"NGK Buji (4'lü takım) 9091901 253 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-40110/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-40110/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"NGK Buji (4'lü takım) 9091901 253 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-40110/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"NGK Buji (4'lü takım) 9091901 253 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-40118/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Bosch Ateşleme bobini 55 229 486 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-40118/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-40118/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Bosch Ateşleme bobini 55 229 486 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-40118/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Bosch Ateşleme bobini 55 229 486 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-50110/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Gates Triger seti (devirdaim dahil) 7701 477 028 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-50110/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-50110/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Gates Triger seti (devirdaim dahil) 7701 477 028 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-50110/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Gates Triger seti (devirdaim dahil) 7701 477 028 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-50124/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Continental V kanallı kayış 6PK1070 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-50124/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-50124/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Continental V kanallı kayış 6PK1070 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-50124/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Continental V kanallı kayış 6PK1070 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-60110/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Osram H7 far ampulü (2'li) 64210 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-60110/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-60110/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Osram H7 far ampulü (2'li) 64210 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-60110/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Osram H7 far ampulü (2'li) 64210 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-60118/index.html: one h1, Turkish, title set",
+      "pass": true,
+      "detail": "{\"overflow\":0,\"h1\":1,\"title\":\"Philips P21W stop ampulü (10'lu) 12498 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-60118/index.html: all internal links resolve",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "urun/rt-60118/index.html @1366: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Philips P21W stop ampulü (10'lu) 12498 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "urun/rt-60118/index.html @390: no console errors, no font errors, no sideways scroll",
+      "pass": true,
+      "detail": "{\"errors\":[],\"overflow\":0,\"h1\":1,\"title\":\"Philips P21W stop ampulü (10'lu) 12498 | Rotil Yedek Parça\",\"lang\":\"tr\",\"fonts\":0,\"hiddenShown\":0}"
+    },
+    {
+      "name": "garage: model and engine start disabled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "garage: chosen car shows in the bar",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "fitment: each brake part is flagged fits / does not fit correctly",
+      "pass": true,
+      "detail": "[{\"sku\":\"RT-10421\",\"cls\":\"fit-flag yes\",\"hidden\":false},{\"sku\":\"RT-10433\",\"cls\":\"fit-flag yes\",\"hidden\":false},{\"sku\":\"RT-10458\",\"cls\":\"fit-flag no\",\"hidden\":false},{\"sku\":\"RT-10461\",\"cls\":\"fit-flag no\",\"hidden\":false}]"
+    },
+    {
+      "name": "filter: \"only fits my car\" leaves exactly the matching parts",
+      "pass": true,
+      "detail": "RT-10421,RT-10433"
+    },
+    {
+      "name": "filter: count updates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "filter: in-stock hides sold-out parts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sort: price ascending",
+      "pass": true,
+      "detail": "890,960,1240,2780"
+    },
+    {
+      "name": "garage persists across pages and flags the product page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "product page: my car is highlighted in the fitment table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "garage: car can be removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "filter: \"only fits\" without a car stays off and asks for a car",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "search: OEM number without spaces finds the oil filter",
+      "pass": true,
+      "detail": "Mann-Filter Yağ filtresiRT-20110 · OEM 03N 115 562 B340 TL"
+    },
+    {
+      "name": "search: keyboard selection opens the product",
+      "pass": true,
+      "detail": "http://127.0.0.1:45097/parts/urun/rt-20110/index.html"
+    },
+    {
+      "name": "search page: \"balata\" lists all brake pads",
+      "pass": true,
+      "detail": "RT-10421,RT-10461"
+    },
+    {
+      "name": "search page: result links point to the right product",
+      "pass": true,
+      "detail": "../urun/rt-10421/index.html"
+    },
+    {
+      "name": "search page: no results shows the help text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cart: header count shows quantity added",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cart: sold-out part cannot be added",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cart: subtotal and shipping fee are correct under the free-shipping threshold",
+      "pass": true,
+      "detail": "769 TL"
+    },
+    {
+      "name": "cart: tells how much more for free shipping",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cart: changing quantity to pass the threshold makes shipping free",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "checkout: short VIN is rejected with a message",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "checkout: valid VIN completes the demo order and mentions the fitment check",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "checkout: cart empties after the order",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cart: empty state shows after reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "upload: sample list gives 2 new, 1 update, 2 errors",
+      "pass": true,
+      "detail": "5 satır okundu: 2 yeni, 1 güncelleme, 2 hatalı satır kaydedilmeyecek."
+    },
+    {
+      "name": "upload: missing category and non-number price are named",
+      "pass": true,
+      "detail": "2RT-70110Arka amortisör1950Yeni ürün | 3RT-70111Debriyaj seti5420Hata: kategori boş | 4RT-70112Kalorifer radyatörüabcHata: bilinmeyen kategori “klima”; fiyat sayı değil | 5RT-20110Yağ filtresi355Güncellenecek: fiyat 340 TL → 355 TL, stok 88 → 90 | 6RT-70113Silecek süpürgesi (2'li)610Yeni ürünUyarı: OEM yok, aramada bulunması zorlaşır"
+    },
+    {
+      "name": "upload: existing stock code shows old → new price",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "upload: missing OEM is a warning, not an error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "upload: save button counts only valid rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "upload: saving stores the valid rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "upload: file with wrong columns is refused with the missing columns named",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "bulk price: preview counts the category and shows rounded new prices",
+      "pass": true,
+      "detail": "5 ürünün fiyatı %10 artacak (5 TL'ye yuvarlanır). Örnek: RT-20110: 340 TL → 375 TL · RT-20118: 410 TL → 450 TL · RT-20125: 380 TL → 420 TL."
+    },
+    {
+      "name": "product page: Product schema with price in TRY and stock",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}
