@@ -1,0 +1,47 @@
+# Halvern Driving School
+
+> Driving lessons and online drivers ed in Brea and North Orange County. Online drivers ed for teens, behind-the-wheel lessons with pickup from home, school or work, adult lessons and DMV road test services in Brea, Fullerton, Anaheim, Placentia, Yorba Linda and Orange, California. Lessons in English or Spanish.
+
+Note: this is a concept demo. Halvern Driving School is fictional; prices, reviews and phone numbers are sample content.
+
+## Key facts
+- Phone: (714) 555-0142
+- Email: hello@halvern.example
+- Hours: Mon–Sat, 8am–7pm
+- Address: 100 Sample Ave (sample address), Brea, CA 92821
+- Languages: English, Spanish
+- Lessons: 2 hours, dual-control cars, pickup included
+- Requirements change. Families should confirm current age, permit and training rules on the California DMV website.
+
+## Pages
+- [Home](https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving/): overview, packages, how it works, FAQ
+- [Behind-the-wheel lessons](https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving/lessons/): Halvern behind-the-wheel lessons are two hours long, start from the student's home, school or work in North Orange County, and run Monday to Saturday. Teen lessons start once the student has a permit.
+- [Online drivers ed](https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving/online-course/): Halvern's online drivers ed is a self-paced course for teens that runs on phone or laptop. It costs $79 (sample price) on its own or comes included in the Permit to Practice and Road Test Ready packages.
+- [Adult lessons](https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving/adults/): Halvern adult lessons are for drivers 18 and over. Packages run from one two-hour refresher to a road test package with our car at the DMV, with pickup anywhere in North Orange County.
+- [Packages and prices](https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving/packages/): teen and adult packages compared
+- [Start today](https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving/start/): online sign-up
+- [Contact](https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving/contact/)
+
+## Packages (sample prices, USD)
+- Online Drivers Ed (teens 15–17): $79. The self-paced online course teens take before the permit test.
+- Permit to Practice (teens 15–17): $449. Online course plus the professional lessons a teen needs before practicing with family.
+- Road Test Ready (teens 15–17): $689. Everything from permit to test day, including a mock test and our car for the DMV.
+- Refresher (adults 18+): $159. One two-hour drive to shake off the rust or get used to freeway driving again.
+- Confidence (adults 18+): $399. Three lessons that take first-time adult drivers from parking lots to freeways.
+- Test Day (adults 18+): $349. Two lessons before your road test, then our car and instructor at the DMV.
+
+## Pickup areas
+- [Brea, CA](https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving/areas/brea/): ZIP 92821, 92823. Our home base. Lessons start on quiet residential streets and work up to the 57 Freeway.
+- [Fullerton, CA](https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving/areas/fullerton/): ZIP 92831, 92832, 92833, 92835. Pickups across Fullerton, from neighborhoods to high schools and the college area. Freeway practice on the 57 and 91.
+- [Anaheim, CA](https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving/areas/anaheim/): ZIP 92801, 92804, 92805, 92806, 92807. From Anaheim Hills to West Anaheim, with practice on busy arterials and the 91 and I-5.
+- [Placentia, CA](https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving/areas/placentia/): ZIP 92870. Short drive from our Brea base, so Placentia students get flexible after-school times.
+- [Yorba Linda, CA](https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving/areas/yorba-linda/): ZIP 92886, 92887. Hills, roundabouts and the 91: the kind of roads Yorba Linda drivers meet every day.
+- [Orange, CA](https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving/areas/orange/): ZIP 92865, 92866, 92867, 92868, 92869. City-center traffic, tight parking and freeway practice on the 22 and 55.
+
+## FAQ
+- What age can my teen start? Teens usually start online drivers ed at 15. Behind-the-wheel lessons start once they have a permit. The California DMV website lists the current age rules.
+- Do you pick up from school? Yes. Lessons can start at home, school or work anywhere in Brea, Fullerton, Anaheim, Placentia, Yorba Linda and Orange.
+- Can lessons be in Spanish? Yes. Choose Spanish when you sign up and we match you with a Spanish-speaking instructor.
+- Can we use your car for the DMV road test? Yes. The Road Test Ready and Test Day packages include a warm-up drive and our car on test day.
+- How do we pay? Pay online through the student shop, in full or in two parts (sample policy).
+- What if we need to reschedule? Reschedule free with 24 hours' notice (sample policy).
