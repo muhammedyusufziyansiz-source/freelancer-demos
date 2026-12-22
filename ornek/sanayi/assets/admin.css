@@ -1,0 +1,38 @@
+.admin { min-height: 100vh; }
+.admin-shell { display: grid; grid-template-columns: 240px 1fr auto; min-height: calc(100vh - 34px); }
+.admin-side { border-right: 1px solid var(--line-soft); padding: 26px 20px; display: grid; gap: 28px; align-content: start; background: var(--bg-2); }
+.admin-side nav { display: grid; gap: 4px; }
+.admin-side nav a, .admin-side nav span { padding: 10px 12px; border-radius: var(--radius); font-size: 14.5px; text-decoration: none; color: var(--faint); }
+.admin-side nav a[aria-current] { background: var(--surface); color: var(--text); }
+.side-note { color: var(--faint); font-size: 12px; }
+.admin-main { padding: 32px 36px; }
+.admin-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 24px; flex-wrap: wrap; }
+.admin-head h1 { font-size: 40px; }
+.admin-head p { color: var(--muted); font-size: 14px; margin-top: 6px; }
+.admin-tools { display: flex; gap: 10px; }
+.admin-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.admin-table th { text-align: left; font: 400 12px var(--mono); color: var(--faint); text-transform: uppercase; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.admin-table td { padding: 14px 12px; border-bottom: 1px solid var(--line-soft); }
+.admin-table tr:hover td { background: var(--surface); }
+.mono { font-family: var(--mono); font-size: 13.5px; }
+.status { font-size: 12px; padding: 4px 8px; border-radius: 3px; background: rgba(110, 200, 140, .14); color: #8fd8a8; }
+.status.off { background: var(--line-soft); color: var(--faint); }
+.admin-edit { width: 360px; border-left: 1px solid var(--line-soft); background: var(--bg-2); padding: 28px 24px; }
+.admin-edit form { display: grid; gap: 16px; }
+.admin-edit h2 { font-size: 26px; }
+.admin-edit h2 span { font: 500 13px var(--mono); color: var(--accent); margin-left: 6px; }
+.admin-edit fieldset { border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px 14px; display: grid; gap: 10px; }
+.admin-edit legend { color: var(--muted); font-size: 13px; padding: 0 6px; }
+.admin-edit label { display: grid; gap: 6px; font-size: 12.5px; color: var(--muted); }
+.admin-edit label.check { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--text); }
+.admin-edit input:not([type="checkbox"]) { font: 400 15px var(--body); color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 12px; width: 100%; }
+.admin-edit input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); }
+.edit-actions { display: flex; gap: 10px; }
+.saved { color: #8fd8a8; font-size: 13.5px; }
+@media (max-width: 900px) {
+  .admin-shell { grid-template-columns: 1fr; }
+  .admin-side { border-right: 0; border-bottom: 1px solid var(--line-soft); }
+  .admin-side nav { grid-auto-flow: column; overflow-x: auto; }
+  .admin-main { padding: 24px 18px; overflow-x: auto; }
+  .admin-edit { width: auto; border-left: 0; border-top: 1px solid var(--line-soft); }
+}
