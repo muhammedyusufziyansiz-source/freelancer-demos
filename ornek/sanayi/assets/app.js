@@ -287,7 +287,8 @@
     var byIso = {};
     mdata.markets.forEach(function (m) { byIso[m.iso] = m; });
     var card = $('.map-card', mapWrap), svgHost = $('.map-svg', mapWrap);
-    var activeIso = null;
+    var activeIso = null, hoverLockUntil = 0;
+    var hoverOk = function () { return performance.now() > hoverLockUntil; };
     var esc = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
     function show(iso) {
       activeIso = iso;
@@ -341,16 +342,16 @@
         routes.appendChild(hd);
         svg.appendChild(routes);
         $$('path.mk, path.home', svg).forEach(function (p) {
-          p.addEventListener('mouseenter', function () { show(p.dataset.iso); });
-          p.addEventListener('click', function () { show(p.dataset.iso); });
+          p.addEventListener('mouseenter', function () { if (hoverOk()) show(p.dataset.iso); });
+          p.addEventListener('click', function () { hoverLockUntil = performance.now() + 1500; show(p.dataset.iso); });
         });
         mapWrap.classList.add('ready');
         show(mdata.home.iso);
       }).catch(function () { mapWrap.hidden = true; });
     }
     $$('.market-list button').forEach(function (b) {
-      b.addEventListener('click', function () { show(b.dataset.iso); mapWrap.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); });
-      b.addEventListener('mouseenter', function () { if (svgHost.firstChild) show(b.dataset.iso); });
+      b.addEventListener('click', function () { hoverLockUntil = performance.now() + 1500; show(b.dataset.iso); mapWrap.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); });
+      b.addEventListener('mouseenter', function () { if (svgHost.firstChild && hoverOk()) show(b.dataset.iso); });
     });
     if ('IntersectionObserver' in window) {
       var mio = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { mio.disconnect(); loadMap(); } }, { rootMargin: '400px 0px' });
