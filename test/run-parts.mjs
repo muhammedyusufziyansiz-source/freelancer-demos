@@ -177,6 +177,31 @@ for (const file of pages) {
   await page.close();
 }
 
+// ---------- 3D ball joint on the home page ----------
+{
+  const errors = [];
+  const page = await open('/parts/index.html', { errors });
+  ok('3D: the ball joint renders on a canvas in place of the drawing', await page.$eval('[data-hero3d]', (e) => e.classList.contains('is-3d') && !!e.querySelector('canvas') && e.querySelector('canvas').width > 100));
+  await page.waitForFunction(() => document.querySelector('[data-hero3d]').dataset.intro === 'done', { timeout: 8000 });
+  ok('3D: the intro ends with the part assembled', await page.evaluate(() => window.__rotil3d.explode === 0 && document.querySelector('[data-hero3d]').dataset.state === 'assembled'));
+  await page.click('[data-hero3d-toggle]');
+  await page.waitForFunction(() => window.__rotil3d.explode > 0.98, { timeout: 4000 });
+  ok('3D: "Parçalarına ayır" spreads the parts, shows the numbered legend and turns into "Birleştir"', await page.evaluate(() => document.querySelector('[data-hero3d-legend]').classList.contains('on') && document.querySelector('[data-hero3d-toggle]').textContent === 'Birleştir' && [...document.querySelectorAll('.hero3d-marker')].filter((m) => +m.style.opacity > 0.9).length === 5));
+  const inside = await page.evaluate(() => { const r = document.querySelector('[data-hero3d]').getBoundingClientRect(); return [...document.querySelectorAll('.hero3d-marker')].every((m) => { const b = m.getBoundingClientRect(); return b.left >= r.left - 2 && b.right <= r.right + 2 && b.top >= r.top - 2 && b.bottom <= r.bottom + 2; }); });
+  ok('3D: every part number stays inside the frame when taken apart', inside);
+  await page.click('[data-hero3d-toggle]');
+  await page.waitForFunction(() => window.__rotil3d.explode < 0.02, { timeout: 4000 });
+  ok('3D: "Birleştir" puts it back together', await page.evaluate(() => !document.querySelector('[data-hero3d-legend]').classList.contains('on')));
+  ok('3D: no console errors', !errors.length, errors.join(' | '));
+  await page.close();
+  const rm = await browser.newPage();
+  await rm.setViewport({ width: 390, height: 844 });
+  await rm.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
+  await rm.goto(base + '/parts/index.html', { waitUntil: 'networkidle0' });
+  ok('3D, reduced motion: shown assembled at once, no spin', await rm.evaluate(() => window.__rotil3d && window.__rotil3d.explode === 0 && document.querySelector('[data-hero3d]').dataset.intro === 'done'));
+  await rm.close();
+}
+
 // ---------- structured data ----------
 {
   const html = readFileSync(join(dist, 'urun/rt-10421/index.html'), 'utf8');

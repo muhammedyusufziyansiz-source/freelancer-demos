@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-22T22:39:18.787Z",
-  "passed": 147,
-  "total": 147,
+  "at": "2026-12-22T22:52:26.433Z",
+  "passed": 154,
+  "total": 154,
   "results": [
     {
       "name": "build: 28 pages plus 404",
@@ -631,7 +631,7 @@
     {
       "name": "search: keyboard selection opens the product",
       "pass": true,
-      "detail": "http://127.0.0.1:45097/parts/urun/rt-20110/index.html"
+      "detail": "http://127.0.0.1:35747/parts/urun/rt-20110/index.html"
     },
     {
       "name": "search page: \"balata\" lists all brake pads",
@@ -732,6 +732,41 @@
       "name": "bulk price: preview counts the category and shows rounded new prices",
       "pass": true,
       "detail": "5 ürünün fiyatı %10 artacak (5 TL'ye yuvarlanır). Örnek: RT-20110: 340 TL → 375 TL · RT-20118: 410 TL → 450 TL · RT-20125: 380 TL → 420 TL."
+    },
+    {
+      "name": "3D: the ball joint renders on a canvas in place of the drawing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3D: the intro ends with the part assembled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3D: \"Parçalarına ayır\" spreads the parts, shows the numbered legend and turns into \"Birleştir\"",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3D: every part number stays inside the frame when taken apart",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3D: \"Birleştir\" puts it back together",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3D: no console errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3D, reduced motion: shown assembled at once, no spin",
+      "pass": true,
+      "detail": ""
     },
     {
       "name": "product page: Product schema with price in TRY and stock",

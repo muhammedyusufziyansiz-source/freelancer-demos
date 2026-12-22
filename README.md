@@ -61,7 +61,7 @@ node run-mortgage.mjs   # 95/95  (last-run-mortgage.json)
 node run-rentals.mjs    # 221/221 (last-run-rentals.json)
 node run-retouch.mjs    # 135/135 (last-run-retouch.json)
 node run-driving.mjs    # 214/214 (last-run-driving.json)
-node run-parts.mjs      # 147/147 (last-run-parts.json)
+node run-parts.mjs      # 154/154 (last-run-parts.json)
 ```
 
 ## Publishing

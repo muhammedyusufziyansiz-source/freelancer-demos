@@ -28,7 +28,7 @@ const ico = {
 };
 const icon = (n) => `<svg class="ico" viewBox="0 0 32 32" aria-hidden="true">${ico[n]}</svg>`;
 
-function page({ title, desc, root, body, path, scripts = ['shop.js'], bodyClass = '' }) {
+function page({ title, desc, root, body, path, scripts = ['shop.js'], modules = [], bodyClass = '' }) {
   return `<!doctype html>
 <html lang="tr">
 <head>
@@ -107,6 +107,7 @@ ${body}
 <a class="wa" href="https://wa.me/${brand.whatsapp}?text=${encodeURIComponent('Merhaba, parça sormak istiyorum.')}" aria-label="WhatsApp ile parça sor">WhatsApp ile sor</a>
 <script type="application/json" id="catalog">${JSON.stringify({ products: data.products.map(({ sku, cat, name, brand: b, oem, price, stock, fits }) => ({ sku, cat, name, brand: b, oem, price, stock, fits })), vehicles: data.vehicles, categories: data.categories.map(({ slug, name }) => ({ slug, name })), shop: { freeShipping: brand.freeShipping, shippingFee: brand.shippingFee, cutoff: brand.cutoff }, upload: data.upload }).replace(/</g, '\\u003c')}</script>
 ${scripts.map((s) => `<script src="${root}assets/${s}" defer></script>`).join('\n')}
+${modules.map((s) => `<script type="module" src="${root}assets/${s}"></script>`).join('\n')}
 </body>
 </html>`;
 }
@@ -145,9 +146,12 @@ function home() {
         <a class="btn-line" href="https://wa.me/${brand.whatsapp}?text=${encodeURIComponent('Merhaba, şasi numaramla parça sormak istiyorum.')}">Şasi no ile sor</a>
       </div>
     </div>
-    <figure class="hero-fig" aria-hidden="true">
-      ${drawing('disc', 'hero-svg')}
-      <figcaption class="mono">ŞEKİL 1 · ÖN FREN DİSKİ · Ø258 × 22 mm</figcaption>
+    <figure class="hero-fig">
+      <div class="hero3d" data-hero3d>${drawing('balljoint', 'hero-svg')}</div>
+      <ol class="hero3d-legend mono" data-hero3d-legend>
+        <li><span>1</span>Gövde ve flanş</li><li><span>2</span>Küresel mafsal</li><li><span>3</span>Toz körüğü</li><li><span>4</span>Konik pim</li><li><span>5</span>Pul ve somun</li>
+      </ol>
+      <figcaption class="mono"><span>ŞEKİL 1 · ROTİL · RT-30224 · <a href="urun/rt-30224/index.html">ürüne git</a></span><button type="button" class="hero3d-btn" data-hero3d-toggle aria-pressed="false" hidden>Parçalarına ayır</button></figcaption>
     </figure>
   </div>
 </section>
@@ -169,7 +173,7 @@ function home() {
   <div class="block-head"><h2 id="faq-h">Sık sorulanlar</h2></div>
   ${data.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}
 </section>`;
-  return page({ title: `${brand.name} | Oto yedek parça, aynı gün kargo`, desc: brand.tagline, root, body, path: '' });
+  return page({ title: `${brand.name} | Oto yedek parça, aynı gün kargo`, desc: brand.tagline, root, body, path: '', modules: ['hero3d.js'] });
 }
 
 function category(c) {
@@ -335,4 +339,11 @@ await write('404.html', notFound());
 await mkdir(join(out, 'assets'), { recursive: true });
 for (const f of ['styles.css', 'shop.js', 'panel.js', 'favicon.svg']) await cp(join(here, 'src', f), join(out, 'assets', f));
 await cp(join(here, 'src/fonts'), join(out, 'assets/fonts'), { recursive: true });
+// The 3D ball joint on the home page is bundled with three.js. Install once: npm i three@0.170.0 esbuild@0.24.0
+// in a folder outside the repo and point PARTS_DEPS at its node_modules.
+{
+  const deps = process.env.PARTS_DEPS || '/tmp/p3d/node_modules';
+  const { build: esbuild } = await import(join(deps, 'esbuild/lib/main.js'));
+  await esbuild({ entryPoints: [join(here, 'src/hero3d.js')], bundle: true, minify: true, format: 'esm', target: 'es2020', outfile: join(out, 'assets/hero3d.js'), nodePaths: [deps], legalComments: 'eof', logLevel: 'warning' });
+}
 console.log(`Built ${data.categories.length + data.products.length + 5} pages into dist/`);

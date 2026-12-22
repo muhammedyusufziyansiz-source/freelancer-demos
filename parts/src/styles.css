@@ -304,3 +304,21 @@ p { margin: 0 0 .8em; }
   main { padding-bottom: 72px; }
   .garage .btn-link { margin-right: 14px; }
 }
+
+/* 3D ball joint in the hero */
+.hero3d { position: relative; aspect-ratio: 5 / 4; }
+.hero3d .hero-svg { position: absolute; inset: 0; height: 100%; }
+.hero3d.is-3d .hero-svg { display: none; }
+.hero3d-canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; }
+.hero3d-canvas:active { cursor: grabbing; }
+.hero-fig figcaption { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.hero-fig figcaption a { color: var(--green); }
+.hero3d-btn { font: 600 .74rem var(--mono); letter-spacing: .04em; text-transform: uppercase; background: var(--ink); color: #fff; border: 0; padding: 7px 10px; cursor: pointer; }
+.hero3d-btn[aria-pressed="true"] { background: var(--signal); color: var(--ink); }
+.hero3d-btn:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
+.hero3d-legend { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 6px 0 0; padding: 0; font-size: .72rem; color: var(--ink); }
+.hero3d-legend span { display: inline-grid; place-items: center; width: 16px; height: 16px; margin-right: 5px; background: var(--ink); color: #fff; font-size: .62rem; }
+.hero3d-marker { position: absolute; left: -11px; top: -11px; width: 22px; height: 22px; display: grid; place-items: center; background: var(--signal); color: var(--ink); font: 600 .72rem var(--mono); pointer-events: none; opacity: 0; transition: opacity .2s; }
+.hero3d-legend { visibility: hidden; opacity: 0; transition: opacity .25s; }
+.hero3d-legend.on { visibility: visible; opacity: 1; }
+.hero3d:not(.is-3d) ~ .hero3d-legend { display: none; }
