@@ -1,0 +1,721 @@
+{
+  "brand": {
+    "name": "Halvern Driving School",
+    "short": "Halvern",
+    "tagline": "Driving lessons and online drivers ed in Brea and North Orange County",
+    "phone": "(714) 555-0142",
+    "phoneHref": "+17145550142",
+    "email": "hello@halvern.example",
+    "hours": "Mon–Sat, 8am–7pm",
+    "hoursSchema": "Mo-Sa 08:00-19:00",
+    "region": "North Orange County",
+    "address": {
+      "street": "100 Sample Ave (sample address)",
+      "city": "Brea",
+      "region": "CA",
+      "zip": "92821",
+      "country": "US"
+    },
+    "priceRange": "$$"
+  },
+  "site": {
+    "baseUrl": "https://muhammedyusufziyansiz-source.github.io/freelancer-demos/driving",
+    "lang": "en-US",
+    "demoNotice": "Concept demo. Halvern Driving School is a fictional business; names, prices, reviews and phone numbers are sample content.",
+    "dmvNote": "Requirements change. Families should confirm current age, permit and training rules on the California DMV website."
+  },
+  "integrations": {
+    "_note": "The client's existing systems. Put each URL here and the site links to it; while a URL is empty the page names the system instead of showing a dead link.",
+    "studentLogin": {
+      "label": "Student login",
+      "url": "",
+      "where": "existing student portal"
+    },
+    "shop": {
+      "label": "Online shop",
+      "url": "",
+      "where": "existing online shop"
+    },
+    "registration": {
+      "label": "Registration system",
+      "where": "existing registration system (the form below posts to its endpoint)"
+    }
+  },
+  "analytics": {
+    "_note": "Put GA4 (G-XXXXXXX), GTM (GTM-XXXXXX) and Meta Pixel IDs here. The demo loads no third-party script: analytics.js only pushes events to window.dataLayer. With a GTM ID set, the GTM container (loaded after consent) maps these events to GA4 and the Meta Pixel.",
+    "ga4Id": "",
+    "gtmId": "",
+    "metaPixelId": "",
+    "events": [
+      "call_click",
+      "start_click",
+      "form_submit"
+    ]
+  },
+  "nav": [
+    {
+      "label": "Lessons",
+      "href": "lessons/index.html"
+    },
+    {
+      "label": "Online course",
+      "href": "online-course/index.html"
+    },
+    {
+      "label": "Adults",
+      "href": "adults/index.html"
+    },
+    {
+      "label": "Packages",
+      "href": "packages/index.html"
+    },
+    {
+      "label": "Contact",
+      "href": "contact/index.html"
+    }
+  ],
+  "i18n": {
+    "_note": "English and Spanish for the home page's key content. lang.js swaps these strings; other pages are English in this demo.",
+    "en": {
+      "lang.label": "Language",
+      "lang.note": "",
+      "hero.eyebrow": "Brea · Fullerton · Anaheim · Placentia · Yorba Linda · Orange",
+      "hero.title": "Calm, patient driving lessons for North Orange County teens and adults.",
+      "hero.lede": "Online drivers ed, behind-the-wheel lessons with free pickup from home or school, and DMV test-day support. Sign up in about three minutes.",
+      "cta.start": "Start today",
+      "cta.call": "Call now",
+      "trust.1": "Pickup from home, school or work",
+      "trust.2": "Dual-control cars",
+      "trust.3": "Lessons in English or Spanish",
+      "trust.4": "Notes for parents after every lesson",
+      "how.title": "From permit to license",
+      "how.1.title": "Get your permit",
+      "how.1.text": "Work through online drivers ed at your own pace, then book the permit test with the DMV.",
+      "how.2.title": "Drive with an instructor",
+      "how.2.text": "Lessons start once you have your permit. We pick you up and plan each drive around what comes next.",
+      "how.3.title": "Pass your road test",
+      "how.3.text": "Practice the kind of roads the test uses and take the test in our car.",
+      "packages.title": "Pick a package",
+      "packages.intro": "Sample prices for this demo. Every package can be paid in two parts.",
+      "toggle.teen": "Teens 15–17",
+      "toggle.adult": "Adults 18+",
+      "reviews.title": "What families say",
+      "faq.title": "Questions parents ask",
+      "final.text": "Ready when you are. Most students have their first lesson within a week.",
+      "road.1.tab": "Step 1",
+      "road.1.name": "Permit",
+      "road.2.tab": "Step 2",
+      "road.2.name": "Lessons",
+      "road.3.tab": "Step 3",
+      "road.3.name": "Road test",
+      "road.4.tab": "Destination",
+      "road.4.name": "Licensed",
+      "road.pause": "Pause the road animation"
+    },
+    "es": {
+      "lang.label": "Idioma",
+      "lang.note": "En esta demostración, el español cubre el contenido principal de la página de inicio.",
+      "hero.eyebrow": "Brea · Fullerton · Anaheim · Placentia · Yorba Linda · Orange",
+      "hero.title": "Clases de manejo tranquilas y pacientes para adolescentes y adultos del norte del Condado de Orange.",
+      "hero.lede": "Curso de manejo en línea, clases prácticas con recogida gratis en casa o en la escuela, y apoyo el día del examen del DMV. Inscríbase en unos tres minutos.",
+      "cta.start": "Empezar hoy",
+      "cta.call": "Llamar ahora",
+      "trust.1": "Lo recogemos en casa, la escuela o el trabajo",
+      "trust.2": "Autos con doble control",
+      "trust.3": "Clases en inglés o en español",
+      "trust.4": "Notas para los padres después de cada clase",
+      "how.title": "Del permiso a la licencia",
+      "how.1.title": "Obtenga su permiso",
+      "how.1.text": "Haga el curso de manejo en línea a su ritmo y luego reserve el examen del permiso con el DMV.",
+      "how.2.title": "Maneje con un instructor",
+      "how.2.text": "Las clases empiezan cuando tiene el permiso. Lo recogemos y planeamos cada clase según lo que sigue.",
+      "how.3.title": "Apruebe el examen de manejo",
+      "how.3.text": "Practique en calles como las del examen y haga el examen en nuestro auto.",
+      "packages.title": "Elija un paquete",
+      "packages.intro": "Precios de muestra para esta demostración. Todos los paquetes se pueden pagar en dos partes.",
+      "toggle.teen": "Adolescentes de 15 a 17",
+      "toggle.adult": "Adultos de 18 en adelante",
+      "reviews.title": "Lo que dicen las familias",
+      "faq.title": "Preguntas de los padres",
+      "final.text": "Cuando usted quiera. La mayoría tiene su primera clase en menos de una semana.",
+      "road.1.tab": "Paso 1",
+      "road.1.name": "Permiso",
+      "road.2.tab": "Paso 2",
+      "road.2.name": "Clases",
+      "road.3.tab": "Paso 3",
+      "road.3.name": "Examen",
+      "road.4.tab": "Destino",
+      "road.4.name": "Licencia",
+      "road.pause": "Pausar la animación de la carretera"
+    }
+  },
+  "packageRows": [
+    {
+      "key": "course",
+      "label": "Online drivers ed course"
+    },
+    {
+      "key": "btw",
+      "label": "Behind-the-wheel time"
+    },
+    {
+      "key": "pickup",
+      "label": "Pickup from home, school or work"
+    },
+    {
+      "key": "notes",
+      "label": "Written notes after each lesson"
+    },
+    {
+      "key": "mock",
+      "label": "Mock road test"
+    },
+    {
+      "key": "testCar",
+      "label": "Our car on DMV test day"
+    },
+    {
+      "key": "language",
+      "label": "Lessons in English or Spanish"
+    }
+  ],
+  "packages": {
+    "teen": [
+      {
+        "id": "teen-course",
+        "name": "Online Drivers Ed",
+        "price": 79,
+        "summary": "The self-paced online course teens take before the permit test.",
+        "points": [
+          "Online course on phone or laptop",
+          "Completion certificate",
+          "Email help from an instructor"
+        ],
+        "hasLessons": false,
+        "features": {
+          "course": true,
+          "btw": false,
+          "pickup": false,
+          "notes": false,
+          "mock": false,
+          "testCar": false,
+          "language": "Course in English"
+        }
+      },
+      {
+        "id": "teen-starter",
+        "name": "Permit to Practice",
+        "price": 449,
+        "badge": "Most chosen",
+        "summary": "Online course plus the professional lessons a teen needs before practicing with family.",
+        "points": [
+          "Online drivers ed course",
+          "6 hours behind the wheel (3 × 2 h, sample)",
+          "Pickup and written notes after each lesson"
+        ],
+        "hasLessons": true,
+        "features": {
+          "course": true,
+          "btw": "6 h (3 × 2 h)",
+          "pickup": true,
+          "notes": true,
+          "mock": false,
+          "testCar": false,
+          "language": true
+        }
+      },
+      {
+        "id": "teen-complete",
+        "name": "Road Test Ready",
+        "price": 689,
+        "summary": "Everything from permit to test day, including a mock test and our car for the DMV.",
+        "points": [
+          "Online drivers ed course",
+          "10 hours behind the wheel (sample)",
+          "Mock road test and our car on test day"
+        ],
+        "hasLessons": true,
+        "features": {
+          "course": true,
+          "btw": "10 h (5 × 2 h)",
+          "pickup": true,
+          "notes": true,
+          "mock": true,
+          "testCar": true,
+          "language": true
+        }
+      }
+    ],
+    "adult": [
+      {
+        "id": "adult-refresher",
+        "name": "Refresher",
+        "price": 159,
+        "summary": "One two-hour drive to shake off the rust or get used to freeway driving again.",
+        "points": [
+          "2 hours behind the wheel",
+          "Pickup from home or work",
+          "Focus on what you choose"
+        ],
+        "hasLessons": true,
+        "features": {
+          "course": false,
+          "btw": "2 h",
+          "pickup": true,
+          "notes": true,
+          "mock": false,
+          "testCar": false,
+          "language": true
+        }
+      },
+      {
+        "id": "adult-confidence",
+        "name": "Confidence",
+        "price": 399,
+        "badge": "Most chosen",
+        "summary": "Three lessons that take first-time adult drivers from parking lots to freeways.",
+        "points": [
+          "6 hours behind the wheel (3 × 2 h)",
+          "Pickup from home or work",
+          "Freeway and night-driving practice"
+        ],
+        "hasLessons": true,
+        "features": {
+          "course": false,
+          "btw": "6 h (3 × 2 h)",
+          "pickup": true,
+          "notes": true,
+          "mock": true,
+          "testCar": false,
+          "language": true
+        }
+      },
+      {
+        "id": "adult-testday",
+        "name": "Test Day",
+        "price": 349,
+        "summary": "Two lessons before your road test, then our car and instructor at the DMV.",
+        "points": [
+          "4 hours behind the wheel (2 × 2 h)",
+          "Mock road test",
+          "Our car on DMV test day"
+        ],
+        "hasLessons": true,
+        "features": {
+          "course": false,
+          "btw": "4 h (2 × 2 h)",
+          "pickup": true,
+          "notes": true,
+          "mock": true,
+          "testCar": true,
+          "language": true
+        }
+      }
+    ]
+  },
+  "services": [
+    {
+      "slug": "online-course",
+      "name": "Online drivers ed",
+      "short": "Self-paced course for teens, on phone or laptop. Start tonight."
+    },
+    {
+      "slug": "lessons",
+      "name": "Behind-the-wheel lessons",
+      "short": "Two-hour lessons with pickup from home, school or work."
+    },
+    {
+      "slug": "adults",
+      "name": "Adult lessons",
+      "short": "First-time drivers, refreshers and freeway confidence."
+    },
+    {
+      "slug": "packages",
+      "name": "DMV test services",
+      "short": "Mock test, warm-up drive and our car on test day.",
+      "anchor": "#compare"
+    }
+  ],
+  "landing": {
+    "lessons": {
+      "seoTitle": "Behind-the-wheel driving lessons in Brea and North Orange County",
+      "description": "Two-hour behind-the-wheel driving lessons for teens and adults with pickup from home, school or work in Brea, Fullerton, Anaheim, Placentia, Yorba Linda and Orange.",
+      "eyebrow": "Behind-the-wheel lessons",
+      "h1": "Driving lessons that pick you up and build real confidence.",
+      "lede": "Two-hour lessons in a dual-control car, starting from your home, school or work. Each drive follows a plan and ends with written notes for the student and parents.",
+      "answer": "Halvern behind-the-wheel lessons are two hours long, start from the student's home, school or work in North Orange County, and run Monday to Saturday. Teen lessons start once the student has a permit.",
+      "facts": [
+        [
+          "Lesson length",
+          "2 hours"
+        ],
+        [
+          "Pickup",
+          "Home, school or work"
+        ],
+        [
+          "Days",
+          "Mon–Sat, 8am–7pm"
+        ],
+        [
+          "Languages",
+          "English or Spanish"
+        ],
+        [
+          "From",
+          "$159 (sample)"
+        ]
+      ],
+      "points": [
+        {
+          "title": "A plan for every lesson",
+          "text": "The first lesson starts in quiet streets. Later lessons add lane changes, left turns, freeways and parking, in the order the student is ready for."
+        },
+        {
+          "title": "Notes after every drive",
+          "text": "Students and parents get a short written summary: what went well, what to practice before the next lesson."
+        },
+        {
+          "title": "Dual-control cars",
+          "text": "Every car has an instructor brake, so new drivers can focus on learning instead of worrying."
+        }
+      ],
+      "audience": "teen",
+      "faq": [
+        {
+          "q": "When can my teen start behind-the-wheel lessons?",
+          "a": "Once they have an instruction permit. Most teens start the online course first, pass the permit test, then book their first lesson."
+        },
+        {
+          "q": "Can lessons start at school?",
+          "a": "Yes. Choose school as the pickup place when you sign up and add the pickup time; we drop the student back home or at school."
+        },
+        {
+          "q": "What happens if we need to reschedule?",
+          "a": "Reschedule free with 24 hours' notice (sample policy)."
+        }
+      ],
+      "startPackage": "teen-starter"
+    },
+    "online-course": {
+      "seoTitle": "Online drivers ed course for California teens",
+      "description": "Self-paced online drivers education for teens in Brea and North Orange County. Study on phone or laptop, get your completion certificate, then book behind-the-wheel lessons.",
+      "eyebrow": "Online drivers ed",
+      "h1": "Online drivers ed your teen can start tonight.",
+      "lede": "A self-paced course on phone or laptop, in short sections with quizzes. When it's done, students get a completion certificate and can move on to the permit test and lessons.",
+      "answer": "Halvern's online drivers ed is a self-paced course for teens that runs on phone or laptop. It costs $79 (sample price) on its own or comes included in the Permit to Practice and Road Test Ready packages.",
+      "facts": [
+        [
+          "Format",
+          "Online, self-paced"
+        ],
+        [
+          "Devices",
+          "Phone, tablet or laptop"
+        ],
+        [
+          "Help",
+          "Email an instructor"
+        ],
+        [
+          "Certificate",
+          "On completion"
+        ],
+        [
+          "Price",
+          "$79 (sample)"
+        ]
+      ],
+      "points": [
+        {
+          "title": "Short sections, saved progress",
+          "text": "Study for ten minutes or two hours. Progress saves automatically, so students can stop and pick up later."
+        },
+        {
+          "title": "Practice quizzes",
+          "text": "Each section ends with a quiz in the style of the permit test, so students know what to review."
+        },
+        {
+          "title": "Ready for lessons",
+          "text": "Bundle the course with lessons and the first drive can be booked as soon as the permit is in hand."
+        }
+      ],
+      "audience": "teen",
+      "faq": [
+        {
+          "q": "How long does the course take?",
+          "a": "It's self-paced. The course covers the classroom hours required by the California DMV; most teens finish over a few weeks."
+        },
+        {
+          "q": "Can parents see progress?",
+          "a": "Yes. Parents get a weekly progress email (sample feature)."
+        },
+        {
+          "q": "Is the course in Spanish?",
+          "a": "The course itself is in English in this demo. Lessons and support are available in English or Spanish."
+        }
+      ],
+      "startPackage": "teen-course"
+    },
+    "adults": {
+      "seoTitle": "Adult driving lessons in Brea and North Orange County",
+      "description": "Driving lessons for adults 18 and over: first-time drivers, refreshers, freeway confidence and DMV road test preparation, with pickup from home or work.",
+      "eyebrow": "Adult lessons",
+      "h1": "Adult driving lessons, at your pace and without judgment.",
+      "lede": "Learning later, new to California roads, or nervous about freeways? Lessons start where you are, with pickup from home or work and an instructor who speaks English or Spanish.",
+      "answer": "Halvern adult lessons are for drivers 18 and over. Packages run from one two-hour refresher to a road test package with our car at the DMV, with pickup anywhere in North Orange County.",
+      "facts": [
+        [
+          "Who",
+          "Adults 18+"
+        ],
+        [
+          "Lesson length",
+          "2 hours"
+        ],
+        [
+          "Pickup",
+          "Home or work"
+        ],
+        [
+          "Languages",
+          "English or Spanish"
+        ],
+        [
+          "From",
+          "$159 (sample)"
+        ]
+      ],
+      "points": [
+        {
+          "title": "First-time adult drivers",
+          "text": "Start in a quiet lot and build up to city streets and freeways over three lessons."
+        },
+        {
+          "title": "New to the US",
+          "text": "Learn local road rules and signs, then prepare for the California road test."
+        },
+        {
+          "title": "Freeway confidence",
+          "text": "Merging, lane changes and exits on the 57 and 91, at the pace that feels right."
+        }
+      ],
+      "audience": "adult",
+      "faq": [
+        {
+          "q": "Do adults need drivers ed?",
+          "a": "Adults don't take the teen drivers ed course. Check the California DMV website for the permit and test steps that apply to you."
+        },
+        {
+          "q": "Can I take the road test in your car?",
+          "a": "Yes, with the Test Day package. The instructor meets you, warms you up and drives you to the DMV."
+        },
+        {
+          "q": "Can I pay in parts?",
+          "a": "Yes. Every package can be paid in two parts (sample policy)."
+        }
+      ],
+      "startPackage": "adult-confidence"
+    }
+  },
+  "areas": [
+    {
+      "slug": "brea",
+      "name": "Brea",
+      "zips": [
+        "92821",
+        "92823"
+      ],
+      "home": true,
+      "note": "Our home base. Lessons start on quiet residential streets and work up to the 57 Freeway.",
+      "nearby": [
+        "fullerton",
+        "placentia",
+        "yorba-linda"
+      ]
+    },
+    {
+      "slug": "fullerton",
+      "name": "Fullerton",
+      "zips": [
+        "92831",
+        "92832",
+        "92833",
+        "92835"
+      ],
+      "note": "Pickups across Fullerton, from neighborhoods to high schools and the college area. Freeway practice on the 57 and 91.",
+      "nearby": [
+        "brea",
+        "anaheim",
+        "placentia"
+      ]
+    },
+    {
+      "slug": "anaheim",
+      "name": "Anaheim",
+      "zips": [
+        "92801",
+        "92804",
+        "92805",
+        "92806",
+        "92807"
+      ],
+      "note": "From Anaheim Hills to West Anaheim, with practice on busy arterials and the 91 and I-5.",
+      "nearby": [
+        "fullerton",
+        "orange",
+        "placentia"
+      ]
+    },
+    {
+      "slug": "placentia",
+      "name": "Placentia",
+      "zips": [
+        "92870"
+      ],
+      "note": "Short drive from our Brea base, so Placentia students get flexible after-school times.",
+      "nearby": [
+        "brea",
+        "fullerton",
+        "yorba-linda"
+      ]
+    },
+    {
+      "slug": "yorba-linda",
+      "name": "Yorba Linda",
+      "zips": [
+        "92886",
+        "92887"
+      ],
+      "note": "Hills, roundabouts and the 91: the kind of roads Yorba Linda drivers meet every day.",
+      "nearby": [
+        "brea",
+        "placentia",
+        "anaheim"
+      ]
+    },
+    {
+      "slug": "orange",
+      "name": "Orange",
+      "zips": [
+        "92865",
+        "92866",
+        "92867",
+        "92868",
+        "92869"
+      ],
+      "note": "City-center traffic, tight parking and freeway practice on the 22 and 55.",
+      "nearby": [
+        "anaheim",
+        "placentia",
+        "yorba-linda"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "text": "Our son was nervous before his first lesson. The instructor picked him up at school, and the notes after each drive told us exactly what to practice on weekends.",
+      "who": "Parent, Fullerton"
+    },
+    {
+      "text": "I learned to drive at 34. Lessons in Spanish made all the difference, and I passed my road test in their car.",
+      "who": "Adult student, Anaheim"
+    },
+    {
+      "text": "Signing up took a few minutes and we had a lesson booked for the same week.",
+      "who": "Parent, Brea"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What age can my teen start?",
+      "a": "Teens usually start online drivers ed at 15. Behind-the-wheel lessons start once they have a permit. The California DMV website lists the current age rules."
+    },
+    {
+      "q": "Do you pick up from school?",
+      "a": "Yes. Lessons can start at home, school or work anywhere in Brea, Fullerton, Anaheim, Placentia, Yorba Linda and Orange."
+    },
+    {
+      "q": "Can lessons be in Spanish?",
+      "a": "Yes. Choose Spanish when you sign up and we match you with a Spanish-speaking instructor."
+    },
+    {
+      "q": "Can we use your car for the DMV road test?",
+      "a": "Yes. The Road Test Ready and Test Day packages include a warm-up drive and our car on test day."
+    },
+    {
+      "q": "How do we pay?",
+      "a": "Pay online through the student shop, in full or in two parts (sample policy)."
+    },
+    {
+      "q": "What if we need to reschedule?",
+      "a": "Reschedule free with 24 hours' notice (sample policy)."
+    }
+  ],
+  "startForm": {
+    "endpoint": "",
+    "successSign": {
+      "tab": "Next exit",
+      "name": "First lesson"
+    },
+    "steps": [
+      "Package",
+      "Student",
+      "Contact",
+      "Lessons",
+      "Review"
+    ],
+    "permitOptions": [
+      {
+        "value": "none",
+        "label": "No permit yet"
+      },
+      {
+        "value": "permit",
+        "label": "Has an instruction permit"
+      },
+      {
+        "value": "license",
+        "label": "Has a license (refresher)"
+      }
+    ],
+    "relationships": [
+      "Parent",
+      "Guardian",
+      "Other family member"
+    ],
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "times": [
+      "Morning (8–12)",
+      "Afternoon (12–4)",
+      "After school (3–7)"
+    ],
+    "pickupPlaces": [
+      "Home",
+      "School",
+      "Work"
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "Either"
+    ]
+  },
+  "contact": {
+    "endpoint": "",
+    "topics": [
+      "Choosing a package",
+      "Booking or rescheduling",
+      "Online course help",
+      "DMV test day",
+      "Something else"
+    ]
+  }
+}
