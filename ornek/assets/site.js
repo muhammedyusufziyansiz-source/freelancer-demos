@@ -30,7 +30,7 @@
       const dec = el.dataset.count.includes('.');
       const t0 = performance.now();
       const step = (t) => {
-        const p = Math.min(1, (t - t0) / 1200);
+        const p = Math.min(1, Math.max(0, (t - t0) / 1200)); // rAF time can be a little earlier than t0
         const e = 1 - Math.pow(1 - p, 3);
         el.textContent = fmt(to * e, dec);
         if (p < 1) requestAnimationFrame(step); else el.textContent = fmt(to, dec);
