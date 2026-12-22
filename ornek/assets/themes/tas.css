@@ -1,0 +1,60 @@
+/* Taş Cafe — espresso dark, caramel light, Fraunces serif. */
+.d-tas body{background:radial-gradient(1200px 600px at 85% -10%,#3a2618 0%,transparent 60%),var(--bg)}
+.d-tas h1,.d-tas h2{font-weight:340;letter-spacing:-.03em}
+.d-tas .top{background:color-mix(in srgb,var(--bg) 78%,transparent)}
+.d-tas .btn.ghost:hover{background:var(--ink);color:var(--bg)}
+
+.d-tas .hero{padding:clamp(40px,6vw,80px) 0 clamp(56px,7vw,96px)}
+.d-tas .hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:center}
+.d-tas .hero h1{font-size:clamp(3.4rem,8.6vw,7.6rem);line-height:.95;margin-bottom:.35em}
+.d-tas .hero h1 .line:last-child>span{color:var(--accent)}
+.d-tas .lead{font-size:clamp(1.08rem,1.6vw,1.25rem);color:var(--muted);max-width:44ch}
+.d-tas .hero .open{margin-bottom:4px}
+.d-tas .hero-media{position:relative}
+.d-tas .arch{border-radius:999px 999px 26px 26px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px #000c}
+.d-tas .arch img,.d-tas .brew-media img,.d-tas .ph img{width:100%;height:100%;object-fit:cover}
+.d-tas .stamp{position:absolute;left:-26px;bottom:42px;width:116px;height:116px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;text-align:center;font-family:var(--display);font-weight:600;line-height:1;letter-spacing:.08em;font-size:1.05rem;margin:0;box-shadow:0 14px 40px -10px #000a;animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-6deg)}}
+.rm .d-tas .stamp,.d-tas.rm .stamp{animation:none}
+
+.d-tas .marquee{border-block:1px solid var(--line);padding:22px 0;font-family:var(--display);font-size:clamp(2rem,5vw,3.8rem);font-weight:300}
+.d-tas .marquee span{padding:0 .5em;color:transparent;-webkit-text-stroke:1px color-mix(in srgb,var(--ink) 70%,transparent)}
+.d-tas .marquee span:nth-child(3n+1){color:var(--accent);-webkit-text-stroke:0}
+.d-tas .marquee span::after{content:"✦";font-size:.35em;vertical-align:middle;margin-left:1em;color:var(--accent);-webkit-text-stroke:0}
+
+.d-tas .brew-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.d-tas .brew-media{border-radius:28px;overflow:hidden;aspect-ratio:4/5}
+.d-tas .brew-text p:not(.kicker){color:var(--muted);font-size:1.1rem;max-width:46ch}
+.d-tas .origins{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.d-tas .origins li{border:1px solid var(--line);background:var(--surface);padding:.5em 1.05em;border-radius:999px;font-size:.95rem}
+.d-tas .origins li::before{content:"●";color:var(--accent);font-size:.6em;margin-right:.6em;vertical-align:middle}
+
+.d-tas .list-block{background:var(--surface);border-radius:40px 40px 0 0}
+.d-tas .cats{background:var(--surface)}
+.d-tas .search input{background:var(--bg)}
+.d-tas .group h3{color:var(--accent);font-weight:400;font-size:1.7rem}
+.d-tas .item-name{font-weight:500;font-size:1.05rem}
+
+.d-tas .gallery{padding-top:0;background:linear-gradient(var(--surface) 0 30%,var(--bg) 30%)}
+.d-tas .gallery-in{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:clamp(14px,2.4vw,28px);align-items:start}
+.d-tas .gallery figure{margin:0}
+.d-tas .gallery figure:nth-child(2){margin-top:clamp(40px,8vw,110px)}
+.d-tas .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5}
+.d-tas .gallery figcaption{font-family:var(--display);font-size:1.4rem;font-weight:300;margin-top:12px;color:var(--accent)}
+
+.d-tas .contact{background:var(--raise)}
+.d-tas .form-block{background:var(--surface)}
+.d-tas .chip input:checked+span,.d-tas .cat[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.d-tas .foot{background:var(--bg)}
+
+@media (max-width:760px){
+  .d-tas .hero-in,.d-tas .brew-in{grid-template-columns:1fr}
+  .d-tas .hero-media{order:-1;max-width:420px;width:86%;margin-inline:auto}
+  .d-tas .arch{aspect-ratio:1/1}
+  .d-tas .stamp{width:88px;height:88px;font-size:.85rem;left:-12px;bottom:16px}
+  .d-tas .gallery-in{grid-template-columns:1fr 1fr}
+  .d-tas .gallery figure:nth-child(2){margin-top:48px}
+  .d-tas .gallery figure:nth-child(3){grid-column:1/-1}
+  .d-tas .gallery figure:nth-child(3) .ph{aspect-ratio:16/10}
+  .d-tas .list-block{border-radius:28px 28px 0 0}
+}

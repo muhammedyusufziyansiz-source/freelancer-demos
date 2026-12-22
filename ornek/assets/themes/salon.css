@@ -1,0 +1,61 @@
+/* Salon Cevdet Eroğlu — cream, burgundy and sign-red, Bodoni Moda, quilted pattern from the salon's own price board. */
+.d-salon h1,.d-salon h2{font-weight:500;letter-spacing:-.02em}
+.d-salon .brand{font-weight:600}
+.d-salon .kicker,.d-salon .eyebrow{letter-spacing:.24em}
+
+.d-salon .hero{position:relative;min-height:min(88vh,820px);display:grid;align-items:end;color:#fff;overflow:hidden;isolation:isolate}
+.d-salon .hero-bg{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.d-salon .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:70% 40%}
+.d-salon .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#3a0f1b33 0%,#3a0f1b88 45%,#2a0912f2 100%)}
+.js:not(.rm) .d-salon .hero-bg img{animation:kenburns 18s ease-out both}
+@keyframes kenburns{from{scale:1.12}to{scale:1}}
+.d-salon .hero-in{padding:120px 0 clamp(48px,7vw,88px)}
+.d-salon .hero .eyebrow{color:#ffd6d9}
+.d-salon .hero h1{font-size:clamp(3.2rem,9vw,8.2rem);line-height:.92;margin-bottom:.3em}
+.d-salon .hero h1 .line:first-child>span{font-size:.42em;letter-spacing:.3em;text-transform:uppercase;font-family:var(--font);font-weight:500}
+.d-salon .lead{font-size:clamp(1.08rem,1.7vw,1.3rem);max-width:46ch;color:#f6e9ec}
+.d-salon .hero .btn.ghost{color:#fff}
+.d-salon .hero .btn.ghost:hover{background:#fff;color:var(--deep);border-color:#fff}
+.d-salon .hero .rating{color:#f6e9ec}
+
+.d-salon .quilt{background:
+  radial-gradient(circle at 50% 50%,var(--accent) 0 2.2px,transparent 2.6px) 0 0/44px 44px,
+  repeating-linear-gradient(45deg,transparent 0 30px,#ffffff16 30px 31px),
+  repeating-linear-gradient(-45deg,transparent 0 30px,#ffffff16 30px 31px),var(--deep);color:#f7e7e9}
+.d-salon .marquee{padding:20px 0;font-family:var(--display);font-size:clamp(1.5rem,3.4vw,2.5rem)}
+.d-salon .marquee span{padding:0 .7em}
+.d-salon .marquee span::after{content:"◆";font-size:.35em;vertical-align:middle;margin-left:1.4em;color:var(--accent)}
+
+.d-salon .feature-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,7vw,110px);align-items:center}
+.d-salon .feature.flip .feature-media{order:2}
+.d-salon .feature-media{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:1/1;box-shadow:24px 24px 0 -2px var(--raise),24px 24px 0 0 var(--accent)}
+.d-salon .feature.flip .feature-media{box-shadow:-24px 24px 0 -2px var(--raise),-24px 24px 0 0 var(--accent)}
+.d-salon .feature-media img{width:100%;height:100%;object-fit:cover}
+.d-salon .feature-text p:not(.kicker){font-size:1.12rem;color:var(--muted);max-width:42ch}
+.d-salon .feature + .feature{padding-top:0}
+
+.d-salon .list-block{background:var(--raise)}
+.d-salon .list-block .groups{background:var(--surface);padding:clamp(24px,4vw,48px);border-radius:6px;box-shadow:0 30px 60px -40px #3a0f1b66;position:relative;margin-top:44px}
+.d-salon .list-block .groups::before{content:"BAYAN FİYAT LİSTESİ";position:absolute;top:-19px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-family:var(--display);font-weight:600;letter-spacing:.12em;padding:8px 22px;font-size:.95rem;white-space:nowrap}
+.d-salon .group h3{font-family:var(--display);font-size:1.45rem;color:var(--deep);border-bottom:2px solid var(--accent);padding-bottom:8px;display:inline-block}
+.d-salon .item-price{color:var(--accent)}
+.d-salon .cats{background:var(--raise)}
+.d-salon .cat[aria-pressed="true"],.d-salon .chip input:checked+span{background:var(--deep);border-color:var(--deep);color:#fff}
+.d-salon .source{font-weight:600;color:var(--deep)}
+
+.d-salon .contact{background:var(--deep);color:#f7e7e9}
+.d-salon .contact .small-note{color:#e0c4ca}
+.d-salon .contact .btn.ghost:hover{background:#fff;color:var(--deep);border-color:#fff}
+.d-salon .bars li{background:color-mix(in srgb,var(--deep) 25%,transparent)}
+.d-salon .bars li.peak{background:var(--accent)}
+.d-salon .form-block{background:var(--surface)}
+.d-salon .foot{background:var(--deep);color:#f7e7e9;border:0}
+.d-salon .foot .small-note{color:#d9bcc3}
+
+@media (max-width:760px){
+  .d-salon .hero{min-height:86vh}
+  .d-salon .feature-in{grid-template-columns:1fr}
+  .d-salon .feature.flip .feature-media{order:0}
+  .d-salon .feature-media,.d-salon .feature.flip .feature-media{box-shadow:12px 12px 0 -2px var(--raise),12px 12px 0 0 var(--accent);margin-right:12px}
+  .d-salon .list-block .groups::before{font-size:.8rem}
+}
