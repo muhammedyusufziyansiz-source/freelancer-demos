@@ -7,6 +7,10 @@ import { fileURLToPath } from 'node:url';
 import { drawing } from './src/drawings.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
+// Version tag on asset URLs, so a new build is never hidden behind a browser's cached copy.
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+const V = createHash('sha1').update(['styles.css', 'shop.js', 'panel.js', 'hero3d.js'].map((f) => readFileSync(join(here, 'src', f))).join('')).digest('hex').slice(0, 8);
 const out = join(here, 'dist');
 const data = JSON.parse(await readFile(join(here, 'content/site.json'), 'utf8'));
 const { brand } = data;
@@ -38,7 +42,7 @@ function page({ title, desc, root, body, path, scripts = ['shop.js'], modules = 
 <meta name="description" content="${esc(desc)}">
 <link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="${root}assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${root}assets/styles.css">
+<link rel="stylesheet" href="${root}assets/styles.css?v=${V}">
 </head>
 <body class="${bodyClass}" data-root="${root}" data-path="${path}">
 <a class="skip" href="#main">İçeriğe geç</a>
@@ -106,8 +110,8 @@ ${body}
 </footer>
 <a class="wa" href="https://wa.me/${brand.whatsapp}?text=${encodeURIComponent('Merhaba, parça sormak istiyorum.')}" aria-label="WhatsApp ile parça sor">WhatsApp ile sor</a>
 <script type="application/json" id="catalog">${JSON.stringify({ products: data.products.map(({ sku, cat, name, brand: b, oem, price, stock, fits }) => ({ sku, cat, name, brand: b, oem, price, stock, fits })), vehicles: data.vehicles, categories: data.categories.map(({ slug, name }) => ({ slug, name })), shop: { freeShipping: brand.freeShipping, shippingFee: brand.shippingFee, cutoff: brand.cutoff }, upload: data.upload }).replace(/</g, '\\u003c')}</script>
-${scripts.map((s) => `<script src="${root}assets/${s}" defer></script>`).join('\n')}
-${modules.map((s) => `<script type="module" src="${root}assets/${s}"></script>`).join('\n')}
+${scripts.map((s) => `<script src="${root}assets/${s}?v=${V}" defer></script>`).join('\n')}
+${modules.map((s) => `<script type="module" src="${root}assets/${s}?v=${V}"></script>`).join('\n')}
 </body>
 </html>`;
 }

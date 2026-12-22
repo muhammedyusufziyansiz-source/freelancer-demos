@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T22:52:26.433Z",
+  "at": "2026-12-22T22:56:34.711Z",
   "passed": 154,
   "total": 154,
   "results": [
@@ -631,7 +631,7 @@
     {
       "name": "search: keyboard selection opens the product",
       "pass": true,
-      "detail": "http://127.0.0.1:35747/parts/urun/rt-20110/index.html"
+      "detail": "http://127.0.0.1:43595/parts/urun/rt-20110/index.html"
     },
     {
       "name": "search page: \"balata\" lists all brake pads",
