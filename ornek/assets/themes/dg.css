@@ -1,0 +1,104 @@
+/* Dülger Et & Kahvaltı: charcoal and brass, after the gold-on-black logo on the restaurant's own QR menu, with the timber of the house.
+   Young Serif for headings, Archivo for text and every price (Young Serif has no lira sign).
+   Motion: the crest's rules draw, the hero photo is framed like a window, serpme items are laid out one by one like plates,
+   the gram calculator fills as you slide. */
+.d-dg h1,.d-dg h2,.d-dg h3{font-weight:400;letter-spacing:-.01em}
+.d-dg h2{font-size:clamp(2.1rem,4.6vw,3.6rem);line-height:1.02}
+.d-dg .brand.has-logo{flex-direction:row;align-items:center;gap:12px}
+.d-dg .brand-mark .mark{width:64px;height:auto;display:block}
+.d-dg .brand-text{font-family:var(--display);color:var(--accent);font-size:1.15rem}
+.d-dg .kicker,.d-dg .eyebrow{color:var(--accent);letter-spacing:.22em;text-transform:uppercase;font-size:.74rem;font-weight:600}
+.d-dg .btn{border-radius:2px;font-weight:600;letter-spacing:.03em}
+.d-dg .btn:not(.ghost){background:var(--accent);color:var(--accent-ink)}
+.d-dg .btn.ghost{border-color:#d4a64a77;color:var(--ink)}
+.d-dg .btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+.d-dg body{background:radial-gradient(1200px 600px at 100% 0%,#1c1711 0%,transparent 60%),var(--bg)}
+
+.d-dg .hero{position:relative;display:grid;grid-template-columns:1fr;min-height:min(90vh,840px);overflow:hidden}
+.d-dg .hero-media{position:absolute;inset:0 0 0 38%;overflow:hidden}
+.d-dg .hero-media img{width:100%;height:112%;object-fit:cover;object-position:50% 60%}
+.d-dg .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,#100e0bcc 14%,transparent 48%),linear-gradient(0deg,#100e0b 0%,transparent 30%)}
+.d-dg.js:not(.rm) .hero-media{animation:dgwin 1.4s cubic-bezier(.2,.75,.15,1) both}
+@keyframes dgwin{from{clip-path:inset(12% 8% 12% 30% round 4px);opacity:.3}to{clip-path:inset(0)}}
+.d-dg .hero-in{position:relative;display:flex;align-items:center;padding:clamp(40px,7vh,80px) 0}
+.d-dg .hero-card{max-width:560px}
+.d-dg .crest{width:clamp(200px,24vw,280px);margin-bottom:26px}
+.d-dg .crest .mark{width:100%;display:block}
+.d-dg .crest .rule{stroke-dasharray:100;stroke-dashoffset:0}
+.d-dg.js:not(.rm) .crest .rule{animation:dgrule 1.4s .3s cubic-bezier(.6,.1,.2,1) both}
+@keyframes dgrule{from{stroke-dashoffset:100}}
+.d-dg .hero h1{font-size:clamp(3rem,7.4vw,6.2rem);line-height:.95;margin-bottom:.35em}
+.d-dg .hero h1 .line:nth-child(2)>span{color:var(--accent)}
+.d-dg .lead{color:#d9cdb6;font-size:clamp(1.02rem,1.4vw,1.16rem);max-width:44ch}
+
+.d-dg .dg-band{border-block:1px solid var(--line);padding:16px 0;background:#0b0a08}
+.d-dg .dg-band span{font-family:var(--display);font-size:clamp(1.3rem,2.4vw,1.9rem);padding-right:40px;display:inline-flex;align-items:center;gap:40px;color:#e8dcc5}
+.d-dg .dg-band span::after{content:"";width:7px;height:7px;transform:rotate(45deg);background:var(--accent)}
+
+.d-dg .serpme{background:linear-gradient(180deg,transparent,#15120e 30%,#15120e 70%,transparent)}
+.d-dg .serpme-head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:20px;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:22px}
+.d-dg .serpme-head .kicker{grid-column:1/-1;margin-bottom:-6px}
+.d-dg .serpme-price{margin:0;text-align:right;display:grid}
+.d-dg .serpme-price span{font-size:.78rem;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
+.d-dg .serpme-price strong{font-family:var(--font);font-weight:700;font-size:clamp(2.2rem,4.4vw,3.4rem);color:var(--accent);line-height:1}
+.d-dg .serpme-body{display:grid;grid-template-columns:220px 1fr;gap:clamp(20px,4vw,56px);align-items:start}
+.d-dg .count strong{display:block;font-family:var(--display);font-size:clamp(5rem,11vw,8.5rem);line-height:.85;color:var(--accent)}
+.d-dg .count span{display:block;margin-top:14px;color:var(--muted);font-size:.9rem}
+.d-dg .plates{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.d-dg .plates li{border:1px solid #d4a64a55;border-radius:999px;padding:9px 16px;font-size:.95rem;background:radial-gradient(circle at 30% 20%,#2a231b,#17130f);box-shadow:inset 0 1px 0 #ffffff10}
+.d-dg.js:not(.rm) .plates li[data-reveal]{opacity:0;transform:translateY(14px) scale(.92);transition:opacity .5s,transform .6s cubic-bezier(.2,.75,.15,1);transition-delay:calc(var(--i) * 60ms)}
+.d-dg.js:not(.rm) .plates li.in{opacity:1;transform:none}
+
+.d-dg .house-head{max-width:640px;margin-bottom:34px}
+.d-dg .house-head .intro{color:#cdbfa5}
+.d-dg .house-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;align-items:start}
+.d-dg .house-grid figure{margin:0}
+.d-dg .house-grid .ph{overflow:hidden;border-radius:3px;border:6px solid #2b2118;box-shadow:0 0 0 1px #5a4430,0 24px 44px #0008}
+.d-dg .house-grid img{width:100%;height:112%;object-fit:cover;aspect-ratio:3/4}
+.d-dg .h0{grid-column:1/span 4}
+.d-dg .house-grid .h1{grid-column:5/span 4;margin-top:70px}
+.d-dg .h2{grid-column:9/span 4}
+.d-dg .house-grid .h3{grid-column:3/span 8;margin-top:-40px}
+.d-dg .h3 img{aspect-ratio:16/10}
+.d-dg .house-grid figcaption{font-family:var(--display);color:var(--accent);margin-top:10px;font-size:1.05rem}
+
+.d-dg .list-block{background:#0b0a08;border-block:1px solid var(--line)}
+.d-dg .group h3{font-family:var(--display);color:var(--accent);font-size:1.5rem}
+.d-dg .item-price{font-family:var(--font);font-weight:700;color:var(--accent);white-space:nowrap}
+.d-dg .leader{border-bottom:1px dotted #d4a64a55}
+.d-dg .cat{border-radius:2px}
+.d-dg .search input{border-radius:2px}
+
+.d-dg .kasap-in{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.d-dg .kasap .intro{color:#cdbfa5}
+.d-dg .calc{border:1px solid #d4a64a55;background:linear-gradient(160deg,#211b15,#15120e);padding:clamp(20px,3vw,32px);border-radius:4px;box-shadow:0 30px 60px #0007}
+.d-dg .calc-row{display:grid;gap:10px;margin-bottom:22px}
+.d-dg .calc-row>span{display:flex;justify-content:space-between;font-size:.84rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.d-dg .calc-row output{color:var(--ink);font-weight:700;letter-spacing:0;font-size:1rem;text-transform:none}
+.d-dg .calc select{appearance:none;width:100%;padding:13px 40px 13px 14px;background:#0f0d0a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23d4a64a' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;border:1px solid var(--line);color:var(--ink);font:inherit;border-radius:2px}
+.d-dg .calc input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:8px;background:linear-gradient(90deg,var(--accent) var(--fill,15%),#3a3127 var(--fill,15%));outline-offset:6px}
+.d-dg .calc input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--ink);border:4px solid var(--accent);cursor:grab}
+.d-dg .calc input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--ink);border:4px solid var(--accent);cursor:grab}
+.d-dg .calc-out{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:18px;margin:6px 0 10px}
+.d-dg .calc-out span{color:var(--muted);font-size:.9rem}
+.d-dg .calc-out strong{font-family:var(--font);font-weight:800;font-size:clamp(2rem,4vw,2.8rem);color:var(--accent)}
+
+.d-dg .hours.week div.today{color:var(--accent);font-weight:600}
+.d-dg .foot-name{font-family:var(--display);color:var(--accent)}
+
+@media (max-width:860px){
+  .d-dg .hero{min-height:auto}
+  .d-dg .hero-media{position:relative;inset:auto;height:56vh;order:-1}
+  .d-dg .hero-media::after{background:linear-gradient(0deg,var(--bg) 0%,transparent 45%)}
+  .d-dg .hero-in{margin-top:-90px;padding-top:0}
+  .d-dg .crest{width:190px}
+  .d-dg .serpme-head{grid-template-columns:1fr}
+  .d-dg .serpme-price{text-align:left}
+  .d-dg .serpme-body,.d-dg .kasap-in{grid-template-columns:1fr}
+  .d-dg .house-grid{grid-template-columns:1fr 1fr}
+  .d-dg .house-grid .h0,.d-dg .house-grid .h1{grid-column:auto;margin-top:0}
+  .d-dg .house-grid .h2{grid-column:1/-1}
+  .d-dg .house-grid .h2 img{aspect-ratio:16/10}
+  .d-dg .house-grid .h3{grid-column:1/-1;margin-top:0}
+}
+.d-dg .brand.has-logo .brand-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

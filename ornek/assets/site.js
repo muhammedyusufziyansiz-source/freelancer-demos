@@ -47,6 +47,8 @@
   const parallax = reduce ? [] : $$('[data-parallax]');
   const tilt = reduce ? null : $('[data-tilt]');
   const pin = $('[data-hpin]');
+  const scrubs = $$('[data-scrub]');
+  if (reduce) scrubs.forEach((el) => el.style.setProperty('--p', '1'));
   const track = pin && $('[data-htrack]', pin);
   const wide = matchMedia('(min-width: 761px)');
   let lastY = scrollY;
@@ -83,6 +85,13 @@
       const p = Math.min(1, Math.max(0, y / (innerHeight * 0.6)));
       tilt.style.transform = `rotate(${(-5 + 5 * p).toFixed(2)}deg) translateY(${(p * -14).toFixed(1)}px)`;
     }
+    if (!reduce) for (const el of scrubs) {
+      const r = el.getBoundingClientRect();
+      const p = el.dataset.scrub === 'pin'
+        ? Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)))
+        : Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight * 0.55 + r.height * 0.75)));
+      el.style.setProperty('--p', p.toFixed(3));
+    }
     if (pin && pin.classList.contains('pinned')) {
       const r = pin.getBoundingClientRect();
       const span = pin.offsetHeight - innerHeight;
@@ -106,6 +115,30 @@
     return hh * 60 + mm;
   };
   const toMin = (s) => { const [h, m] = s.split(':').map(Number); return h * 60 + m; };
+  const DAYS = ['Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi', 'Pazar'];
+  const todayIdx = () => {
+    const q = new URLSearchParams(location.search).get('gun');
+    if (q && /^[0-6]$/.test(q)) return Number(q);
+    const w = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Istanbul', weekday: 'short' }).format(new Date());
+    return ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].indexOf(w);
+  };
+  for (const row of $$('[data-day]')) row.classList.toggle('today', Number(row.dataset.day) === todayIdx());
+  for (const el of $$('[data-week]')) {
+    const week = JSON.parse(el.dataset.week);
+    const d = todayIdx(), m = nowMinutes(), t = week[d];
+    const open = !!t && m >= toMin(t[0]) && m < toMin(t[1]);
+    let text;
+    if (open) text = t[0] === '00:00' && t[1] === '24:00' ? 'Şu an açık · 24 saat' : `Şu an açık · kapanış ${t[1]}`;
+    else if (t && m < toMin(t[0])) text = `Şu an kapalı · açılış ${t[0]}`;
+    else {
+      let k = 1;
+      while (k < 8 && !week[(d + k) % 7]) k++;
+      const nd = (d + k) % 7;
+      text = `Şu an kapalı · açılış ${k === 1 ? 'yarın' : DAYS[nd]} ${week[nd][0]}`;
+    }
+    el.classList.add(open ? 'is-open' : 'is-closed');
+    $('[data-open-text]', el).textContent = text;
+  }
   for (const el of $$('[data-open]')) {
     const [o, c] = el.dataset.open.split('-');
     const m = nowMinutes(), om = toMin(o), cm = toMin(c);
@@ -149,6 +182,21 @@
       });
     }
     apply();
+  }
+
+  // ---- price-by-weight calculator (prices come from the business's own per-kg list) ----
+  for (const calc of $$('[data-calc]')) {
+    const item = $('[data-calc-item]', calc), grams = $('[data-calc-g]', calc);
+    const gOut = $('[data-calc-gout]', calc), out = $('[data-calc-out]', calc), per = $('[data-calc-per]', calc);
+    const tl = (v) => Math.round(v).toLocaleString('tr-TR') + ' ₺';
+    const upd = () => {
+      const kg = Number(item.value), g = Number(grams.value);
+      gOut.textContent = g.toLocaleString('tr-TR') + ' g';
+      per.textContent = tl(kg) + ' / kg';
+      out.textContent = tl(kg * g / 1000);
+      grams.style.setProperty('--fill', ((g - grams.min) / (grams.max - grams.min) * 100).toFixed(1) + '%');
+    };
+    item.addEventListener('change', upd); grams.addEventListener('input', upd); upd();
   }
 
   // ---- form -> prepared WhatsApp message ---------------------------------------------

@@ -1,0 +1,94 @@
+/* Emre Tunca Beauty & Style: a printed fashion magazine. Cream paper, ink, the salon's own gold from its ET logo.
+   Instrument Serif for the masthead, Schibsted Grotesk for text. Swatches are sampled from the salon's own colour posts.
+   Motion: masthead letters rise, swatches drop in, the colour book turns its pages as you scroll (pinned). */
+.d-et body{background:var(--bg)}
+.d-et h1,.d-et h2,.d-et h3{font-weight:400;letter-spacing:-.015em}
+.d-et h2{font-size:clamp(2.4rem,5.4vw,4.4rem);line-height:.95}
+.d-et h2 em,.d-et .masthead em{font-style:italic}
+.d-et .brand.has-logo{flex-direction:row;align-items:center;gap:12px}
+.d-et .brand-mark .mark{width:42px;height:42px;display:block}
+.d-et .brand-text{font-family:var(--display);font-size:1.3rem;letter-spacing:.01em}
+.d-et .kicker,.d-et .eyebrow{color:var(--accent);letter-spacing:.2em;text-transform:uppercase;font-size:.74rem;font-weight:600}
+.d-et .btn{border-radius:0;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem;font-weight:600;padding-inline:22px}
+.d-et .btn:not(.ghost){background:var(--ink);color:var(--bg)}
+.d-et .btn:not(.ghost):hover{background:var(--accent)}
+.d-et .btn.ghost{border-color:var(--ink);color:var(--ink)}
+.d-et .site-head{background:color-mix(in srgb,var(--bg) 88%,transparent)}
+
+.d-et .hero{padding:clamp(18px,3vw,34px) 0 clamp(50px,7vw,96px);border-bottom:1px solid var(--ink)}
+.d-et .hero-in{display:grid;grid-template-columns:.82fr 1fr;grid-template-areas:"meta meta" "mast mast" "cover text";column-gap:clamp(28px,5vw,72px)}
+.d-et .cover-meta{grid-area:meta;display:flex;justify-content:space-between;gap:12px;border-block:1px solid var(--ink);padding:8px 0;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+.d-et .masthead{grid-area:mast;font-size:clamp(4.2rem,12.5vw,12rem);line-height:.82;margin:.12em 0 .18em;letter-spacing:-.035em;display:flex;flex-wrap:wrap;column-gap:.22em}
+.d-et .masthead .line:nth-child(2)>span{font-style:italic;color:var(--accent)}
+.d-et .cover{grid-area:cover;position:relative}
+.d-et .cover-img{aspect-ratio:4/5;overflow:hidden;background:var(--raise)}
+.d-et .cover-img img{width:100%;height:118%;object-fit:cover;object-position:40% 30%}
+.d-et .swatches{list-style:none;margin:0;padding:0;position:absolute;right:-18px;bottom:28px;display:grid;gap:10px}
+.d-et .swatches li{display:flex;align-items:center;gap:10px;background:var(--bg);padding:6px 12px 6px 6px;box-shadow:0 10px 24px #1c19151f;font-size:.78rem}
+.d-et .swatches li::before{content:"";width:34px;height:34px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px #0000001a}
+.d-et.js:not(.rm) .swatches li{animation:etdrop .9s calc(.9s + var(--i) * .15s) cubic-bezier(.2,.75,.15,1) both}
+@keyframes etdrop{from{opacity:0;transform:translateY(-18px) rotate(-4deg)}}
+.d-et .cover-text{grid-area:text;align-self:start;padding-top:clamp(10px,3vw,40px)}
+.d-et .seal{width:108px;margin-bottom:22px}
+.d-et .seal .mark{width:100%;display:block}
+.d-et .lead{font-family:var(--display);font-size:clamp(1.6rem,2.9vw,2.6rem);line-height:1.2;margin:.4em 0 .8em}
+
+.d-et .et-band{border-bottom:1px solid var(--ink);padding:14px 0}
+.d-et .et-band span{font-family:var(--display);font-style:italic;font-size:clamp(1.4rem,2.6vw,2rem);padding-right:42px;display:inline-flex;align-items:center;gap:42px}
+.d-et .et-band span::after{content:"✳";font-style:normal;font-size:.7em;color:var(--accent)}
+
+/* colour book: pinned; pages slide up one over another as --p goes 0..1 */
+.d-et .book{height:260vh;position:relative;border-bottom:1px solid var(--ink)}
+.d-et .book-sticky{position:sticky;top:0;height:100vh;display:flex;align-items:center;overflow:hidden}
+.d-et .book-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.d-et .book-index{list-style:none;padding:0;margin:28px 0 0;border-top:1px solid var(--ink)}
+.d-et .book-index li{display:grid;grid-template-columns:28px 1fr auto;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);transition:color .3s,padding .3s;--on:clamp(0, (var(--p, 0) * 3 - var(--i)) * 8, 1);opacity:calc(.45 + var(--on) * .55)}
+.d-et .book-index .sw{width:22px;height:22px;border-radius:50%;background:var(--c)}
+.d-et .book-index .t{font-family:var(--display);font-size:1.35rem}
+.d-et .book-index .d{font-size:.78rem;color:var(--muted)}
+.d-et .pages{position:relative;aspect-ratio:4/5;max-height:78vh;margin-inline:auto;width:min(100%,520px)}
+.d-et .pg{position:absolute;inset:0;margin:0;background:var(--bg);box-shadow:0 30px 60px #1c191526;overflow:hidden;
+  --t:clamp(0, var(--p, 0) * 3 - var(--i) + .35, 1);
+  transform:translateY(calc((1 - var(--t)) * 108%)) rotate(calc((1 - var(--t)) * 5deg));transform-origin:0 100%}
+.d-et .pg:first-child{transform:none}
+.d-et .pg img{width:100%;height:100%;object-fit:cover}
+.d-et .pg figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;background:linear-gradient(transparent,#1c1915cc);color:#fffaf2;font-family:var(--display);font-size:1.4rem;display:flex;gap:12px;align-items:baseline}
+.d-et .pg .no{font-family:var(--font);font-size:.75rem;letter-spacing:.2em}
+.d-et.rm .book{height:auto}
+.d-et.rm .book-sticky{position:static;height:auto;padding:clamp(60px,8vw,110px) 0}
+.d-et.rm .pages{aspect-ratio:auto;max-height:none;display:grid;gap:18px}
+.d-et.rm .pg{position:relative;transform:none;aspect-ratio:4/5}
+.d-et.rm .book-index li{opacity:1}
+
+.d-et .list-block{border-bottom:1px solid var(--ink)}
+.d-et .group h3{font-family:var(--display);font-size:1.7rem;font-style:italic}
+.d-et .item-name{font-weight:500}
+.d-et .cat{border-radius:0}
+.d-et .cat[aria-pressed="true"],.d-et .cat.on{background:var(--ink);color:var(--bg)}
+.d-et .search input{border-radius:0;border-color:var(--ink)}
+
+.d-et .salon-et-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.d-et .tall{margin:0;aspect-ratio:4/5;overflow:hidden;max-width:520px;background:#111}
+.d-et .tall img{width:100%;height:115%;object-fit:cover}
+.d-et .salon-text p{max-width:44ch;color:var(--muted)}
+.d-et .night{margin:28px 0 0 auto;width:min(62%,300px);background:#111;padding:10px 10px 12px;transform:rotate(2deg);box-shadow:0 20px 40px #1c191533}
+.d-et .night img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.d-et .night figcaption{color:#f3ece2;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;margin-top:8px}
+
+.d-et .hours.week div.today{font-weight:600;color:var(--accent)}
+.d-et .contact,.d-et .field input,.d-et .field textarea,.d-et .field select,.d-et .chip span,.d-et .preview{border-radius:0}
+.d-et .foot-name{font-family:var(--display);font-size:1.5rem}
+
+@media (max-width:860px){
+  .d-et .hero-in{grid-template-columns:1fr;grid-template-areas:"meta" "mast" "cover" "text"}
+  .d-et .cover-meta span:nth-child(n+3){display:none}
+  .d-et .swatches{right:8px;bottom:12px}
+  .d-et .cover-text{padding-top:28px}
+  .d-et .book{height:auto}
+  .d-et .book-sticky{position:static;height:auto;padding:70px 0}
+  .d-et .book-in{grid-template-columns:1fr}
+  .d-et .pages{aspect-ratio:auto;max-height:none;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;padding-bottom:8px}
+  .d-et .pg{position:relative;flex:0 0 78%;aspect-ratio:4/5;transform:none!important;scroll-snap-align:center;box-shadow:none}
+  .d-et .book-index li{opacity:1}
+  .d-et .salon-et-in{grid-template-columns:1fr}
+}
