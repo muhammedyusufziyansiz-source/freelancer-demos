@@ -102,3 +102,27 @@
   .d-dg .house-grid .h3{grid-column:1/-1;margin-top:0}
 }
 .d-dg .brand.has-logo .brand-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* 25 Dec: dishes from the business's own QR menu, cut out of the menu's black page so they sit on the dark theme */
+.d-dg .serpme-table{margin:0 0 40px;--p:0}
+.d-dg .st-frame{overflow:hidden;border-radius:6px;border:1px solid #d4a64a55;box-shadow:0 40px 80px -30px #000;background:#2a1c10}
+.d-dg .st-frame img{display:block;width:100%;height:auto;transform:scale(calc(1.32 - var(--p)*.32)) rotate(calc((1 - var(--p))*-4deg));transform-origin:50% 45%}
+.d-dg.rm .st-frame img{transform:none}
+.d-dg .group.has-decor h3{display:flex;align-items:center;gap:18px}
+.d-dg .group-decor{display:block;width:clamp(120px,12vw,170px);margin:4px 0 -22px;pointer-events:none;filter:drop-shadow(0 18px 22px #000a);transform:rotate(-8deg)}
+.d-dg .group-decor img{width:100%;height:auto;display:block}
+.d-dg li.has-dish{display:grid;grid-template-columns:clamp(96px,11vw,168px) 1fr;column-gap:18px;align-items:center;padding-block:8px}
+.d-dg li.has-dish .item-row,.d-dg li.has-dish .item-desc{grid-column:2}
+.d-dg li.has-dish .item-row:last-child{grid-row:1/span 2;align-self:center}
+.d-dg .item-dish{grid-row:1/span 2;display:block;filter:drop-shadow(0 10px 14px #000b)}
+.d-dg .item-dish img{width:100%;height:auto;display:block}
+.d-dg.js:not(.rm) .group .item-dish{transform:translateX(-18px) rotate(-22deg) scale(.8);opacity:0;transition:transform .9s cubic-bezier(.2,.75,.15,1),opacity .6s}
+.d-dg.js:not(.rm) .group.in .item-dish{transform:none;opacity:1}
+.d-dg.js:not(.rm) .group.in li:nth-child(2) .item-dish{transition-delay:.08s}
+.d-dg.js:not(.rm) .group.in li:nth-child(3) .item-dish{transition-delay:.16s}
+.d-dg.js:not(.rm) .group.in li:nth-child(n+4) .item-dish{transition-delay:.24s}
+.d-dg.js:not(.rm) .group.in li.has-dish:hover .item-dish{transform:rotate(6deg) scale(1.04);transition-delay:0s}
+@media (max-width:760px){
+  .d-dg .group-decor{width:110px;margin:4px 0 -16px}
+  .d-dg li.has-dish{grid-template-columns:84px 1fr;column-gap:12px}
+}

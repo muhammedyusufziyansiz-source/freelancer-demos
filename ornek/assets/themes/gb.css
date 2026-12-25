@@ -1,0 +1,107 @@
+/* Gülşen Butik Pasta: cream paper, rose-brown ink and a little gold, after the crown logo and script on the bakery's own flyer.
+   Playfair Display for headings, Pinyon Script for the hand-written lines, Plus Jakarta Sans for text.
+   Motion: the crown draws itself, the hero photo sits in an arch with a ring of words that turns as you scroll,
+   three photos stack into a three-tier cake while the order steps light up, story cards can be dragged sideways. */
+.d-gb body{background:
+  radial-gradient(900px 500px at 8% -10%,#f3dcd3 0%,transparent 60%),
+  radial-gradient(700px 500px at 110% 30%,#f1e2cf 0%,transparent 60%),var(--bg)}
+.d-gb h1,.d-gb h2,.d-gb h3{font-weight:500;letter-spacing:-.01em}
+.d-gb h2{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.02}
+.d-gb h2 em,.d-gb .script{font-family:var(--script);font-style:normal;font-weight:400}
+.d-gb .kicker,.d-gb .eyebrow{color:var(--accent);letter-spacing:.2em;font-size:.72rem;font-weight:700}
+.d-gb .btn{border-radius:999px;font-weight:650;letter-spacing:.01em}
+.d-gb .btn.ghost{border-color:#a4594d66}
+.d-gb .btn.ghost:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.d-gb .brand.has-logo{flex-direction:row;align-items:center;gap:10px}
+.d-gb .brand-mark .mark{width:74px;height:auto}
+.d-gb .brand-text{display:none}
+.d-gb .top{background:color-mix(in srgb,var(--bg) 88%,transparent)}
+
+/* hero */
+.d-gb .hero{padding:clamp(28px,5vw,64px) 0 clamp(40px,6vw,80px);overflow-x:clip}
+.d-gb .hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:center}
+.d-gb .crest .mark{width:min(220px,52vw);height:auto;margin:0 0 6px -8px}
+.d-gb .crest .crown{stroke-dasharray:100;stroke-dashoffset:0}
+.d-gb.js:not(.rm) .crest .crown{stroke-dashoffset:100;animation:gbdraw 1.6s .2s cubic-bezier(.4,0,.2,1) forwards}
+.d-gb.js:not(.rm) .crest circle{opacity:0;transform-box:fill-box;transform-origin:center;animation:gbpop .5s 1.4s cubic-bezier(.3,1.6,.5,1) forwards}
+.d-gb.js:not(.rm) .crest circle:nth-of-type(2){animation-delay:1.55s}
+.d-gb.js:not(.rm) .crest circle:nth-of-type(3){animation-delay:1.7s}
+@keyframes gbdraw{to{stroke-dashoffset:0}}
+@keyframes gbpop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:none}}
+.d-gb .hero h1{font-size:clamp(3.1rem,7.6vw,6.4rem);line-height:.95;letter-spacing:-.025em;margin:.1em 0 .25em}
+.d-gb .hero h1 .line:last-child>span{font-style:italic;color:var(--accent)}
+.d-gb .lead{font-size:1.12rem;max-width:44ch;color:var(--muted)}
+.d-gb .hero-cake{position:relative;margin:0;justify-self:center;width:min(440px,88vw)}
+.d-gb .arch{border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px -28px #6a3a2f66;border:10px solid var(--surface);background:var(--surface)}
+.d-gb .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.d-gb.js:not(.rm) .arch{animation:gbarch 1.3s .15s cubic-bezier(.2,.75,.15,1) both}
+@keyframes gbarch{from{clip-path:inset(100% 0 0 0 round 999px 999px 28px 28px)}to{clip-path:inset(0 0 0 0 round 999px 999px 28px 28px)}}
+.d-gb .ring{position:absolute;width:44%;right:-14%;top:-6%;fill:var(--accent);font:600 13.5px/1 var(--font);letter-spacing:.22em;text-transform:uppercase;transform:rotate(calc(var(--p,0)*240deg))}
+.d-gb .ring{z-index:2;overflow:visible}
+.d-gb .ring text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.d-gb .hero h1 .line{padding:0 .06em .24em 0;margin-bottom:-.16em}
+.d-gb.js:not(.rm) .ring text{animation:gbspin 40s linear infinite;transform-origin:100px 100px}
+@keyframes gbspin{to{transform:rotate(360deg)}}
+.d-gb .script-tag{position:absolute;left:-10%;bottom:9%;font-family:var(--script);font-size:clamp(2.2rem,4vw,3.2rem);color:var(--accent);background:var(--surface);padding:.05em .45em .15em;border-radius:14px;box-shadow:0 14px 30px -18px #6a3a2f88;transform:rotate(-6deg)}
+
+/* promise strip */
+.d-gb .promise{list-style:none;margin:0;padding:22px 20px;display:flex;justify-content:center;align-items:center;gap:clamp(14px,3vw,40px);border-block:1px solid var(--line);background:var(--surface);font-family:var(--display);font-size:clamp(1.4rem,3.4vw,2.4rem);flex-wrap:wrap}
+.d-gb .promise .amp{font-family:var(--script);color:var(--gold);font-size:1.2em}
+
+/* tiers: three photos stack into a cake while the steps light up */
+.d-gb .tiers{height:300vh;position:relative}
+.d-gb .tiers-stick{position:sticky;top:0;height:100vh;display:flex;align-items:center;overflow:hidden}
+.d-gb .tiers-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:center;width:min(1180px,100% - 40px)}
+.d-gb .steps{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:18px}
+.d-gb .steps li{--t:clamp(0,calc((var(--p,0) - var(--s))*4),1);display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;opacity:calc(.28 + var(--t)*.72);transform:translateX(calc((1 - var(--t))*-16px))}
+.d-gb .steps .n{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:1.5px solid var(--accent);font-family:var(--display);font-size:1.3rem;color:var(--accent);background:color-mix(in srgb,var(--rose) calc(var(--t)*100%),transparent)}
+.d-gb .steps h3{font-size:1.45rem;margin:.2em 0 .2em}
+.d-gb .steps p{margin:0;color:var(--muted);max-width:40ch}
+.d-gb .cake{position:relative;height:min(74vh,640px);display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.d-gb .tier{--t:clamp(0,calc((var(--p,0) - var(--s))*4),1);height:28%;border-radius:18px;overflow:hidden;border:6px solid var(--surface);box-shadow:0 18px 30px -20px #6a3a2f99;margin-top:-6px;opacity:var(--t);transform:translateY(calc((1 - var(--t))*-60vh)) rotate(calc((1 - var(--t))*-4deg))}
+.d-gb .tier img{width:100%;height:100%;object-fit:cover}
+.d-gb .tier.t0{width:100%;z-index:1}
+.d-gb .tier.t1{width:80%;z-index:2}
+.d-gb .tier.t2{width:60%;z-index:3}
+.d-gb .tier.t0 img{object-position:50% 70%}
+.d-gb .stand{width:112%;height:16px;border-radius:0 0 50% 50%/0 0 100% 100%;background:linear-gradient(var(--gold),#8c6528);margin-top:4px;box-shadow:0 18px 30px -16px #6a3a2f99}
+.d-gb.rm .tiers{height:auto}.d-gb.rm .tiers-stick{position:static;height:auto;padding:80px 0}
+
+/* story cards */
+.d-gb .shelf-head{max-width:640px}
+.d-gb .cards{list-style:none;margin:28px 0 0;padding:30px max(20px,calc((100vw - 1180px)/2)) 40px;display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;cursor:grab}
+.d-gb .cards.grabbing{cursor:grabbing;scroll-snap-type:none}
+.d-gb .cards:focus-visible{outline-offset:-6px}
+.d-gb .card{flex:0 0 min(300px,72vw);scroll-snap-align:center}
+.d-gb .card figure{margin:0;background:var(--surface);padding:12px 12px 18px;border-radius:6px;box-shadow:0 22px 40px -26px #6a3a2f99;transform:rotate(var(--r));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.d-gb .card:hover figure,.d-gb .card:focus-within figure{transform:rotate(0) translateY(-6px)}
+.d-gb .card img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:3px;pointer-events:none}
+.d-gb .card figcaption{padding-top:12px;display:flex;flex-direction:column}
+.d-gb .card strong{font-family:var(--script);font-weight:400;font-size:2rem;line-height:1.1;color:var(--accent)}
+.d-gb .card span{font-size:.9rem;color:var(--muted)}
+
+/* visit + form */
+.d-gb .gb-visit{background:var(--raise)}
+.d-gb .contact{background:var(--surface);border:1px solid var(--line)}
+.d-gb .hours div{max-width:440px}
+.d-gb .hours dd{text-align:right}
+.d-gb .form-block{background:linear-gradient(180deg,var(--bg),#f3e3d6)}
+.d-gb .chip input:checked+span{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.d-gb .foot-name{font-family:var(--display)}
+.d-gb .dock{background:var(--ink)}
+
+@media (max-width:760px){
+  .d-gb .hero-in,.d-gb .tiers-in{grid-template-columns:1fr}
+  .d-gb .hero-cake{width:min(360px,84vw);margin-top:10px}
+  .d-gb .ring{width:40%;right:-8%}
+  .d-gb .script-tag{left:-4%}
+  .d-gb .tiers{height:280vh}
+  .d-gb .tiers-in{gap:10px;align-content:center}
+  .d-gb .tiers-copy h2{font-size:1.8rem}
+  .d-gb .steps{gap:8px;margin-top:10px}
+  .d-gb .steps li{grid-template-columns:38px 1fr;gap:10px}
+  .d-gb .steps .n{width:38px;height:38px;font-size:1rem}
+  .d-gb .steps h3{font-size:1.08rem;margin:0}
+  .d-gb .steps p{font-size:.84rem;line-height:1.4}
+  .d-gb .cake{height:40vh;width:78%;justify-self:center}
+}

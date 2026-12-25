@@ -199,6 +199,64 @@
     item.addEventListener('change', upd); grams.addEventListener('input', upd); upd();
   }
 
+  // ---- before / after slider (both photos are the business's own) ---------------------
+  for (const ba of $$('[data-ba]')) {
+    const range = $('[data-ba-range]', ba);
+    const set = (v) => { ba.style.setProperty('--x', v + '%'); range.value = v; };
+    range.addEventListener('input', () => { ba.dataset.touched = '1'; set(range.value); });
+    set(50);
+    if (!reduce) {
+      const bio = new IntersectionObserver((es) => {
+        if (!es[0].isIntersecting || ba.dataset.touched) return;
+        bio.disconnect();
+        const keys = [[0, 50], [700, 22], [1500, 78], [2300, 50]];
+        const t0 = performance.now();
+        const step = (t) => {
+          if (ba.dataset.touched) return;
+          const e = t - t0;
+          let i = keys.findIndex((k) => k[0] > e);
+          if (i === -1) { set(50); return; }
+          const [ta, va] = keys[i - 1], [tb, vb] = keys[i];
+          const q = (e - ta) / (tb - ta), s2 = q * q * (3 - 2 * q);
+          set(Math.round(va + (vb - va) * s2));
+          requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      }, { threshold: 0.6 });
+      bio.observe(ba);
+    }
+  }
+
+  // ---- tabs (shape picker) --------------------------------------------------------------
+  for (const box of $$('[data-tabs]')) {
+    const tabs = $$('[data-tab]', box), panels = $$('[data-panel]', box);
+    const show = (i, focus) => {
+      tabs.forEach((t, k) => { t.setAttribute('aria-selected', String(k === i)); t.tabIndex = k === i ? 0 : -1; });
+      panels.forEach((p, k) => { p.hidden = k !== i; if (k === i) { p.classList.remove('swap'); void p.offsetWidth; p.classList.add('swap'); } });
+      if (focus) tabs[i].focus();
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => show(i));
+      t.addEventListener('keydown', (e) => {
+        const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (d) { e.preventDefault(); show((i + d + tabs.length) % tabs.length, true); }
+      });
+    });
+  }
+
+  // ---- drag-to-scroll card rows (mouse); touch and trackpad scroll natively --------------
+  for (const row of $$('[data-drag]')) {
+    let down = false, sx = 0, sl = 0, moved = false;
+    row.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse') return; down = true; moved = false; sx = e.clientX; sl = row.scrollLeft; row.classList.add('grabbing'); });
+    addEventListener('pointermove', (e) => { if (!down) return; const dx = e.clientX - sx; if (Math.abs(dx) > 4) moved = true; row.scrollLeft = sl - dx; });
+    addEventListener('pointerup', () => { down = false; row.classList.remove('grabbing'); });
+    row.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
+    row.addEventListener('keydown', (e) => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); row.scrollBy({ left: d * 320, behavior: reduce ? 'auto' : 'smooth' }); }
+    });
+  }
+
   // ---- form -> prepared WhatsApp message ---------------------------------------------
   const form = $('[data-form]');
   if (!form) return;
